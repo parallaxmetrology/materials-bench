@@ -1,0 +1,16 @@
+[
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 11,
+  "name": "log-inkwash-exact"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 11,
+  "name": "log-watercolour-pinned"
+ }
+]

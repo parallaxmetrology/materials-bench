@@ -1,0 +1,86 @@
+[
+ {
+  "medium": "inkwash",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 11,
+  "name": "inkwash_cez_s11"
+ },
+ {
+  "medium": "inkwash",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 23,
+  "name": "inkwash_cez_s23"
+ },
+ {
+  "medium": "inkwash",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 37,
+  "name": "inkwash_cez_s37"
+ },
+ {
+  "medium": "inkwash",
+  "hand": "Hokusai",
+  "pic": "Gauguin",
+  "seed": 11,
+  "name": "inkwash_gau_s11"
+ },
+ {
+  "medium": "inkwash",
+  "hand": "Hokusai",
+  "pic": "Gauguin",
+  "seed": 23,
+  "name": "inkwash_gau_s23"
+ },
+ {
+  "medium": "inkwash",
+  "hand": "Hokusai",
+  "pic": "Gauguin",
+  "seed": 37,
+  "name": "inkwash_gau_s37"
+ },
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 11,
+  "name": "inkwash-exact_cez_s11"
+ },
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 23,
+  "name": "inkwash-exact_cez_s23"
+ },
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 37,
+  "name": "inkwash-exact_cez_s37"
+ },
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Gauguin",
+  "seed": 11,
+  "name": "inkwash-exact_gau_s11"
+ },
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Gauguin",
+  "seed": 23,
+  "name": "inkwash-exact_gau_s23"
+ },
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Gauguin",
+  "seed": 37,
+  "name": "inkwash-exact_gau_s37"
+ }
+]

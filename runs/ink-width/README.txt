@@ -1,0 +1,1 @@
+Ink wash, exact (aspect fix, speed calibration) with narrower marks, for character against the Hands ink books: sizeas/ stroke size is width (calibrated with it), half/ the hands mark width x 0.5 (calibration of runs/ink-dark/confirm). Hokusai, Cezanne and Gauguin, three seeds.

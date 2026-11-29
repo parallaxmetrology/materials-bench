@@ -1,0 +1,12 @@
+calibrated pencil in 1 s: variant {}, dE 47.79
+pencil-ingres: 2608 strokes, 2 s, dE to picture 8.85, to hand undefined
+pencil-menzel: 3521 strokes, 4 s, dE to picture 15.03, to hand undefined
+calibrated charcoal in 1 s: variant {}, dE 48.91
+charcoal-kollwitz: 3407 strokes, 7 s, dE to picture 21.95, to hand undefined
+charcoal-degas: 3181 strokes, 4 s, dE to picture 18.97, to hand undefined
+calibrated brushline in 1 s: variant {"opacity":1}, dE 7.02
+brushline-hokusai: 2917 strokes, 5 s, dE to picture 17.73, to hand undefined
+brushline-kyosai: 495 strokes, 3 s, dE to picture 27.5, to hand undefined
+calibrated ballpoint in 1 s: variant {"flow":1}, dE 10.8
+ballpoint-vangogh: 6000 strokes, 6 s, dE to picture 39.68, to hand undefined
+ballpoint-parrish-rembrandt: 4832 strokes, 6 s, dE to picture 30.77, to hand undefined

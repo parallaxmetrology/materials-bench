@@ -1,0 +1,4 @@
+half pen           {"float":[false,false],"p0":46669,"lost_wet":-22.9,"lost_fix":-2.4,"lost":-24.8,"water10":[10.1,0.329,0.394],"L":4.8}
+32 pen             {"float":[true,true],"p0":47659,"lost_wet":-0.2,"lost_fix":0,"lost":-0.2,"water10":[10.1,0.393,0.394],"L":4.4}
+half pen+wash      {"float":[false,false],"p0":49879,"lost_wet":-50.1,"lost_fix":-2.5,"lost":-51.3,"water10":[10.1,0.326,0.394],"L":26.4}
+32 pen+wash        {"float":[true,true],"p0":51981,"lost_wet":-8.5,"lost_fix":0,"lost":-8.5,"water10":[10.1,0.391,0.394],"L":2.9}

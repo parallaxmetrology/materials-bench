@@ -1,0 +1,4 @@
+as upstream            {"switches":{"FI":false,"FW":false,"AF":false},"horizontal":[[49.9,562],[49.2,503],[50.8,490]],"vertical":[[37.3,573],[39.9,563],[42.6,545]]}
+aspect fix only        {"switches":{"FI":false,"FW":false,"AF":true},"horizontal":[[37.9,675],[39,591],[39,585]],"vertical":[[40.3,561],[39.1,569],[41.9,554]]}
+32-bit only            {"switches":{"FI":true,"FW":true,"AF":false},"horizontal":[[32.4,717],[31.6,655],[33.3,647]],"vertical":[[19.4,765],[20.3,736],[22.9,720]]}
+32-bit + aspect fix    {"switches":{"FI":true,"FW":true,"AF":true},"horizontal":[[19.1,840],[22,732],[19.8,755]],"vertical":[[21.6,730],[21.2,727],[21.7,720]]}

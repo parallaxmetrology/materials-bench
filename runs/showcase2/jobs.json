@@ -1,0 +1,66 @@
+[
+ {
+  "medium": "pencil",
+  "hand": "Ingres",
+  "pic": "Ingres",
+  "seed": 11,
+  "name": "pencil-ingres",
+  "ink": "hand"
+ },
+ {
+  "medium": "pencil",
+  "hand": "Menzel",
+  "pic": "Menzel",
+  "seed": 11,
+  "name": "pencil-menzel",
+  "ink": "hand"
+ },
+ {
+  "medium": "charcoal",
+  "hand": "Kollwitz",
+  "pic": "Kollwitz",
+  "seed": 11,
+  "name": "charcoal-kollwitz",
+  "ink": "hand"
+ },
+ {
+  "medium": "charcoal",
+  "hand": "Degas, charcoal",
+  "pic": "Degas, Portrait",
+  "seed": 11,
+  "name": "charcoal-degas",
+  "ink": "hand"
+ },
+ {
+  "medium": "brushline",
+  "hand": "Hokusai",
+  "pic": "Hokusai",
+  "seed": 11,
+  "name": "brushline-hokusai",
+  "ink": "hand"
+ },
+ {
+  "medium": "brushline",
+  "hand": "Ky\u014dsai",
+  "pic": "Ky\u014dsai",
+  "seed": 11,
+  "name": "brushline-kyosai",
+  "ink": "hand"
+ },
+ {
+  "medium": "ballpoint",
+  "hand": "Van Gogh",
+  "pic": "Van Gogh",
+  "seed": 11,
+  "name": "ballpoint-vangogh",
+  "ink": "hand"
+ },
+ {
+  "medium": "ballpoint",
+  "hand": "Russell Parrish",
+  "pic": "Rembrandt",
+  "seed": 11,
+  "name": "ballpoint-parrish-rembrandt",
+  "ink": "hand"
+ }
+]

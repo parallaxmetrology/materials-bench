@@ -1,0 +1,12 @@
+{
+ "runs/pinned-isolate2/S-homer-hurricane_s11.png": {
+  "median_px": 3.5,
+  "crisp_share": 0.148,
+  "edges": 3000
+ },
+ "runs/pinned-isolate2/S-homer-cezanne_s11.png": {
+  "median_px": 3.75,
+  "crisp_share": 0.106,
+  "edges": 3000
+ }
+}

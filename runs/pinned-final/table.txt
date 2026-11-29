@@ -1,0 +1,10 @@
+setting                    dE     dL  strokes   char  crisp   band_1 chroma_fine value_spread edge_kurt
+Y-homer-hurricane       12.14   -1.1     1200   0.83  14.6%     -2.2        -1.0         +0.5      -1.2
+Y-homer-cezanne         16.20   +0.6     1176   1.30   9.0%     -2.8        -2.7         +1.9      -1.1
+Y-homer-gauguin         16.97   +2.5      922   1.51  10.7%     -3.2        -3.0         +2.5      -0.8
+Y-homeredge-hurricane   11.99   +0.0     1200   1.02  11.0%     -2.7        -1.9         +0.5      -1.2
+Y-homeredge-cezanne     16.21   +2.0     1200   1.26  10.6%     -2.7        -2.7         +1.7      -1.0
+Y-homeredge-gauguin     16.13   +3.3     1183   1.33  10.2%     -3.0        -3.2         +2.4      -0.6
+Y-hokusai-hurricane     12.18   +2.5     1200   1.02  11.0%     -2.6        -2.2         +0.4      -1.3
+Y-hokusai-cezanne       16.97   +4.1     1200   1.25  11.2%     -2.7        -2.3         +1.5      -1.1
+Y-hokusai-gauguin       16.81   +5.5     1200   1.35  11.4%     -3.0        -3.1         +2.2      -0.6

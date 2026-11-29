@@ -1,0 +1,1 @@
+Showcase drawings, dry media (2026-11-28): each with a hand that suits it, on that artist's own studio picture (or Rembrandt for Russell Parrish's pen), in the hand's own ink. Rerun of the dry jobs of ../showcase after bench_run learned to read the drawing samples.

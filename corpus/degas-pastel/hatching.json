@@ -1,0 +1,37 @@
+{
+ "sheets": 20,
+ "windows": 6235,
+ "hatched_share_median": 0.262,
+ "angle_mode_deg": -85.0,
+ "angle_hist": [
+  945,
+  670,
+  402,
+  324,
+  307,
+  264,
+  207,
+  226,
+  355,
+  303,
+  184,
+  124,
+  134,
+  156,
+  207,
+  294,
+  380,
+  753
+ ],
+ "spacing_px": 14.0,
+ "spacing_iqr": [
+  8.0,
+  26.0
+ ],
+ "length_px": 49.0,
+ "length_iqr": [
+  28.0,
+  87.0
+ ],
+ "line_width_px": 6.0
+}

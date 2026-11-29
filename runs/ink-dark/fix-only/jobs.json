@@ -1,0 +1,10 @@
+[
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 11,
+  "pre": "(async()=>{(await import('/media/inkwash-exact.js')).inkwashExact.calSpeed=null;})()",
+  "name": "fixonly-cez_s11"
+ }
+]

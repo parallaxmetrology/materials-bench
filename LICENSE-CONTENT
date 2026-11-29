@@ -1,0 +1,18 @@
+Documentation, figures and data made for this bench (README.md, NOTES.md, about.html, upstream-reports/,
+the records and images in runs/, and the hand files in learned/library/ and hands-taught/) are licensed under
+the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You may share and adapt them for any purpose, including commercially, as long as you give appropriate credit
+("Russell Parrish / Parallax Metrology"), link to the license, and indicate if changes were made.
+
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The hand files were learned from public-domain drawings, except learned/library/parrish-pen.hand.json, which was
+learned from Russell Parrish's own drawings and is released here under the same licence.
+
+The paintings and drawings in learned/samples/, learned/colour/, corpus/ and books/ are public-domain works. The
+corpus manifests (corpus/*/manifest.json) give each sheet's museum, accession number, source page and licence
+(CC0 open access at the Metropolitan Museum of Art, the Art Institute of Chicago and the Cleveland Museum of Art).
+
+Source code is licensed separately under the MIT License (see LICENSE); third-party code keeps its own licence
+(see NOTICES.md).

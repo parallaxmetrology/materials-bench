@@ -1,0 +1,208 @@
+{
+ "medium": "pencil",
+ "params": {
+  "paper": "drawing",
+  "grade": 0.5,
+  "blend": 0
+ },
+ "size": 7,
+ "pressure": 0.6,
+ "paper": [
+  95.86,
+  -0.22,
+  3.7
+ ],
+ "fL": 0.453,
+ "fC": 0.083,
+ "table": [
+  {
+   "want": [
+    38.39,
+    3.79,
+    -30.72
+   ],
+   "res": [
+    -29.82,
+    3.33,
+    -28.53
+   ]
+  },
+  {
+   "want": [
+    47.43,
+    36.74,
+    41.02
+   ],
+   "res": [
+    -24.5,
+    33.03,
+    35.72
+   ]
+  },
+  {
+   "want": [
+    74.12,
+    2.09,
+    63.19
+   ],
+   "res": [
+    0.73,
+    1.83,
+    55.79
+   ]
+  },
+  {
+   "want": [
+    35.82,
+    -24.96,
+    15.82
+   ],
+   "res": [
+    -33.62,
+    -22.52,
+    13.18
+   ]
+  },
+  {
+   "want": [
+    38.13,
+    20.98,
+    -22.3
+   ],
+   "res": [
+    -30.4,
+    18.8,
+    -20.99
+   ]
+  },
+  {
+   "want": [
+    45.84,
+    3.3,
+    12.44
+   ],
+   "res": [
+    -23.61,
+    2.9,
+    10.26
+   ]
+  },
+  {
+   "want": [
+    59.18,
+    30.17,
+    3.17
+   ],
+   "res": [
+    -11.79,
+    27.09,
+    1.89
+   ]
+  },
+  {
+   "want": [
+    17.53,
+    0,
+    0
+   ],
+   "res": [
+    -51.11,
+    -0.05,
+    -1.16
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "ink": "#3b5b8c",
+   "laid_as_is": "#b9b7b5",
+   "asked": "#00b1ff",
+   "laid_corrected": "#b9b8b5",
+   "dE_as_is": 48.47,
+   "dE_corrected": 48.62,
+   "dL_corrected": 36.35
+  },
+  {
+   "ink": "#b5542c",
+   "laid_as_is": "#b7b6b3",
+   "asked": "#ff0000",
+   "laid_corrected": "#bab9b7",
+   "dE_as_is": 60.24,
+   "dE_corrected": 60.74,
+   "dL_corrected": 27.78
+  },
+  {
+   "ink": "#d9b23a",
+   "laid_as_is": "#adacab",
+   "asked": "#d65000",
+   "laid_corrected": "#b1b0ae",
+   "dE_as_is": 62.49,
+   "dE_corrected": 62.25,
+   "dL_corrected": -2.41
+  },
+  {
+   "ink": "#2f5e3a",
+   "laid_as_is": "#b6b5b3",
+   "asked": "#004a00",
+   "laid_corrected": "#b2b1af",
+   "dE_as_is": 47.6,
+   "dE_corrected": 46.53,
+   "dL_corrected": 36.33
+  },
+  {
+   "ink": "#6a4f7e",
+   "laid_as_is": "#afaead",
+   "asked": "#0000ff",
+   "laid_corrected": "#b5b4b2",
+   "dE_as_is": 45.46,
+   "dE_corrected": 47.26,
+   "dL_corrected": 35.26
+  },
+  {
+   "ink": "#7a6a58",
+   "laid_as_is": "#aeadab",
+   "asked": "#520000",
+   "laid_corrected": "#b0afad",
+   "dE_as_is": 27.62,
+   "dE_corrected": 28.23,
+   "dL_corrected": 25.6
+  },
+  {
+   "ink": "#c27a8a",
+   "laid_as_is": "#b0aead",
+   "asked": "#ff0031",
+   "laid_corrected": "#b7b5b3",
+   "dE_as_is": 32.51,
+   "dE_corrected": 33.53,
+   "dL_corrected": 14.64
+  },
+  {
+   "ink": "#2b2b2b",
+   "laid_as_is": "#b4b2b0",
+   "asked": "#00082f",
+   "laid_corrected": "#b3b2b0",
+   "dE_as_is": 55.23,
+   "dE_corrected": 55.17,
+   "dL_corrected": 55.16
+  }
+ ],
+ "dE_as_is": 47.45,
+ "dE_first_order": 47.55,
+ "dE_corrected": 47.79,
+ "dL_corrected": 28.59,
+ "read": "whole patch",
+ "correct": false,
+ "dE_used": 47.45,
+ "variant": {},
+ "tried": [
+  {
+   "variant": {},
+   "fL": 0.453,
+   "fC": 0.083,
+   "dE_as_is": 47.45,
+   "dE_corrected": 47.79,
+   "correct": false
+  }
+ ],
+ "at": "2026-11-29T02:26:36.660Z"
+}

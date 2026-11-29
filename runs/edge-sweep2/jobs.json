@@ -1,0 +1,110 @@
+[
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"brush": "flat"
+},
+"name": "flat_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"brush": "flat"
+},
+"name": "flat_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"brush": "filbert"
+},
+"name": "filbert_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"brush": "filbert"
+},
+"name": "filbert_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"brush": "flat",
+"edge": 0.9
+},
+"name": "flat_edge90_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"brush": "flat",
+"edge": 0.9
+},
+"name": "flat_edge90_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"brush": "flat",
+"edge": 0.9,
+"bleed": 0.2
+},
+"name": "flat_edge90_bleed20_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"brush": "flat",
+"edge": 0.9,
+"bleed": 0.2
+},
+"name": "flat_edge90_bleed20_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"edge": 0.9,
+"bleed": 0.2
+},
+"name": "edge90_bleed20_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"edge": 0.9,
+"bleed": 0.2
+},
+"name": "edge90_bleed20_s23"
+}
+]

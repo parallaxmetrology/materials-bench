@@ -1,0 +1,148 @@
+[
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {},
+"name": "K_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {},
+"name": "K_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"edge": 0.9
+},
+"name": "edge90_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"edge": 0.9
+},
+"name": "edge90_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"bleed": 0.2
+},
+"name": "bleed20_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"bleed": 0.2
+},
+"name": "bleed20_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"load": 0.6,
+"water": 0.1,
+"dry": 1,
+"paper": "khadi"
+},
+"name": "water10_s11",
+"cal": "off"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"load": 0.6,
+"water": 0.1,
+"dry": 1,
+"paper": "khadi"
+},
+"name": "water10_s23",
+"cal": "off"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"brushWater": 0.05
+},
+"name": "brushW05_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"brushWater": 0.05
+},
+"name": "brushW05_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"brushWater": 0.1
+},
+"name": "brushW10_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"brushWater": 0.1
+},
+"name": "brushW10_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"brushWater": 0.05,
+"edge": 0.9
+},
+"name": "brushW05_edge90_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"brushWater": 0.05,
+"edge": 0.9
+},
+"name": "brushW05_edge90_s23"
+}
+]

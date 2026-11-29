@@ -1,0 +1,38 @@
+{
+ "artist": "Homer",
+ "about": "Winslow Homer's mature watercolours, 1880-1904, where transparent watercolour carries the image (over graphite, with the touches of opaque white, rewetting, blotting and scraping he used): Tynemouth and Gloucester, Prout's Neck, the Adirondacks, the Bahamas, Bermuda and Florida. Public domain or CC0 at source, attributed to Winslow Homer without qualification. Chosen from tools/medium_candidates.py's 54 candidates to spread across his periods and subjects. Left out: graphite drawings heightened with white (Fishing off Scarborough, Flamborough Head, Children Sitting on a Fence), the 1873 Gloucester sheets where gouache carries much of the image, and sheets mainly in opaque watercolour. Held out for testing: Hurricane, Bahamas (the Met, 1898), in corpus/homer-watercolour-heldout, not in this corpus. Fishing Boats, Key West is cropped 1-2% at each edge to remove the black border of its photograph.",
+ "met": [
+  11144,
+  11125,
+  11138,
+  11121,
+  11129,
+  11114,
+  {
+   "id": 11120,
+   "crop": [
+    0.012,
+    0.016,
+    0.99,
+    0.984
+   ]
+  }
+ ],
+ "aic": [
+  16840,
+  16837,
+  16800,
+  16818,
+  14837,
+  16772,
+  16797,
+  16823,
+  16779,
+  16812,
+  38666
+ ],
+ "cma": [
+  147393,
+  132366
+ ]
+}

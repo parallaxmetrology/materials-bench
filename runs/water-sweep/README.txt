@@ -1,0 +1,1 @@
+Tuning condition (Homer hand x Cezanne), exact pigment, drawing settings of runs/float-confirm (pigment 0.45), with the pinned front conserving water (exact: pinExact 1), the wet field at 32-bit (floatwet), or both. Baseline (neither): runs/float-confirm X-homer-cezanne and runs/float-sweep F-load45.

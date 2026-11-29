@@ -1,0 +1,19 @@
+[
+ {
+  "museum": "The Metropolitan Museum of Art",
+  "accession": "10.228.7",
+  "title": "Hurricane, Bahamas",
+  "date": "1898",
+  "medium_text": "Watercolor and graphite on off-white wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (Met Open Access)",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/DP-17779-001.jpg",
+  "page": "https://www.metmuseum.org/art/collection/search/11124",
+  "via": "museum API",
+  "file": "sheets/the-10-228-7.jpg",
+  "pixels": [
+   2400,
+   1658
+  ]
+ }
+]

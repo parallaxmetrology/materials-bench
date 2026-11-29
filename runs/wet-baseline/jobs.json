@@ -1,0 +1,212 @@
+[
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "C\u00e9zanne",
+"seed": 11,
+"name": "watercolour_cezanne_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "C\u00e9zanne",
+"seed": 23,
+"name": "watercolour_cezanne_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "C\u00e9zanne",
+"seed": 37,
+"name": "watercolour_cezanne_s37"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "Gauguin",
+"seed": 11,
+"name": "watercolour_gauguin_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "Gauguin",
+"seed": 23,
+"name": "watercolour_gauguin_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "Gauguin",
+"seed": 37,
+"name": "watercolour_gauguin_s37"
+},
+{
+"medium": "inkwash",
+"hand": "Hokusai",
+"pic": "C\u00e9zanne",
+"seed": 11,
+"name": "inkwash_cezanne_s11"
+},
+{
+"medium": "inkwash",
+"hand": "Hokusai",
+"pic": "C\u00e9zanne",
+"seed": 23,
+"name": "inkwash_cezanne_s23"
+},
+{
+"medium": "inkwash",
+"hand": "Hokusai",
+"pic": "C\u00e9zanne",
+"seed": 37,
+"name": "inkwash_cezanne_s37"
+},
+{
+"medium": "inkwash",
+"hand": "Hokusai",
+"pic": "Gauguin",
+"seed": 11,
+"name": "inkwash_gauguin_s11"
+},
+{
+"medium": "inkwash",
+"hand": "Hokusai",
+"pic": "Gauguin",
+"seed": 23,
+"name": "inkwash_gauguin_s23"
+},
+{
+"medium": "inkwash",
+"hand": "Hokusai",
+"pic": "Gauguin",
+"seed": 37,
+"name": "inkwash_gauguin_s37"
+},
+{
+"medium": "oil",
+"hand": "Van Gogh",
+"pic": "C\u00e9zanne",
+"seed": 11,
+"name": "oil_cezanne_s11"
+},
+{
+"medium": "oil",
+"hand": "Van Gogh",
+"pic": "C\u00e9zanne",
+"seed": 23,
+"name": "oil_cezanne_s23"
+},
+{
+"medium": "oil",
+"hand": "Van Gogh",
+"pic": "C\u00e9zanne",
+"seed": 37,
+"name": "oil_cezanne_s37"
+},
+{
+"medium": "oil",
+"hand": "Van Gogh",
+"pic": "Gauguin",
+"seed": 11,
+"name": "oil_gauguin_s11"
+},
+{
+"medium": "oil",
+"hand": "Van Gogh",
+"pic": "Gauguin",
+"seed": 23,
+"name": "oil_gauguin_s23"
+},
+{
+"medium": "oil",
+"hand": "Van Gogh",
+"pic": "Gauguin",
+"seed": 37,
+"name": "oil_gauguin_s37"
+},
+{
+"medium": "acrylic",
+"hand": "Van Gogh",
+"pic": "C\u00e9zanne",
+"seed": 11,
+"name": "acrylic_cezanne_s11"
+},
+{
+"medium": "acrylic",
+"hand": "Van Gogh",
+"pic": "C\u00e9zanne",
+"seed": 23,
+"name": "acrylic_cezanne_s23"
+},
+{
+"medium": "acrylic",
+"hand": "Van Gogh",
+"pic": "C\u00e9zanne",
+"seed": 37,
+"name": "acrylic_cezanne_s37"
+},
+{
+"medium": "acrylic",
+"hand": "Van Gogh",
+"pic": "Gauguin",
+"seed": 11,
+"name": "acrylic_gauguin_s11"
+},
+{
+"medium": "acrylic",
+"hand": "Van Gogh",
+"pic": "Gauguin",
+"seed": 23,
+"name": "acrylic_gauguin_s23"
+},
+{
+"medium": "acrylic",
+"hand": "Van Gogh",
+"pic": "Gauguin",
+"seed": 37,
+"name": "acrylic_gauguin_s37"
+},
+{
+"medium": "knife",
+"hand": "Van Gogh",
+"pic": "C\u00e9zanne",
+"seed": 11,
+"name": "knife_cezanne_s11"
+},
+{
+"medium": "knife",
+"hand": "Van Gogh",
+"pic": "C\u00e9zanne",
+"seed": 23,
+"name": "knife_cezanne_s23"
+},
+{
+"medium": "knife",
+"hand": "Van Gogh",
+"pic": "C\u00e9zanne",
+"seed": 37,
+"name": "knife_cezanne_s37"
+},
+{
+"medium": "knife",
+"hand": "Van Gogh",
+"pic": "Gauguin",
+"seed": 11,
+"name": "knife_gauguin_s11"
+},
+{
+"medium": "knife",
+"hand": "Van Gogh",
+"pic": "Gauguin",
+"seed": 23,
+"name": "knife_gauguin_s23"
+},
+{
+"medium": "knife",
+"hand": "Van Gogh",
+"pic": "Gauguin",
+"seed": 37,
+"name": "knife_gauguin_s37"
+}
+]

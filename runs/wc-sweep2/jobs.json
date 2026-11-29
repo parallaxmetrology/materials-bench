@@ -1,0 +1,158 @@
+[
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"dry": 1
+},
+"name": "dry100_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"dry": 1
+},
+"name": "dry100_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"dry": 1,
+"bleed": 0.2
+},
+"name": "dry100_bleed20_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"dry": 1,
+"bleed": 0.2
+},
+"name": "dry100_bleed20_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"dryEvery": 25
+},
+"name": "every25_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"dryEvery": 25
+},
+"name": "every25_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"dryEvery": 10
+},
+"name": "every10_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"dryEvery": 10
+},
+"name": "every10_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"dryEvery": 25,
+"dry": 1
+},
+"name": "every25_dry100_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"dryEvery": 25,
+"dry": 1
+},
+"name": "every25_dry100_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dryEvery": 25
+},
+"cal": "off",
+"name": "load60_every25_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dryEvery": 25
+},
+"cal": "off",
+"name": "load60_every25_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 11,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1
+},
+"cal": "off",
+"name": "load60_dry100_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 23,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1
+},
+"cal": "off",
+"name": "load60_dry100_s23"
+}
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "file": "degas-pastel-value.hand.json",
+  "name": "Degas, pastel (taught in value)",
+  "artist": "Edgar Degas",
+  "medium": "degas",
+  "marks": 16,
+  "sources": 20,
+  "fingerprint": "106e0f06d8c2a610fc5cb5d8632aa87c4197890b3a9e793c5d915eb2aaca2db6",
+  "made": "2026-11-26",
+  "taughtIn": "value"
+ },
+ {
+  "file": "degas-pastel-colour.hand.json",
+  "name": "Degas, pastel (taught in colour)",
+  "artist": "Edgar Degas",
+  "medium": "degas",
+  "marks": 17,
+  "sources": 20,
+  "fingerprint": "51b31708b6ced77198d72e2922176ffb56f29e0d21993e5faacfb70c85635146",
+  "made": "2026-11-26",
+  "taughtIn": "colour"
+ },
+ {
+  "file": "degas-pastel-medium.hand.json",
+  "name": "Degas, pastel (taught through the bench pastel)",
+  "artist": "Edgar Degas",
+  "medium": "degas",
+  "marks": 14,
+  "sources": 20,
+  "fingerprint": "2404ff5c655eff755c8cd7adf595810c9a882d7f4fd1b7e6dd5f82a70e263826",
+  "made": "2026-11-26",
+  "taughtIn": "medium"
+ },
+ {
+  "file": "degas-charcoal-hatching.hand.json",
+  "name": "Degas, charcoal + measured pastel hatching",
+  "artist": "Edgar Degas",
+  "medium": "degas",
+  "marks": 18,
+  "sources": 21,
+  "made": "2026-10-13",
+  "taughtIn": "plus measured hatching"
+ },
+ {
+  "file": "homer-watercolour.hand.json",
+  "name": "Homer, watercolour (taught in colour, as glazes)",
+  "artist": "Winslow Homer",
+  "medium": "homer",
+  "marks": 17,
+  "sources": 20,
+  "fingerprint": "8067cd16a64369c56e7582c638749b1168f471c0fceacaee8bd7b5c34cecc975",
+  "made": "2026-11-26",
+  "taughtIn": "colour-glaze"
+ },
+ {
+  "file": "homer-watercolour-edges.hand.json",
+  "name": "Homer, watercolour (edges priced as line)",
+  "artist": "Winslow Homer",
+  "medium": "homeredge",
+  "marks": 15,
+  "sources": 20,
+  "fingerprint": "1175de19f3d2bda25365cf2fb9af76beb6587dbce5e180b8059921a880c187b7",
+  "made": "2026-11-27",
+  "taughtIn": "colour-glaze"
+ }
+]

@@ -1,0 +1,210 @@
+{
+ "corpus": "books/homer-watercolour",
+ "sheets": 20,
+ "mean": {
+  "band_1": 0.1623,
+  "band_2": 0.1787,
+  "band_4": 0.2623,
+  "band_8": 0.3967,
+  "coherence_q50": 0.7844,
+  "coherence_q90": 0.9553,
+  "hatch": 0.8224,
+  "edge_kurtosis": 14.0939,
+  "chroma_fine": 0.3777,
+  "value_spread": 0.5684
+ },
+ "sd": {
+  "band_1": 0.0282,
+  "band_2": 0.0238,
+  "band_4": 0.0163,
+  "band_8": 0.0516,
+  "coherence_q50": 0.0614,
+  "coherence_q90": 0.0198,
+  "hatch": 0.0497,
+  "edge_kurtosis": 6.1122,
+  "chroma_fine": 0.0592,
+  "value_spread": 0.0998
+ },
+ "images": {
+  "hokusai_cezanne_s11.png": {
+   "distance": 2.087,
+   "z": {
+    "band_1": -3.94,
+    "band_2": -1.49,
+    "band_4": 3.04,
+    "band_8": 1.88,
+    "coherence_q50": 1.05,
+    "coherence_q90": 0.53,
+    "hatch": -1.59,
+    "edge_kurtosis": -1.18,
+    "chroma_fine": -3.0,
+    "value_spread": 3.17
+   }
+  },
+  "hokusai_cezanne_s23.png": {
+   "distance": 2.089,
+   "z": {
+    "band_1": -4.03,
+    "band_2": -1.54,
+    "band_4": 3.23,
+    "band_8": 1.89,
+    "coherence_q50": 1.02,
+    "coherence_q90": 0.54,
+    "hatch": -1.55,
+    "edge_kurtosis": -1.16,
+    "chroma_fine": -2.71,
+    "value_spread": 3.22
+   }
+  },
+  "hokusai_cezanne_s37.png": {
+   "distance": 2.159,
+   "z": {
+    "band_1": -4.02,
+    "band_2": -1.62,
+    "band_4": 3.08,
+    "band_8": 1.97,
+    "coherence_q50": 1.06,
+    "coherence_q90": 0.6,
+    "hatch": -1.56,
+    "edge_kurtosis": -1.35,
+    "chroma_fine": -2.97,
+    "value_spread": 3.38
+   }
+  },
+  "hokusai_hurricane_s11.png": {
+   "distance": 1.971,
+   "z": {
+    "band_1": -3.92,
+    "band_2": -1.96,
+    "band_4": 2.06,
+    "band_8": 2.39,
+    "coherence_q50": 1.21,
+    "coherence_q90": 0.87,
+    "hatch": -0.5,
+    "edge_kurtosis": -0.98,
+    "chroma_fine": -3.41,
+    "value_spread": 2.41
+   }
+  },
+  "hokusai_hurricane_s23.png": {
+   "distance": 2.043,
+   "z": {
+    "band_1": -3.97,
+    "band_2": -2.03,
+    "band_4": 2.16,
+    "band_8": 2.41,
+    "coherence_q50": 1.09,
+    "coherence_q90": 0.83,
+    "hatch": -0.9,
+    "edge_kurtosis": -1.14,
+    "chroma_fine": -3.47,
+    "value_spread": 2.43
+   }
+  },
+  "hokusai_hurricane_s37.png": {
+   "distance": 1.877,
+   "z": {
+    "band_1": -4.03,
+    "band_2": -2.34,
+    "band_4": 1.38,
+    "band_8": 2.84,
+    "coherence_q50": 1.1,
+    "coherence_q90": 0.85,
+    "hatch": -0.43,
+    "edge_kurtosis": -0.87,
+    "chroma_fine": -2.64,
+    "value_spread": 2.29
+   }
+  },
+  "homer_cezanne_s11.png": {
+   "distance": 2.255,
+   "z": {
+    "band_1": -4.43,
+    "band_2": -2.39,
+    "band_4": 2.53,
+    "band_8": 2.72,
+    "coherence_q50": 1.06,
+    "coherence_q90": 0.71,
+    "hatch": -0.93,
+    "edge_kurtosis": -0.71,
+    "chroma_fine": -3.47,
+    "value_spread": 3.61
+   }
+  },
+  "homer_cezanne_s23.png": {
+   "distance": 2.379,
+   "z": {
+    "band_1": -4.55,
+    "band_2": -2.73,
+    "band_4": 2.25,
+    "band_8": 3.03,
+    "coherence_q50": 1.09,
+    "coherence_q90": 0.71,
+    "hatch": -1.31,
+    "edge_kurtosis": -0.92,
+    "chroma_fine": -3.61,
+    "value_spread": 3.59
+   }
+  },
+  "homer_cezanne_s37.png": {
+   "distance": 2.227,
+   "z": {
+    "band_1": -4.46,
+    "band_2": -2.44,
+    "band_4": 2.53,
+    "band_8": 2.76,
+    "coherence_q50": 0.95,
+    "coherence_q90": 0.66,
+    "hatch": -1.09,
+    "edge_kurtosis": -0.55,
+    "chroma_fine": -3.22,
+    "value_spread": 3.61
+   }
+  },
+  "homer_hurricane_s11.png": {
+   "distance": 1.805,
+   "z": {
+    "band_1": -4.13,
+    "band_2": -2.26,
+    "band_4": 1.79,
+    "band_8": 2.73,
+    "coherence_q50": 0.8,
+    "coherence_q90": 0.61,
+    "hatch": -0.92,
+    "edge_kurtosis": -0.04,
+    "chroma_fine": -2.9,
+    "value_spread": 1.87
+   }
+  },
+  "homer_hurricane_s23.png": {
+   "distance": 1.89,
+   "z": {
+    "band_1": -4.24,
+    "band_2": -2.54,
+    "band_4": 1.78,
+    "band_8": 2.91,
+    "coherence_q50": 0.84,
+    "coherence_q90": 0.62,
+    "hatch": -0.74,
+    "edge_kurtosis": -0.44,
+    "chroma_fine": -3.15,
+    "value_spread": 1.65
+   }
+  },
+  "homer_hurricane_s37.png": {
+   "distance": 1.874,
+   "z": {
+    "band_1": -4.18,
+    "band_2": -2.42,
+    "band_4": 1.65,
+    "band_8": 2.87,
+    "coherence_q50": 0.77,
+    "coherence_q90": 0.48,
+    "hatch": -1.03,
+    "edge_kurtosis": -0.35,
+    "chroma_fine": -3.39,
+    "value_spread": 1.61
+   }
+  }
+ }
+}

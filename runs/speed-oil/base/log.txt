@@ -1,0 +1,9 @@
+calibrated oil in 112 s: variant {"load":1,"model":"rgb"}, dE 0.36
+base-oil-cez_s11: 1200 strokes, 139 s, dE to picture 18.71, to hand 0.68
+base-oil-gau_s11: 1200 strokes, 144 s, dE to picture 23.02, to hand 1.34
+calibrated acrylic in 112 s: variant {"load":1,"model":"rgb"}, dE 0.61
+base-acrylic-cez_s11: 1200 strokes, 134 s, dE to picture 16.66, to hand 0.86
+base-acrylic-gau_s11: 1200 strokes, 138 s, dE to picture 20.93, to hand 1.54
+calibrated knife in 38 s: variant {}, dE 1.6
+base-knife-cez_s11: 1200 strokes, 142 s, dE to picture 17.46, to hand 0.95
+base-knife-gau_s11: 1200 strokes, 142 s, dE to picture 20.75, to hand 1.7

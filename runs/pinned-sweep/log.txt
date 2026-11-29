@@ -1,0 +1,15 @@
+P0-homer-cezanne_s11: 1027 strokes, 115 s, dE to picture 17.26, to hand 1.37
+P0-homer-cezanne_s23: 968 strokes, 109 s, dE to picture 17.32, to hand 1.69
+P0-homer-cezanne_s37: 897 strokes, 106 s, dE to picture 17.33, to hand 1.93
+P1-homer-cezanne_s11: 951 strokes, 109 s, dE to picture 16.86, to hand 1.65
+P1-homer-cezanne_s23: 862 strokes, 103 s, dE to picture 17.12, to hand 1.7
+P1-homer-cezanne_s37: 951 strokes, 108 s, dE to picture 17.11, to hand 1.56
+P2-homer-cezanne_s11: 1200 strokes, 181 s, dE to picture 32.49, to hand 2.1
+P2-homer-cezanne_s23: 1200 strokes, 184 s, dE to picture 39.55, to hand 2.47
+P2-homer-cezanne_s37: 1200 strokes, 189 s, dE to picture 36.29, to hand 2.34
+P3-homer-cezanne_s11: 1200 strokes, 153 s, dE to picture 18.13, to hand 1.61
+P3-homer-cezanne_s23: 1200 strokes, 152 s, dE to picture 17.81, to hand 1.63
+P3-homer-cezanne_s37: 1200 strokes, 157 s, dE to picture 18.42, to hand 1.64
+P4-homer-cezanne_s11: 1200 strokes, 183 s, dE to picture 31.39, to hand 2.04
+P4-homer-cezanne_s23: 1200 strokes, 177 s, dE to picture 33.33, to hand 1.97
+P4-homer-cezanne_s37: 1200 strokes, 165 s, dE to picture 26.74, to hand 1.84

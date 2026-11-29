@@ -1,0 +1,137 @@
+{
+ "runs/pinned-final/Y-homer-hurricane_s11.png": {
+  "median_px": 4.25,
+  "crisp_share": 0.136,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homer-hurricane_s23.png": {
+  "median_px": 4.25,
+  "crisp_share": 0.148,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homer-hurricane_s37.png": {
+  "median_px": 3.75,
+  "crisp_share": 0.155,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homer-cezanne_s11.png": {
+  "median_px": 5.0,
+  "crisp_share": 0.081,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homer-cezanne_s23.png": {
+  "median_px": 4.75,
+  "crisp_share": 0.093,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homer-cezanne_s37.png": {
+  "median_px": 4.5,
+  "crisp_share": 0.095,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homer-gauguin_s11.png": {
+  "median_px": 4.75,
+  "crisp_share": 0.088,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homer-gauguin_s23.png": {
+  "median_px": 4.25,
+  "crisp_share": 0.114,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homer-gauguin_s37.png": {
+  "median_px": 4.75,
+  "crisp_share": 0.119,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homeredge-hurricane_s11.png": {
+  "median_px": 4.5,
+  "crisp_share": 0.104,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homeredge-hurricane_s23.png": {
+  "median_px": 4.5,
+  "crisp_share": 0.117,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homeredge-hurricane_s37.png": {
+  "median_px": 4.75,
+  "crisp_share": 0.108,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homeredge-cezanne_s11.png": {
+  "median_px": 4.25,
+  "crisp_share": 0.089,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homeredge-cezanne_s23.png": {
+  "median_px": 4.0,
+  "crisp_share": 0.122,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homeredge-cezanne_s37.png": {
+  "median_px": 4.0,
+  "crisp_share": 0.107,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homeredge-gauguin_s11.png": {
+  "median_px": 5.0,
+  "crisp_share": 0.104,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homeredge-gauguin_s23.png": {
+  "median_px": 4.25,
+  "crisp_share": 0.119,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-homeredge-gauguin_s37.png": {
+  "median_px": 4.75,
+  "crisp_share": 0.083,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-hokusai-hurricane_s11.png": {
+  "median_px": 4.75,
+  "crisp_share": 0.097,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-hokusai-hurricane_s23.png": {
+  "median_px": 4.75,
+  "crisp_share": 0.112,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-hokusai-hurricane_s37.png": {
+  "median_px": 4.5,
+  "crisp_share": 0.12,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-hokusai-cezanne_s11.png": {
+  "median_px": 4.25,
+  "crisp_share": 0.108,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-hokusai-cezanne_s23.png": {
+  "median_px": 4.25,
+  "crisp_share": 0.106,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-hokusai-cezanne_s37.png": {
+  "median_px": 4.0,
+  "crisp_share": 0.121,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-hokusai-gauguin_s11.png": {
+  "median_px": 4.25,
+  "crisp_share": 0.123,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-hokusai-gauguin_s23.png": {
+  "median_px": 3.75,
+  "crisp_share": 0.114,
+  "edges": 3000
+ },
+ "runs/pinned-final/Y-hokusai-gauguin_s37.png": {
+  "median_px": 4.0,
+  "crisp_share": 0.106,
+  "edges": 3000
+ }
+}

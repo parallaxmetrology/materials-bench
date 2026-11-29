@@ -1,0 +1,9 @@
+W-exact-homer-cezanne_s11: 1155 strokes, 139 s, dE to picture 16.02, to hand 1.08
+W-exact-homer-cezanne_s23: 1184 strokes, 142 s, dE to picture 16.19, to hand 1.21
+W-exact-homer-cezanne_s37: 1189 strokes, 141 s, dE to picture 16.18, to hand 1.28
+W-floatwet-homer-cezanne_s11: 1151 strokes, 141 s, dE to picture 15.95, to hand 1
+W-floatwet-homer-cezanne_s23: 1169 strokes, 143 s, dE to picture 16.24, to hand 1.15
+W-floatwet-homer-cezanne_s37: 1160 strokes, 142 s, dE to picture 16.38, to hand 1.24
+W-both-homer-cezanne_s11: 1092 strokes, 132 s, dE to picture 16.09, to hand 1.22
+W-both-homer-cezanne_s23: 1063 strokes, 135 s, dE to picture 16.21, to hand 1.18
+W-both-homer-cezanne_s37: 1135 strokes, 140 s, dE to picture 15.92, to hand 1

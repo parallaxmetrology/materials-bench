@@ -1,0 +1,6 @@
+half-cez_s11: 1200 strokes, 242 s, dE to picture 18.31, to hand 0.73
+half-cez_s23: 1168 strokes, 237 s, dE to picture 17.76, to hand 0.93
+half-cez_s37: 1198 strokes, 243 s, dE to picture 17.8, to hand 0.96
+half-gau_s11: 1080 strokes, 222 s, dE to picture 19.02, to hand 1.77
+half-gau_s23: 1050 strokes, 218 s, dE to picture 18.85, to hand 1.64
+half-gau_s37: 1147 strokes, 231 s, dE to picture 19.14, to hand 1.64

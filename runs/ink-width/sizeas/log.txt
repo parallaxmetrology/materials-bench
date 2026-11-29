@@ -1,0 +1,8 @@
+calibrated inkwash-exact in 139 s: variant {"strength":0.25}, dE 1.35
+sizeas-cez_s11: attempt 1 failed (timed out after 20 min); reopening the page
+sizeas-cez_s11: 1063 strokes, 216 s, dE to picture 17.93, to hand 0.75
+sizeas-cez_s23: 1041 strokes, 214 s, dE to picture 17.92, to hand 0.78
+sizeas-cez_s37: 1074 strokes, 218 s, dE to picture 17.82, to hand 0.83
+sizeas-gau_s11: 980 strokes, 203 s, dE to picture 19, to hand 1.66
+sizeas-gau_s23: 965 strokes, 202 s, dE to picture 18.55, to hand 1.51
+sizeas-gau_s37: 903 strokes, 193 s, dE to picture 18.66, to hand 1.33

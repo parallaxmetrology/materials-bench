@@ -1,0 +1,24 @@
+[
+  {
+    "id": "hh-01",
+    "title": "Hurricane, Bahamas",
+    "date": "1898",
+    "collection": "The Metropolitan Museum of Art",
+    "accession": "10.228.7",
+    "medium_text": "Watercolor and graphite on off-white wove paper",
+    "source": "https://www.metmuseum.org/art/collection/search/11124",
+    "license": "CC0 (Met Open Access)",
+    "via": "museum API",
+    "short": "hurricane, bahamas",
+    "rgb": [
+      140,
+      65,
+      33
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  }
+]

@@ -1,0 +1,116 @@
+[
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 11,
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 0,
+   "pool": 0,
+   "rim": 0
+  },
+  "name": "A-pin0pool0-homer-cezanne_s11"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 23,
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 0,
+   "pool": 0,
+   "rim": 0
+  },
+  "name": "A-pin0pool0-homer-cezanne_s23"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 37,
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 0,
+   "pool": 0,
+   "rim": 0
+  },
+  "name": "A-pin0pool0-homer-cezanne_s37"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 11,
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 0,
+   "rim": 0
+  },
+  "name": "A-pin1pool0-homer-cezanne_s11"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 23,
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 0,
+   "rim": 0
+  },
+  "name": "A-pin1pool0-homer-cezanne_s23"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 37,
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 0,
+   "rim": 0
+  },
+  "name": "A-pin1pool0-homer-cezanne_s37"
+ }
+]

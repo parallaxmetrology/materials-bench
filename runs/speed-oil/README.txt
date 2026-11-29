@@ -1,0 +1,1 @@
+Oil, acrylic, knife: does calibrating at the hands stroke speed (calSpeed 1.2 px/ms) help? base/: as the bench is (calibration strokes 0.18 px/ms), seed 11, same session. cal12/: calSpeed 1.2 set by pre, three seeds. Van Goghs reed pen, Cezanne and Gauguin, as runs/wet-baseline.

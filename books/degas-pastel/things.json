@@ -1,0 +1,442 @@
+[
+  {
+    "id": "dp-01",
+    "title": "Beach at Low Tide (Mouth of the River)",
+    "date": "1869",
+    "collection": "Art Institute of Chicago",
+    "accession": "2013.164",
+    "medium_text": "Pastel on light brown wove paper",
+    "source": "https://www.artic.edu/artworks/218848",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "beach at low tide (mouth of ",
+    "rgb": [
+      140,
+      65,
+      33
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-02",
+    "title": "Dancer Stretching at the Bar",
+    "date": "1877/80",
+    "collection": "Art Institute of Chicago",
+    "accession": "1933.1229",
+    "medium_text": "Pastel with estompe on cream laid paper",
+    "source": "https://www.artic.edu/artworks/16758",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "dancer stretching at the bar",
+    "rgb": [
+      174,
+      120,
+      41
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-03",
+    "title": "Violinist, Study for \"The Dance Lesson\"",
+    "date": "ca. 1878–79",
+    "collection": "The Metropolitan Museum of Art",
+    "accession": "19.51.1",
+    "medium_text": "Pastel and charcoal; squared in charcoal; letterpress printing on verso",
+    "source": "https://www.metmuseum.org/art/collection/search/333807",
+    "license": "CC0 (Met Open Access)",
+    "via": "museum API",
+    "short": "violinist, study for \"the da",
+    "rgb": [
+      140,
+      130,
+      33
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-04",
+    "title": "Portrait of Madame Dietz-Monnin",
+    "date": "ca. 1879",
+    "collection": "The Metropolitan Museum of Art",
+    "accession": "2021.28.2",
+    "medium_text": "Pastel on toned greenish gray paper",
+    "source": "https://www.metmuseum.org/art/collection/search/330129",
+    "license": "CC0 (Met Open Access)",
+    "via": "museum API",
+    "short": "portrait of madame dietz-mon",
+    "rgb": [
+      147,
+      174,
+      41
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-05",
+    "title": "The Star",
+    "date": "1879/81",
+    "collection": "Art Institute of Chicago",
+    "accession": "1980.414",
+    "medium_text": "Pastel on cream wove paper, edge mounted on board",
+    "source": "https://www.artic.edu/artworks/60656",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "the star",
+    "rgb": [
+      87,
+      140,
+      33
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-06",
+    "title": "Bather Drying Herself",
+    "date": "ca. 1883–84",
+    "collection": "The Metropolitan Museum of Art",
+    "accession": "19.51.2",
+    "medium_text": "Charcoal and pastel on off-white laid paper",
+    "source": "https://www.metmuseum.org/art/collection/search/333808",
+    "license": "CC0 (Met Open Access)",
+    "via": "museum API",
+    "short": "bather drying herself",
+    "rgb": [
+      67,
+      174,
+      41
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-07",
+    "title": "Bather Sponging Her Knee",
+    "date": "ca. 1883–84",
+    "collection": "The Metropolitan Museum of Art",
+    "accession": "19.51.3",
+    "medium_text": "Charcoal, pastel, and gray wash on off-white laid paper",
+    "source": "https://www.metmuseum.org/art/collection/search/333809",
+    "license": "CC0 (Met Open Access)",
+    "via": "museum API",
+    "short": "bather sponging her knee",
+    "rgb": [
+      33,
+      140,
+      44
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-08",
+    "title": "Retiring",
+    "date": "c. 1883",
+    "collection": "Art Institute of Chicago",
+    "accession": "1969.331",
+    "medium_text": "Pastel, with stumping, on cream wove paper, laid down on board",
+    "source": "https://www.artic.edu/artworks/31813",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "retiring",
+    "rgb": [
+      41,
+      174,
+      94
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-09",
+    "title": "The Bathers",
+    "date": "1885/95",
+    "collection": "Art Institute of Chicago",
+    "accession": "1955.495",
+    "medium_text": "Pastel and charcoal on tan wove paper",
+    "source": "https://www.artic.edu/artworks/83644",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "the bathers",
+    "rgb": [
+      33,
+      140,
+      108
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-10",
+    "title": "Harlequin",
+    "date": "1885",
+    "collection": "Art Institute of Chicago",
+    "accession": "1962.74",
+    "medium_text": "Pastel on cream laid paper, pieced at bottom and right and laid down on board",
+    "source": "https://www.artic.edu/artworks/88370",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "harlequin",
+    "rgb": [
+      41,
+      174,
+      174
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-11",
+    "title": "Dancer at the Bar (on Point)",
+    "date": "c. 1885",
+    "collection": "Art Institute of Chicago",
+    "accession": "1923.292",
+    "medium_text": "Charcoal with pastel and estompe on tan laid paper",
+    "source": "https://www.artic.edu/artworks/8321",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "dancer at the bar (on point)",
+    "rgb": [
+      33,
+      108,
+      140
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-12",
+    "title": "The Morning Bath",
+    "date": "1887/90",
+    "collection": "Art Institute of Chicago",
+    "accession": "1922.422",
+    "medium_text": "Pastel on off-white laid paper mounted on board",
+    "source": "https://www.artic.edu/artworks/81528",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "the morning bath",
+    "rgb": [
+      41,
+      94,
+      174
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-13",
+    "title": "Before the Race",
+    "date": "c. 1887–89",
+    "collection": "Cleveland Museum of Art",
+    "accession": "1958.27",
+    "medium_text": "pastel with charcoal underdrawing on tracing paper mounted on cardboard",
+    "source": "https://clevelandart.org/art/1958.27",
+    "license": "CC0 (Cleveland Open Access)",
+    "via": "museum API",
+    "short": "before the race",
+    "rgb": [
+      33,
+      44,
+      140
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-14",
+    "title": "Ludovic Lepic Holding His Dog",
+    "date": "1889",
+    "collection": "Cleveland Museum of Art",
+    "accession": "1988.93",
+    "medium_text": "pastel",
+    "source": "https://clevelandart.org/art/1988.93",
+    "license": "CC0 (Cleveland Open Access)",
+    "via": "museum API",
+    "short": "ludovic lepic holding his do",
+    "rgb": [
+      67,
+      41,
+      174
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-15",
+    "title": "Bather Drying Herself",
+    "date": "ca. 1892",
+    "collection": "The Metropolitan Museum of Art",
+    "accession": "61.101.18",
+    "medium_text": "Charcoal and pastel, heightened with white chalk, on tracing paper (mounted on cardboard)",
+    "source": "https://www.metmuseum.org/art/collection/search/334223",
+    "license": "CC0 (Met Open Access)",
+    "via": "museum API",
+    "short": "bather drying herself",
+    "rgb": [
+      87,
+      33,
+      140
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-16",
+    "title": "The Bath",
+    "date": "1892/95",
+    "collection": "Art Institute of Chicago",
+    "accession": "2013.925",
+    "medium_text": "Pastel and charcoal on off-white wove paper",
+    "source": "https://www.artic.edu/artworks/185911",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "the bath",
+    "rgb": [
+      147,
+      41,
+      174
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-17",
+    "title": "Two Dancers",
+    "date": "c. 1893–98",
+    "collection": "Art Institute of Chicago",
+    "accession": "1942.458",
+    "medium_text": "Pastel and charcoal, with stumping and burnishing, on tracing paper, pieced and laid down on cardboard",
+    "source": "https://www.artic.edu/artworks/45243",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "two dancers",
+    "rgb": [
+      140,
+      33,
+      130
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-18",
+    "title": "Breakfast after the Bath",
+    "date": "1895/98",
+    "collection": "Art Institute of Chicago",
+    "accession": "1999.365",
+    "medium_text": "Pastel on paper, laid down on board",
+    "source": "https://www.artic.edu/artworks/152712",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "breakfast after the bath",
+    "rgb": [
+      174,
+      41,
+      120
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-19",
+    "title": "Dancers",
+    "date": "c. 1896",
+    "collection": "Cleveland Museum of Art",
+    "accession": "1916.1043",
+    "medium_text": "pastel with charcoal on tracing paper mounted on paper and backed with gray board",
+    "source": "https://clevelandart.org/art/1916.1043",
+    "license": "CC0 (Cleveland Open Access)",
+    "via": "museum API",
+    "short": "dancers",
+    "rgb": [
+      140,
+      33,
+      65
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "dp-20",
+    "title": "Woman at Her Toilette",
+    "date": "1900/05",
+    "collection": "Art Institute of Chicago",
+    "accession": "1937.1033",
+    "medium_text": "Pastel on tracing paper",
+    "source": "https://www.artic.edu/artworks/25845",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "woman at her toilette",
+    "rgb": [
+      174,
+      41,
+      41
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  }
+]

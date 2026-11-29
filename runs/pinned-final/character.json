@@ -1,0 +1,435 @@
+{
+ "corpus": "books/homer-watercolour",
+ "sheets": 20,
+ "mean": {
+  "band_1": 0.1623,
+  "band_2": 0.1787,
+  "band_4": 0.2623,
+  "band_8": 0.3967,
+  "coherence_q50": 0.7844,
+  "coherence_q90": 0.9553,
+  "hatch": 0.8224,
+  "edge_kurtosis": 14.0939,
+  "chroma_fine": 0.3777,
+  "value_spread": 0.5684
+ },
+ "sd": {
+  "band_1": 0.0282,
+  "band_2": 0.0238,
+  "band_4": 0.0163,
+  "band_8": 0.0516,
+  "coherence_q50": 0.0614,
+  "coherence_q90": 0.0198,
+  "hatch": 0.0497,
+  "edge_kurtosis": 6.1122,
+  "chroma_fine": 0.0592,
+  "value_spread": 0.0998
+ },
+ "images": {
+  "Y-homer-hurricane_s11.png": {
+   "distance": 0.847,
+   "z": {
+    "band_1": -2.17,
+    "band_2": 0.67,
+    "band_4": 1.51,
+    "band_8": 0.4,
+    "coherence_q50": 0.4,
+    "coherence_q90": 0.16,
+    "hatch": -0.4,
+    "edge_kurtosis": -1.12,
+    "chroma_fine": -1.19,
+    "value_spread": 0.44
+   }
+  },
+  "Y-homer-hurricane_s23.png": {
+   "distance": 0.811,
+   "z": {
+    "band_1": -2.13,
+    "band_2": 0.67,
+    "band_4": 1.05,
+    "band_8": 0.52,
+    "coherence_q50": 0.45,
+    "coherence_q90": 0.11,
+    "hatch": -0.27,
+    "edge_kurtosis": -1.24,
+    "chroma_fine": -1.04,
+    "value_spread": 0.63
+   }
+  },
+  "Y-homer-hurricane_s37.png": {
+   "distance": 0.818,
+   "z": {
+    "band_1": -2.29,
+    "band_2": 0.51,
+    "band_4": 1.23,
+    "band_8": 0.63,
+    "coherence_q50": 0.47,
+    "coherence_q90": 0.13,
+    "hatch": -0.28,
+    "edge_kurtosis": -1.18,
+    "chroma_fine": -0.9,
+    "value_spread": 0.56
+   }
+  },
+  "Y-homer-cezanne_s11.png": {
+   "distance": 1.355,
+   "z": {
+    "band_1": -2.92,
+    "band_2": -0.3,
+    "band_4": 1.41,
+    "band_8": 1.28,
+    "coherence_q50": 0.43,
+    "coherence_q90": -0.19,
+    "hatch": -1.21,
+    "edge_kurtosis": -1.11,
+    "chroma_fine": -2.82,
+    "value_spread": 1.87
+   }
+  },
+  "Y-homer-cezanne_s23.png": {
+   "distance": 1.293,
+   "z": {
+    "band_1": -2.84,
+    "band_2": -0.1,
+    "band_4": 1.51,
+    "band_8": 1.12,
+    "coherence_q50": 0.52,
+    "coherence_q90": -0.04,
+    "hatch": -1.2,
+    "edge_kurtosis": -1.14,
+    "chroma_fine": -2.58,
+    "value_spread": 1.88
+   }
+  },
+  "Y-homer-cezanne_s37.png": {
+   "distance": 1.266,
+   "z": {
+    "band_1": -2.78,
+    "band_2": 0.11,
+    "band_4": 1.74,
+    "band_8": 0.92,
+    "coherence_q50": 0.49,
+    "coherence_q90": -0.05,
+    "hatch": -1.2,
+    "edge_kurtosis": -0.98,
+    "chroma_fine": -2.56,
+    "value_spread": 1.83
+   }
+  },
+  "Y-homer-gauguin_s11.png": {
+   "distance": 1.576,
+   "z": {
+    "band_1": -3.25,
+    "band_2": -0.84,
+    "band_4": 1.25,
+    "band_8": 1.77,
+    "coherence_q50": 0.99,
+    "coherence_q90": 0.59,
+    "hatch": -0.34,
+    "edge_kurtosis": -1.17,
+    "chroma_fine": -3.17,
+    "value_spread": 2.4
+   }
+  },
+  "Y-homer-gauguin_s23.png": {
+   "distance": 1.519,
+   "z": {
+    "band_1": -3.29,
+    "band_2": -1.12,
+    "band_4": 0.88,
+    "band_8": 2.03,
+    "coherence_q50": 0.91,
+    "coherence_q90": 0.53,
+    "hatch": -0.53,
+    "edge_kurtosis": -0.64,
+    "chroma_fine": -2.94,
+    "value_spread": 2.33
+   }
+  },
+  "Y-homer-gauguin_s37.png": {
+   "distance": 1.443,
+   "z": {
+    "band_1": -3.13,
+    "band_2": -0.91,
+    "band_4": 0.74,
+    "band_8": 1.89,
+    "coherence_q50": 0.88,
+    "coherence_q90": 0.46,
+    "hatch": -0.38,
+    "edge_kurtosis": -0.48,
+    "chroma_fine": -2.93,
+    "value_spread": 2.63
+   }
+  },
+  "Y-homeredge-hurricane_s11.png": {
+   "distance": 1.029,
+   "z": {
+    "band_1": -2.72,
+    "band_2": -0.37,
+    "band_4": 0.72,
+    "band_8": 1.43,
+    "coherence_q50": 0.63,
+    "coherence_q90": 0.33,
+    "hatch": -0.41,
+    "edge_kurtosis": -1.28,
+    "chroma_fine": -1.93,
+    "value_spread": 0.47
+   }
+  },
+  "Y-homeredge-hurricane_s23.png": {
+   "distance": 1.072,
+   "z": {
+    "band_1": -2.81,
+    "band_2": -0.49,
+    "band_4": 0.79,
+    "band_8": 1.51,
+    "coherence_q50": 0.7,
+    "coherence_q90": 0.39,
+    "hatch": -0.23,
+    "edge_kurtosis": -1.13,
+    "chroma_fine": -2.12,
+    "value_spread": 0.56
+   }
+  },
+  "Y-homeredge-hurricane_s37.png": {
+   "distance": 0.963,
+   "z": {
+    "band_1": -2.64,
+    "band_2": -0.12,
+    "band_4": 1.0,
+    "band_8": 1.18,
+    "coherence_q50": 0.72,
+    "coherence_q90": 0.43,
+    "hatch": -0.07,
+    "edge_kurtosis": -1.14,
+    "chroma_fine": -1.72,
+    "value_spread": 0.61
+   }
+  },
+  "Y-homeredge-cezanne_s11.png": {
+   "distance": 1.267,
+   "z": {
+    "band_1": -2.77,
+    "band_2": 0.23,
+    "band_4": 1.67,
+    "band_8": 0.88,
+    "coherence_q50": 0.34,
+    "coherence_q90": -0.31,
+    "hatch": -1.32,
+    "edge_kurtosis": -0.9,
+    "chroma_fine": -2.53,
+    "value_spread": 1.72
+   }
+  },
+  "Y-homeredge-cezanne_s23.png": {
+   "distance": 1.214,
+   "z": {
+    "band_1": -2.65,
+    "band_2": 0.25,
+    "band_4": 1.22,
+    "band_8": 0.94,
+    "coherence_q50": 0.41,
+    "coherence_q90": -0.19,
+    "hatch": -1.3,
+    "edge_kurtosis": -0.89,
+    "chroma_fine": -2.72,
+    "value_spread": 1.56
+   }
+  },
+  "Y-homeredge-cezanne_s37.png": {
+   "distance": 1.305,
+   "z": {
+    "band_1": -2.74,
+    "band_2": 0.27,
+    "band_4": 1.71,
+    "band_8": 0.83,
+    "coherence_q50": 0.47,
+    "coherence_q90": -0.13,
+    "hatch": -1.34,
+    "edge_kurtosis": -1.06,
+    "chroma_fine": -2.72,
+    "value_spread": 1.78
+   }
+  },
+  "Y-homeredge-gauguin_s11.png": {
+   "distance": 1.28,
+   "z": {
+    "band_1": -2.96,
+    "band_2": -0.14,
+    "band_4": 0.95,
+    "band_8": 1.38,
+    "coherence_q50": 0.68,
+    "coherence_q90": 0.21,
+    "hatch": -0.51,
+    "edge_kurtosis": -0.45,
+    "chroma_fine": -3.11,
+    "value_spread": 2.4
+   }
+  },
+  "Y-homeredge-gauguin_s23.png": {
+   "distance": 1.331,
+   "z": {
+    "band_1": -2.96,
+    "band_2": -0.32,
+    "band_4": 0.91,
+    "band_8": 1.48,
+    "coherence_q50": 0.61,
+    "coherence_q90": 0.3,
+    "hatch": -0.45,
+    "edge_kurtosis": -0.57,
+    "chroma_fine": -3.26,
+    "value_spread": 2.46
+   }
+  },
+  "Y-homeredge-gauguin_s37.png": {
+   "distance": 1.378,
+   "z": {
+    "band_1": -3.08,
+    "band_2": -0.41,
+    "band_4": 0.89,
+    "band_8": 1.59,
+    "coherence_q50": 0.77,
+    "coherence_q90": 0.37,
+    "hatch": -0.32,
+    "edge_kurtosis": -0.82,
+    "chroma_fine": -3.14,
+    "value_spread": 2.4
+   }
+  },
+  "Y-hokusai-hurricane_s11.png": {
+   "distance": 1.044,
+   "z": {
+    "band_1": -2.61,
+    "band_2": -0.29,
+    "band_4": 1.02,
+    "band_8": 1.24,
+    "coherence_q50": 0.78,
+    "coherence_q90": 0.41,
+    "hatch": -0.19,
+    "edge_kurtosis": -1.22,
+    "chroma_fine": -2.28,
+    "value_spread": 0.41
+   }
+  },
+  "Y-hokusai-hurricane_s23.png": {
+   "distance": 1.008,
+   "z": {
+    "band_1": -2.51,
+    "band_2": -0.29,
+    "band_4": 0.64,
+    "band_8": 1.3,
+    "coherence_q50": 0.58,
+    "coherence_q90": 0.28,
+    "hatch": -0.43,
+    "edge_kurtosis": -1.36,
+    "chroma_fine": -2.34,
+    "value_spread": 0.35
+   }
+  },
+  "Y-hokusai-hurricane_s37.png": {
+   "distance": 1.013,
+   "z": {
+    "band_1": -2.59,
+    "band_2": -0.39,
+    "band_4": 0.96,
+    "band_8": 1.29,
+    "coherence_q50": 0.64,
+    "coherence_q90": 0.38,
+    "hatch": -0.48,
+    "edge_kurtosis": -1.24,
+    "chroma_fine": -1.85,
+    "value_spread": 0.3
+   }
+  },
+  "Y-hokusai-cezanne_s11.png": {
+   "distance": 1.256,
+   "z": {
+    "band_1": -2.66,
+    "band_2": 0.45,
+    "band_4": 1.84,
+    "band_8": 0.66,
+    "coherence_q50": 0.47,
+    "coherence_q90": -0.19,
+    "hatch": -1.37,
+    "edge_kurtosis": -1.13,
+    "chroma_fine": -2.31,
+    "value_spread": 1.46
+   }
+  },
+  "Y-hokusai-cezanne_s23.png": {
+   "distance": 1.234,
+   "z": {
+    "band_1": -2.6,
+    "band_2": 0.43,
+    "band_4": 1.88,
+    "band_8": 0.62,
+    "coherence_q50": 0.6,
+    "coherence_q90": -0.06,
+    "hatch": -1.23,
+    "edge_kurtosis": -1.13,
+    "chroma_fine": -2.29,
+    "value_spread": 1.49
+   }
+  },
+  "Y-hokusai-cezanne_s37.png": {
+   "distance": 1.266,
+   "z": {
+    "band_1": -2.71,
+    "band_2": 0.25,
+    "band_4": 1.91,
+    "band_8": 0.76,
+    "coherence_q50": 0.49,
+    "coherence_q90": -0.17,
+    "hatch": -1.4,
+    "edge_kurtosis": -1.13,
+    "chroma_fine": -2.35,
+    "value_spread": 1.5
+   }
+  },
+  "Y-hokusai-gauguin_s11.png": {
+   "distance": 1.327,
+   "z": {
+    "band_1": -2.96,
+    "band_2": -0.41,
+    "band_4": 0.95,
+    "band_8": 1.5,
+    "coherence_q50": 0.65,
+    "coherence_q90": 0.28,
+    "hatch": -0.58,
+    "edge_kurtosis": -0.56,
+    "chroma_fine": -3.19,
+    "value_spread": 2.2
+   }
+  },
+  "Y-hokusai-gauguin_s23.png": {
+   "distance": 1.361,
+   "z": {
+    "band_1": -3.02,
+    "band_2": -0.36,
+    "band_4": 1.26,
+    "band_8": 1.41,
+    "coherence_q50": 0.91,
+    "coherence_q90": 0.37,
+    "hatch": -0.31,
+    "edge_kurtosis": -0.58,
+    "chroma_fine": -3.19,
+    "value_spread": 2.21
+   }
+  },
+  "Y-hokusai-gauguin_s37.png": {
+   "distance": 1.362,
+   "z": {
+    "band_1": -3.0,
+    "band_2": -0.16,
+    "band_4": 1.87,
+    "band_8": 1.12,
+    "coherence_q50": 0.81,
+    "coherence_q90": 0.35,
+    "hatch": -0.56,
+    "edge_kurtosis": -0.76,
+    "chroma_fine": -2.81,
+    "value_spread": 2.2
+   }
+  }
+ }
+}

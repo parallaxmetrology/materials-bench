@@ -1,0 +1,120 @@
+{
+ "corpus": "books/homer-watercolour",
+ "sheets": 20,
+ "mean": {
+  "band_1": 0.1623,
+  "band_2": 0.1787,
+  "band_4": 0.2623,
+  "band_8": 0.3967,
+  "coherence_q50": 0.7844,
+  "coherence_q90": 0.9553,
+  "hatch": 0.8224,
+  "edge_kurtosis": 14.0939,
+  "chroma_fine": 0.3777,
+  "value_spread": 0.5684
+ },
+ "sd": {
+  "band_1": 0.0282,
+  "band_2": 0.0238,
+  "band_4": 0.0163,
+  "band_8": 0.0516,
+  "coherence_q50": 0.0614,
+  "coherence_q90": 0.0198,
+  "hatch": 0.0497,
+  "edge_kurtosis": 6.1122,
+  "chroma_fine": 0.0592,
+  "value_spread": 0.0998
+ },
+ "images": {
+  "A-pin0pool0-homer-cezanne_s11.png": {
+   "distance": 1.419,
+   "z": {
+    "band_1": -2.73,
+    "band_2": 0.47,
+    "band_4": 2.33,
+    "band_8": 0.54,
+    "coherence_q50": 0.43,
+    "coherence_q90": -0.18,
+    "hatch": -1.63,
+    "edge_kurtosis": -1.43,
+    "chroma_fine": -2.34,
+    "value_spread": 2.11
+   }
+  },
+  "A-pin0pool0-homer-cezanne_s23.png": {
+   "distance": 1.426,
+   "z": {
+    "band_1": -2.69,
+    "band_2": 0.5,
+    "band_4": 2.07,
+    "band_8": 0.59,
+    "coherence_q50": 0.33,
+    "coherence_q90": -0.28,
+    "hatch": -1.78,
+    "edge_kurtosis": -1.48,
+    "chroma_fine": -2.41,
+    "value_spread": 2.13
+   }
+  },
+  "A-pin0pool0-homer-cezanne_s37.png": {
+   "distance": 1.338,
+   "z": {
+    "band_1": -2.62,
+    "band_2": 0.55,
+    "band_4": 1.73,
+    "band_8": 0.63,
+    "coherence_q50": 0.48,
+    "coherence_q90": -0.17,
+    "hatch": -1.49,
+    "edge_kurtosis": -1.44,
+    "chroma_fine": -2.28,
+    "value_spread": 1.98
+   }
+  },
+  "A-pin1pool0-homer-cezanne_s11.png": {
+   "distance": 1.32,
+   "z": {
+    "band_1": -2.42,
+    "band_2": 0.52,
+    "band_4": 1.95,
+    "band_8": 0.47,
+    "coherence_q50": 0.56,
+    "coherence_q90": -0.01,
+    "hatch": -1.39,
+    "edge_kurtosis": -1.33,
+    "chroma_fine": -2.35,
+    "value_spread": 2.21
+   }
+  },
+  "A-pin1pool0-homer-cezanne_s23.png": {
+   "distance": 1.301,
+   "z": {
+    "band_1": -2.46,
+    "band_2": 0.45,
+    "band_4": 1.99,
+    "band_8": 0.51,
+    "coherence_q50": 0.59,
+    "coherence_q90": -0.03,
+    "hatch": -1.39,
+    "edge_kurtosis": -1.37,
+    "chroma_fine": -2.08,
+    "value_spread": 2.13
+   }
+  },
+  "A-pin1pool0-homer-cezanne_s37.png": {
+   "distance": 1.267,
+   "z": {
+    "band_1": -2.46,
+    "band_2": 0.48,
+    "band_4": 1.6,
+    "band_8": 0.62,
+    "coherence_q50": 0.52,
+    "coherence_q90": -0.09,
+    "hatch": -1.35,
+    "edge_kurtosis": -1.15,
+    "chroma_fine": -2.23,
+    "value_spread": 2.18
+   }
+  }
+ }
+}

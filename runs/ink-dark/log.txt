@@ -1,0 +1,4 @@
+calibrated inkwash-exact in 158 s: variant {}, dE 2.39
+log-inkwash-exact: 539 strokes, 125 s, dE to picture 33.17, to hand 1.04
+calibrated watercolour-pinned in 138 s: variant {"load":1,"water":0.4}, dE 0.59
+log-watercolour-pinned: 1200 strokes, 137 s, dE to picture 17.21, to hand 0.8

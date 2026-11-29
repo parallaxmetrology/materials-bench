@@ -1,0 +1,30 @@
+{
+ "artist": "Degas",
+ "about": "Degas's pastels, c. 1866-1905, where pastel carries the drawing (pastel, or pastel with charcoal): dancers, bathers, portraits, a beach. Public domain or CC0 at source, attributed to Edgar Degas without qualification. Left out: pastel over monotype or over etching (part of the image is printed, not drawn), distemper on canvas, and charcoal drawings with only touches of pastel. Held out for testing: Woman with a Towel (the Met), not in this corpus.",
+ "aic": [
+  60656,
+  25845,
+  81528,
+  45243,
+  152712,
+  83644,
+  88370,
+  16758,
+  31813,
+  218848,
+  185911,
+  8321
+ ],
+ "cma": [
+  135262,
+  95271,
+  154285
+ ],
+ "met": [
+  330129,
+  333807,
+  333808,
+  333809,
+  334223
+ ]
+}

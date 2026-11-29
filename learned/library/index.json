@@ -1,0 +1,242 @@
+[
+ {
+  "file": "rembrandt-pen.hand.json",
+  "name": "Rembrandt, pen and bistre",
+  "artist": "Rembrandt van Rijn",
+  "medium": "bistre",
+  "marks": 18,
+  "sources": 12,
+  "fingerprint": "8aa2295f5d429d5336a6eecac206a7a1299e86b1860e18eac1c91b87c2e77cd7",
+  "made": "2026-09-30"
+ },
+ {
+  "file": "vangogh-reedpen.hand.json",
+  "name": "Van Gogh, reed pen",
+  "artist": "Vincent van Gogh",
+  "medium": "reedpen",
+  "marks": 28,
+  "sources": 16,
+  "fingerprint": "e2b083f4b6db9e1f3984d94b50ea267df1b992e940514b39b16c09ef8404e45c",
+  "made": "2026-09-30"
+ },
+ {
+  "file": "cezanne-graphite.hand.json",
+  "name": "Cézanne, graphite",
+  "artist": "Paul Cézanne",
+  "medium": "cezpencil",
+  "marks": 16,
+  "sources": 15,
+  "fingerprint": "865a35c039110dfb286376bcd2e19638568658317395c028da7059ef1899f420",
+  "made": "2026-09-30"
+ },
+ {
+  "file": "durer-pen.hand.json",
+  "name": "Dürer, pen and ink",
+  "artist": "Albrecht Dürer",
+  "medium": "durerpen",
+  "marks": 13,
+  "sources": 13,
+  "fingerprint": "066e8119180a0d2921de1bad85b2b2e541f124ba0bb19b320c3b799241f74503",
+  "made": "2026-09-30"
+ },
+ {
+  "file": "ingres-graphite.hand.json",
+  "name": "Ingres, graphite",
+  "artist": "Jean-Auguste-Dominique Ingres",
+  "medium": "ingres",
+  "marks": 21,
+  "sources": 20,
+  "fingerprint": "575f559a2761a285d82a028886a13d2a69f8b6749df0b3a8ccda70cfa311485f",
+  "made": "2026-09-30"
+ },
+ {
+  "file": "kollwitz-charcoal.hand.json",
+  "name": "Kollwitz, charcoal and crayon",
+  "artist": "Käthe Kollwitz",
+  "medium": "kollwitz",
+  "marks": 23,
+  "sources": 20,
+  "fingerprint": "d7f3d480dae3db6872c84597521cb5899669bab2b83ba4c08782034f0d84fbb5",
+  "made": "2026-09-30"
+ },
+ {
+  "file": "parrish-pen.hand.json",
+  "name": "Russell Parrish, pen and ink",
+  "artist": "Russell Parrish",
+  "medium": "finepen",
+  "marks": 11,
+  "sources": 8,
+  "fingerprint": "e7f9eec570a96303d5a941a3f533d270400349ddd2a3f6ef13e86bb36a38a0e3",
+  "made": "2026-10-07"
+ },
+ {
+  "file": "goya-brush.hand.json",
+  "name": "Goya, brush and wash",
+  "artist": "Francisco de Goya",
+  "medium": "goyabrush",
+  "marks": 19,
+  "sources": 20,
+  "fingerprint": "83a2096fb741d15dd01da44601bd6199ca0a2fa883dfc95577ec92e9e4d35cb7",
+  "made": "2026-10-12"
+ },
+ {
+  "file": "watteau-sanguine.hand.json",
+  "name": "Watteau, red chalk",
+  "artist": "Antoine Watteau",
+  "medium": "sanguine",
+  "marks": 16,
+  "sources": 16,
+  "fingerprint": "30867f1e5cd06ace04c566f0f3b147336fe9942562236ebeba4d402ea9595359",
+  "made": "2026-10-12"
+ },
+ {
+  "file": "tiepolo-wash.hand.json",
+  "name": "Tiepolo, pen and wash",
+  "artist": "Giovanni Battista Tiepolo",
+  "medium": "tiepolo",
+  "marks": 16,
+  "sources": 19,
+  "fingerprint": "6125df9ff2b27f17d73e68d99a29c8f0d12449d9e29b7be7486308b7afaa8c2e",
+  "made": "2026-10-12"
+ },
+ {
+  "file": "seurat-conte.hand.json",
+  "name": "Seurat, conté crayon",
+  "artist": "Georges Seurat",
+  "medium": "seurat",
+  "marks": 15,
+  "sources": 18,
+  "fingerprint": "17d5664e67e599a1c5ba7f9808478e3ee3e46dc6ad729538d1a6bb2f2ef708e5",
+  "made": "2026-10-12"
+ },
+ {
+  "file": "hokusai-brush.hand.json",
+  "name": "Hokusai, brush and ink",
+  "artist": "Katsushika Hokusai",
+  "medium": "hokusai",
+  "marks": 21,
+  "sources": 20,
+  "fingerprint": "28d1bef2f8ef6d0600693368f0cad34f9b844c171325dd88855ec526c4f18866",
+  "made": "2026-10-12"
+ },
+ {
+  "file": "hugo-ink.hand.json",
+  "name": "Victor Hugo, ink and wash",
+  "artist": "Victor Hugo",
+  "medium": "hugo",
+  "marks": 23,
+  "sources": 19,
+  "fingerprint": "028336355a1f2eeeb64cf2722cd133eaee5970de907e0bfb6576e3a0c62ca4ba",
+  "made": "2026-10-12"
+ },
+ {
+  "file": "shitao-brush.hand.json",
+  "name": "Shitao, Chinese brush",
+  "artist": "Shitao (Zhu Ruoji)",
+  "medium": "shitao",
+  "marks": 17,
+  "sources": 23,
+  "fingerprint": "06038d1a72ed6c38db12fc2ac04aadff32aa31fde34b3da507760f59612fde96",
+  "made": "2026-10-12"
+ },
+ {
+  "file": "menzel-pencil.hand.json",
+  "name": "Menzel, carpenter's pencil",
+  "artist": "Adolph Menzel",
+  "medium": "menzel",
+  "marks": 21,
+  "sources": 27,
+  "fingerprint": "e2b19ee6ac77214812ba4b44b4e38dca9aaebd675cfd0eb78200e22a47f6749b",
+  "made": "2026-10-13"
+ },
+ {
+  "file": "degas-charcoal.hand.json",
+  "name": "Degas, charcoal",
+  "artist": "Edgar Degas",
+  "medium": "degas",
+  "marks": 17,
+  "sources": 21,
+  "fingerprint": "dcce90b69b0257e48e200bb0f2ec579eaa18cabf5a65bcf855336d9864599c89",
+  "made": "2026-10-13"
+ },
+ {
+  "file": "rubens-pen.hand.json",
+  "name": "Rubens, pen and wash",
+  "artist": "Peter Paul Rubens",
+  "medium": "rubens",
+  "marks": 16,
+  "sources": 15,
+  "fingerprint": "8bf39d3b7819bcd30d57e86e4e75e702cac33ad1ec66a978ddbb95680069c20f",
+  "made": "2026-10-12"
+ },
+ {
+  "file": "millet-conte.hand.json",
+  "name": "Millet, conté crayon",
+  "artist": "Jean-François Millet",
+  "medium": "millet",
+  "marks": 15,
+  "sources": 22,
+  "fingerprint": "be1c433af0c81ec8818255c1dcaa02568172766980e007a62a16cf6ebfdf6ba1",
+  "made": "2026-10-13"
+ },
+ {
+  "file": "gainsborough-chalk.hand.json",
+  "name": "Gainsborough, chalk and wash",
+  "artist": "Thomas Gainsborough",
+  "medium": "gainsborough",
+  "marks": 20,
+  "sources": 18,
+  "fingerprint": "d9210bedbcd48af3913f6231ff1f74ba8dded79db26238cbe978277a5c1e8099",
+  "made": "2026-10-13"
+ },
+ {
+  "file": "kyosai-brush.hand.json",
+  "name": "Kyōsai, wet brush",
+  "artist": "Kawanabe Kyōsai",
+  "medium": "kyosai",
+  "marks": 18,
+  "sources": 24,
+  "fingerprint": "53f76cd971fe68510119611dc678d6dac1e7c8c834d5aac0e1deebea5b7916a3",
+  "made": "2026-10-13"
+ },
+ {
+  "file": "taiga-brush.hand.json",
+  "name": "Taiga, literati brush",
+  "artist": "Ike no Taiga",
+  "medium": "taiga",
+  "marks": 15,
+  "sources": 20,
+  "fingerprint": "4e28bdaa8c694754f68a704e7753029ce6968a0b6475254521903521fc661957",
+  "made": "2026-10-13"
+ },
+ {
+  "file": "shenzhou-brush.hand.json",
+  "name": "Shen Zhou, steady brush",
+  "artist": "Shen Zhou",
+  "medium": "shenzhou",
+  "marks": 15,
+  "sources": 25,
+  "fingerprint": "0ed3ac0adc30ed4815c0791dc802d9e238ca0ea9a1c9961e775883b8082e82fe",
+  "made": "2026-10-13"
+ },
+ {
+  "file": "hakuin-brush.hand.json",
+  "name": "Hakuin, Zen brush",
+  "artist": "Hakuin Ekaku",
+  "medium": "hakuin",
+  "marks": 14,
+  "sources": 12,
+  "fingerprint": "51f20b35eafa4a178b526665163b26348ecdaf9cb34b4178c28d5f42c675523a",
+  "made": "2026-10-13"
+ },
+ {
+  "file": "buson-brush.hand.json",
+  "name": "Buson, haiga brush",
+  "artist": "Yosa Buson",
+  "medium": "buson",
+  "marks": 12,
+  "sources": 15,
+  "fingerprint": "39d8925fa3aa90b6615de259f7b0a78e7fda694af7fcc6c89ea2aaedc41c280b",
+  "made": "2026-10-13"
+ }
+]

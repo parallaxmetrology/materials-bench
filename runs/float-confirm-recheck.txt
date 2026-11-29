@@ -1,0 +1,5 @@
+upstream bundled       {"float":false,"lost_pct":-28,"total":6094.8,"area":3176,"patch_median":2.088,"core_pigment":1.998,"core_edge_factor":1.009,"core_L":84.4}
+copy, all changes off, half {"float":false,"lost_pct":-31.4,"total":5787.6,"area":3231,"patch_median":1.949,"core_pigment":1.829,"core_edge_factor":1.01,"core_L":85.7}
+copy, all changes off, 32-bit {"float":true,"lost_pct":0.6,"total":8703.3,"area":3224,"patch_median":3.028,"core_pigment":3.308,"core_edge_factor":1.023,"core_L":77.7}
+copy as ships, half    {"float":false,"lost_pct":-52.3,"total":4034.2,"area":2872,"patch_median":1.307,"core_pigment":1.258,"core_edge_factor":1.005,"core_L":88.7}
+copy as ships, 32-bit  {"float":true,"lost_pct":-0.3,"total":8616,"area":2862,"patch_median":3.087,"core_pigment":3.091,"core_edge_factor":1.005,"core_L":79}

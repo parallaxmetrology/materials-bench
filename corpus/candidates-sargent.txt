@@ -1,0 +1,54 @@
+met  12025     ca. 1912     | Abriès                                           | Watercolor and graphite on white wove paper
+met  12027     1912         | Alhambra, Granada                                | Watercolor and graphite on white wove paper
+met  12029     1918         | Camp with Ambulance                              | Watercolor and graphite on white wove paper
+met  12030     1921–22      | Study for "Death and Victory"                    | Watercolor, graphite, and gouache on off-white wove paper
+met  12031     1905–6       | Arab Woman                                       | Watercolor and gouache on off-white wove paper
+met  12033     1879         | Patio de los Leones, Alhambra                    | Watercolor, gouache, and graphite on off-white wove paper
+met  12036     1918         | Mules                                            | Watercolor, graphite, and wax crayon on off-white wove paper
+met  12040     1917         | Bather, Florida                                  | Watercolor on white wove paper
+met  12041     1905–6       | Bedouin Tent                                     | Watercolor on white wove paper
+met  12042     1870         | View from Mount Pilatus                          | Watercolor on white wove paper
+met  12046                  | Boats                                            | Watercolor on white wove paper
+met  12047     1907         | Terrace and Gardens                              | Watercolor, graphite, and wax on white wove paper
+met  12048     ca. 1910     | Borgo San Lorenzo (1)                            | Watercolor and graphite on white wove paper
+met  12049     ca. 1910     | Borgo San Lorenzo (2)                            | Watercolor on white wove paper
+met  12053     ca. 1907     | Brook and Meadow                                 | Watercolor, gouache, and graphite on white wove paper
+met  12054     1918         | Camouflaged Field in France                      | Watercolor, gouache, graphite, and wax crayon on white wove paper
+met  12055     1916         | Camp and Waterfall                               | Watercolor and graphite on white wove paper
+met  12057     ca. 1904     | Cathedral Interior                               | Watercolor and graphite on white wove paper
+met  12058     1880 (?)     | Cattle in a Stable                               | Watercolor and graphite on off-white paper
+met  12059     1912         | Chalet                                           | Watercolor, graphite, and wax resist on white wove paper
+met  12062     1897         | Clouds                                           | Watercolor on white wove paper
+met  12064     ca. 1865–68  | Portrait of a Man                                | Watercolor and graphite on off-white wove paper
+met  12066     1917         | Alligators                                       | Watercolor, graphite, and wax crayon on white wove paper
+met  12068     1895–1908 (? | Arched Doorway                                   | Watercolor and gouache on white wove paper
+met  12070     1918         | Dugout                                           | Watercolor and graphite on white wove paper
+met  12078     1917         | Man and Pool, Florida                            | Watercolor, gouache, and graphite on white wove paper
+met  12079     early 1880s  | Boy in Costume                                   | Watercolor and graphite on white wove paper
+met  12080     1917         | Figure in Hammock, Florida                       | Watercolor, gouache, and graphite on white wove paper
+met  12082     1917         | Man on Beach, Florida                            | Watercolor and graphite on white wove paper
+met  12089     After 1900   | Man with Red Drapery                             | Watercolor and graphite on white wove paper
+met  12090     1917         | Man and Trees, Florida                           | Watercolor, gouache, and graphite on white wove paper
+met  12098     ca. 1910     | Garden near Lucca                                | Watercolor and graphite on white wove paper
+met  12099     1868         | Torre de los Picos, Alhambra                     | Watercolor and graphite on  white wove paper
+met  12102     ca. 1908–9   | Glacier                                          | Watercolor and graphite on white wove paper
+met  12106     1912         | Granada                                          | Watercolor, graphite, and wax crayon on white wove paper
+met  12107     ca. 1904     | Green Door, Santa Maria della Salute             | Watercolor, graphite, gouache, and wax crayon on white wove paper
+met  12112     1895–1903 (? | House and Courtyard                              | Watercolor and gouache on white wove paper
+met  12115     1897 or 1901 | In Sicily                                        | Watercolor and graphite on white wove paper
+met  12116     1912         | In the Generalife                                | Watercolor, wax crayon, and graphite on white wove paper
+met  12117     1871         | Innsbruck                                        | Watercolor and gouache on off-white wove paper
+met  12118     ca. 1907     | Loggia, Villa Giulia, Rome                       | Watercolor and graphite on white wove paper
+met  12119     ca. 1906–7   | Boboli Garden, Florence                          | Watercolor, gouache, and graphite on white wove paper, mounted on boar
+met  12120     After 1900   | Italian Model                                    | Watercolor and graphite on white wove paper
+met  12123     1917         | Landscape with Palmettos                         | Watercolor and graphite on white wove paper
+met  12096     ca. 1903     | From Ávila                                       | Watercolor and gouache on white wove paper
+met  12097     1905–6       | From Jerusalem                                   | Watercolor, gouache, and graphite on off-white wove paper
+aic  15728     1914         | An Artist at His Easel                           | Watercolor over traces of graphite on ivory wove paper
+aic  14792     1909         | Olive Trees, Corfu                               | Watercolor and opaque watercolor with scraping and wax resist over gra
+aic  14796     1911         | Workmen at Carrara                               | Watercolor with touches of opaque watercolor and scraping over graphit
+aic  14794     1914         | Woodsheds, Tyrol                                 | Watercolor with scraping and wax resist over graphite on ivory wove pa
+aic  133456    c. 1908      | Tarragona Terrace and Garden                     | Watercolor and opaque watercolor with printed paper fragments over tra
+aic  227483    1879/80      | Girl in Spanish Costume                          | Watercolor on ivory wove paper
+cma  124814    1908         | The Patio                                        | watercolor with traces of gouache over graphite
+cma  173172    1911         | In Austrian Tyrol                                | watercolor with traces of graphite

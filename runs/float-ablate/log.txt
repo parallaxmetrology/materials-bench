@@ -1,0 +1,6 @@
+A-pin0pool0-homer-cezanne_s11: 1200 strokes, 140 s, dE to picture 16.66, to hand 0.89
+A-pin0pool0-homer-cezanne_s23: 1200 strokes, 142 s, dE to picture 16.86, to hand 0.89
+A-pin0pool0-homer-cezanne_s37: 1200 strokes, 141 s, dE to picture 16.76, to hand 0.89
+A-pin1pool0-homer-cezanne_s11: 1200 strokes, 140 s, dE to picture 16.63, to hand 0.95
+A-pin1pool0-homer-cezanne_s23: 1200 strokes, 141 s, dE to picture 16.62, to hand 0.95
+A-pin1pool0-homer-cezanne_s37: 1200 strokes, 139 s, dE to picture 16.79, to hand 0.92

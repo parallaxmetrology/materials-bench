@@ -1,0 +1,342 @@
+[
+ {
+  "museum": "The Metropolitan Museum of Art",
+  "accession": "2021.28.2",
+  "title": "Portrait of Madame Dietz-Monnin",
+  "date": "ca. 1879",
+  "medium_text": "Pastel on toned greenish gray paper",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (Met Open Access)",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP-20972-001.jpg",
+  "page": "https://www.metmuseum.org/art/collection/search/330129",
+  "via": "museum API",
+  "file": "sheets/the-2021-28-2.jpg",
+  "pixels": [
+   1601,
+   2400
+  ]
+ },
+ {
+  "museum": "The Metropolitan Museum of Art",
+  "accession": "19.51.1",
+  "title": "Violinist, Study for \"The Dance Lesson\"",
+  "date": "ca. 1878–79",
+  "medium_text": "Pastel and charcoal; squared in charcoal; letterpress printing on verso",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (Met Open Access)",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP813405.jpg",
+  "page": "https://www.metmuseum.org/art/collection/search/333807",
+  "via": "museum API",
+  "file": "sheets/the-19-51-1.jpg",
+  "pixels": [
+   1867,
+   2400
+  ]
+ },
+ {
+  "museum": "The Metropolitan Museum of Art",
+  "accession": "19.51.2",
+  "title": "Bather Drying Herself",
+  "date": "ca. 1883–84",
+  "medium_text": "Charcoal and pastel on off-white laid paper",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (Met Open Access)",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP805815.jpg",
+  "page": "https://www.metmuseum.org/art/collection/search/333808",
+  "via": "museum API",
+  "file": "sheets/the-19-51-2.jpg",
+  "pixels": [
+   1826,
+   2400
+  ]
+ },
+ {
+  "museum": "The Metropolitan Museum of Art",
+  "accession": "19.51.3",
+  "title": "Bather Sponging Her Knee",
+  "date": "ca. 1883–84",
+  "medium_text": "Charcoal, pastel, and gray wash on off-white laid paper",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (Met Open Access)",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP805814.jpg",
+  "page": "https://www.metmuseum.org/art/collection/search/333809",
+  "via": "museum API",
+  "file": "sheets/the-19-51-3.jpg",
+  "pixels": [
+   1937,
+   2400
+  ]
+ },
+ {
+  "museum": "The Metropolitan Museum of Art",
+  "accession": "61.101.18",
+  "title": "Bather Drying Herself",
+  "date": "ca. 1892",
+  "medium_text": "Charcoal and pastel, heightened with white chalk, on tracing paper (mounted on cardboard)",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (Met Open Access)",
+  "image": "https://images.metmuseum.org/CRDImages/dp/original/DP818918.jpg",
+  "page": "https://www.metmuseum.org/art/collection/search/334223",
+  "via": "museum API",
+  "file": "sheets/the-61-101-18.jpg",
+  "pixels": [
+   2324,
+   2400
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1980.414",
+  "title": "The Star",
+  "date": "1879/81",
+  "medium_text": "Pastel on cream wove paper, edge mounted on board",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/0850f3ab-a29d-acc7-0d3b-0551ceeea5ed/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/60656",
+  "via": "museum API",
+  "file": "sheets/art-1980-414.jpg",
+  "pixels": [
+   1686,
+   2178
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1937.1033",
+  "title": "Woman at Her Toilette",
+  "date": "1900/05",
+  "medium_text": "Pastel on tracing paper",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/3bbdacda-e7ca-1a5d-35e3-615c6bc3bd06/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/25845",
+  "via": "museum API",
+  "file": "sheets/art-1937-1033.jpg",
+  "pixels": [
+   1686,
+   1652
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1922.422",
+  "title": "The Morning Bath",
+  "date": "1887/90",
+  "medium_text": "Pastel on off-white laid paper mounted on board",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/dda0795b-4184-55f7-921c-6a7f3408a669/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/81528",
+  "via": "museum API",
+  "file": "sheets/art-1922-422.jpg",
+  "pixels": [
+   843,
+   1270
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1942.458",
+  "title": "Two Dancers",
+  "date": "c. 1893–98",
+  "medium_text": "Pastel and charcoal, with stumping and burnishing, on tracing paper, pieced and laid down on cardboard",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/1381bcfe-b5a9-777a-9c53-adafc8a3ec58/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/45243",
+  "via": "museum API",
+  "file": "sheets/art-1942-458.jpg",
+  "pixels": [
+   1686,
+   2268
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1999.365",
+  "title": "Breakfast after the Bath",
+  "date": "1895/98",
+  "medium_text": "Pastel on paper, laid down on board",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/4a6eeb65-ec25-29a7-42f3-49c515df022e/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/152712",
+  "via": "museum API",
+  "file": "sheets/art-1999-365.jpg",
+  "pixels": [
+   843,
+   945
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1955.495",
+  "title": "The Bathers",
+  "date": "1885/95",
+  "medium_text": "Pastel and charcoal on tan wove paper",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/391c8535-49fb-8c8d-b2f2-adabe2b3206d/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/83644",
+  "via": "museum API",
+  "file": "sheets/art-1955-495.jpg",
+  "pixels": [
+   1686,
+   1641
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1962.74",
+  "title": "Harlequin",
+  "date": "1885",
+  "medium_text": "Pastel on cream laid paper, pieced at bottom and right and laid down on board",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/e3885a0e-b9e4-819f-67aa-d42f5c9a1fbc/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/88370",
+  "via": "museum API",
+  "file": "sheets/art-1962-74.jpg",
+  "pixels": [
+   1686,
+   1896
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1933.1229",
+  "title": "Dancer Stretching at the Bar",
+  "date": "1877/80",
+  "medium_text": "Pastel with estompe on cream laid paper",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/1178d05a-3713-a505-d8ad-85e29bee031c/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/16758",
+  "via": "museum API",
+  "file": "sheets/art-1933-1229.jpg",
+  "pixels": [
+   843,
+   1124
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1969.331",
+  "title": "Retiring",
+  "date": "c. 1883",
+  "medium_text": "Pastel, with stumping, on cream wove paper, laid down on board",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/a04f8e31-8b45-129c-1880-38fd0498b399/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/31813",
+  "via": "museum API",
+  "file": "sheets/art-1969-331.jpg",
+  "pixels": [
+   1686,
+   1456
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "2013.164",
+  "title": "Beach at Low Tide (Mouth of the River)",
+  "date": "1869",
+  "medium_text": "Pastel on light brown wove paper",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/813a7de0-60fc-8dfc-6bbd-8d93879e8778/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/218848",
+  "via": "museum API",
+  "file": "sheets/art-2013-164.jpg",
+  "pixels": [
+   1686,
+   1275
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "2013.925",
+  "title": "The Bath",
+  "date": "1892/95",
+  "medium_text": "Pastel and charcoal on off-white wove paper",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/15cfebdf-8d30-c2df-7c8a-76925450a6ee/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/185911",
+  "via": "museum API",
+  "file": "sheets/art-2013-925.jpg",
+  "pixels": [
+   843,
+   1247
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1923.292",
+  "title": "Dancer at the Bar (on Point)",
+  "date": "c. 1885",
+  "medium_text": "Charcoal with pastel and estompe on tan laid paper",
+  "attribution": "Edgar Degas",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/29c37be2-d0d6-dc8f-9bb4-4c6f69896dab/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/8321",
+  "via": "museum API",
+  "file": "sheets/art-1923-292.jpg",
+  "pixels": [
+   843,
+   1106
+  ]
+ },
+ {
+  "museum": "Cleveland Museum of Art",
+  "accession": "1958.27",
+  "title": "Before the Race",
+  "date": "c. 1887–89",
+  "medium_text": "pastel with charcoal underdrawing on tracing paper mounted on cardboard",
+  "attribution": "Edgar Degas (French, 1834–1917)",
+  "license": "CC0 (Cleveland Open Access)",
+  "image": "https://openaccess-cdn.clevelandart.org/1958.27/1958.27_print.jpg",
+  "page": "https://clevelandart.org/art/1958.27",
+  "via": "museum API",
+  "file": "sheets/cleveland-1958-27.jpg",
+  "pixels": [
+   2400,
+   2070
+  ]
+ },
+ {
+  "museum": "Cleveland Museum of Art",
+  "accession": "1916.1043",
+  "title": "Dancers",
+  "date": "c. 1896",
+  "medium_text": "pastel with charcoal on tracing paper mounted on paper and backed with gray board",
+  "attribution": "Edgar Degas (French, 1834–1917)",
+  "license": "CC0 (Cleveland Open Access)",
+  "image": "https://openaccess-cdn.clevelandart.org/1916.1043/1916.1043_print.jpg",
+  "page": "https://clevelandart.org/art/1916.1043",
+  "via": "museum API",
+  "file": "sheets/cleveland-1916-1043.jpg",
+  "pixels": [
+   1790,
+   2400
+  ]
+ },
+ {
+  "museum": "Cleveland Museum of Art",
+  "accession": "1988.93",
+  "title": "Ludovic Lepic Holding His Dog",
+  "date": "1889",
+  "medium_text": "pastel",
+  "attribution": "Edgar Degas (French, 1834–1917)",
+  "license": "CC0 (Cleveland Open Access)",
+  "image": "https://openaccess-cdn.clevelandart.org/1988.93/1988.93_print.jpg",
+  "page": "https://clevelandart.org/art/1988.93",
+  "via": "museum API",
+  "file": "sheets/cleveland-1988-93.jpg",
+  "pixels": [
+   1519,
+   2400
+  ]
+ }
+]

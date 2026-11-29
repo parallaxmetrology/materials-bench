@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materials bench</title>
+<style>
+  :root { --ink: #1f1d1a; --mute: #6f6a62; --line: #ddd7cc; --bg: #f4f1ea; --card: #fbfaf6; --acc: #2f5d50; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 13px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: var(--bg); }
+  header { padding: 14px 20px 10px; border-bottom: 1px solid var(--line); display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  header h1 { font-size: 17px; margin: 0; font-weight: 650; letter-spacing: .01em; }
+  header p { margin: 0; color: var(--mute); }
+  nav.tabs { margin-left: auto; display: flex; gap: 4px; }
+  nav.tabs button { background: none; border: 1px solid transparent; padding: 5px 11px; border-radius: 6px; cursor: pointer; color: var(--mute); font: inherit; }
+  nav.tabs button.on { border-color: var(--line); background: var(--card); color: var(--ink); }
+  main { display: grid; grid-template-columns: 220px auto minmax(260px, 1fr); gap: 16px; padding: 16px 20px; align-items: start; }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+  .media h3 { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--mute); margin: 10px 0 4px; font-weight: 600; }
+  .media h3:first-child { margin-top: 0; }
+  .media button { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 5px 8px; border-radius: 5px; cursor: pointer; font: inherit; color: var(--ink); }
+  .media button:hover { background: #efebe2; }
+  .media button.on { background: var(--acc); color: #fff; }
+  #stageWrap { display: flex; flex-direction: column; gap: 8px; }
+  #stage { position: relative; background: #fff; box-shadow: 0 1px 0 var(--line), 0 6px 24px rgba(60, 50, 30, .08); overflow: hidden; }
+  #stage > * { position: absolute; left: 0; top: 0; }
+  #input { touch-action: none; cursor: crosshair; z-index: 5; }
+  .bar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .bar label { color: var(--mute); display: flex; gap: 6px; align-items: center; }
+  .bar button, .panel button.act { font: inherit; padding: 4px 10px; border: 1px solid var(--line); background: var(--card); border-radius: 6px; cursor: pointer; }
+  .bar button:hover, .panel button.act:hover { border-color: var(--mute); }
+  .bar button:disabled { opacity: .45; cursor: default; }
+  .side { display: flex; flex-direction: column; gap: 12px; }
+  .side h2 { font-size: 14px; margin: 0 0 2px; }
+  .blurb { color: var(--mute); margin: 0 0 8px; }
+  .src { font-size: 12px; color: var(--mute); margin: 0 0 8px; padding-left: 14px; }
+  .src li { margin: 1px 0; }
+  .ctl { display: grid; grid-template-columns: 112px 1fr 38px; gap: 6px; align-items: center; margin: 4px 0; }
+  .ctl span.v { text-align: right; color: var(--mute); font-variant-numeric: tabular-nums; }
+  .ctl select { font: inherit; }
+  .tubes { display: grid; grid-template-columns: repeat(8, 1fr); gap: 3px; margin: 4px 0 6px; }
+  .tubes button { height: 20px; border: 1px solid rgba(0,0,0,.15); border-radius: 3px; cursor: pointer; padding: 0; }
+  .tubes button.on { outline: 2px solid var(--ink); outline-offset: 1px; }
+  pre { margin: 0; font: 11.5px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; white-space: pre-wrap; max-height: 340px; overflow: auto; }
+  .note { color: var(--mute); font-size: 12px; }
+  .hidden { display: none !important; }
+  /* contact sheet */
+  #sheet { padding: 16px 20px; }
+  #sheetGrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr)); gap: 14px; margin-top: 12px; }
+  .cell { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 8px; }
+  .cell img, .cell canvas { width: 100%; display: block; border-radius: 3px; background: #fff; }
+  .cell h4 { margin: 0 0 6px; font-size: 13px; display: flex; justify-content: space-between; }
+  .cell h4 small { color: var(--mute); font-weight: 400; }
+  .cell table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 11.5px; font-variant-numeric: tabular-nums; }
+  .cell td, .cell th { padding: 1px 4px; text-align: right; }
+  .cell th { color: var(--mute); font-weight: 500; }
+  .cell td:first-child, .cell th:first-child { text-align: left; }
+  #offstage { position: fixed; left: -20000px; top: 0; }
+  .caltable { border-collapse: collapse; margin-top: 10px; font-variant-numeric: tabular-nums; background: var(--card); }
+  .caltable td, .caltable th { border-bottom: 1px solid var(--line); padding: 5px 10px; text-align: right; vertical-align: middle; }
+  .caltable th { color: var(--mute); font-weight: 500; }
+  .caltable td:first-child, .caltable th:first-child, .caltable td.l { text-align: left; }
+  .caltable img { height: 64px; display: block; }
+  /* mixing */
+  #mixing { padding: 16px 20px; }
+  .strip { display: flex; height: 34px; border-radius: 4px; overflow: hidden; border: 1px solid var(--line); }
+  .strip div { flex: 1; }
+  .mixrow { display: grid; grid-template-columns: 210px 1fr; gap: 12px; align-items: center; margin: 6px 0; }
+  .scrollx { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  #stageWrap { min-width: 0; }
+  #stageBox { position: relative; overflow: hidden; }
+  #stage { transform-origin: 0 0; }
+  .side > .panel { min-width: 0; }
+  .ctl select, .ctl input[type=file] { min-width: 0; width: 100%; }
+
+  /* narrower than the three columns: one column, the media as a row of chips, the sheet scaled to fit */
+  @media (max-width: 1480px) {
+    main { grid-template-columns: minmax(0, 1fr); }
+    .media { display: flex; gap: 6px; overflow-x: auto; padding: 8px; -webkit-overflow-scrolling: touch; }
+    .media h3 { display: none; }
+    .media button { display: inline-block; width: auto; flex: 0 0 auto; white-space: nowrap; border: 1px solid var(--line); }
+    .side { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; align-items: start; }
+  }
+  /* a phone */
+  @media (max-width: 640px) {
+    header { padding: 10px 12px 8px; gap: 6px 12px; }
+    header p { font-size: 12px; }
+    nav.tabs { margin-left: 0; overflow-x: auto; max-width: 100%; }
+    nav.tabs button { white-space: nowrap; }
+    main { padding: 10px; gap: 10px; }
+    .side { grid-template-columns: minmax(0, 1fr); }
+    .ctl { grid-template-columns: 96px minmax(0, 1fr) 34px; }
+    .bar { gap: 6px; }
+    .bar button, .panel button.act { padding: 7px 10px; }      /* big enough for a thumb */
+    input[type=range] { min-height: 24px; }
+    .mixrow { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+    #sheet, #mixing { padding: 12px; }
+    #sheetGrid { grid-template-columns: minmax(0, 1fr); }
+    .cell table { font-size: 11px; }
+  }
+  .pair { margin: 18px 0 8px; }
+  .pair h3 { margin: 0 0 4px; font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Materials bench</h1>
+  <p>Each medium takes the same stroke and gives back a receipt of what it did with it. <a href="about.html" style="color:var(--acc)">How it works</a> · <a href="https://github.com/parallaxmetrology/materials-bench" style="color:var(--acc)">source</a></p>
+  <nav class="tabs">
+    <button data-tab="bench" class="on">Bench</button>
+    <button data-tab="sheet">Same strokes, every medium</button>
+    <button data-tab="mixing">Mixing</button>
+  </nav>
+</header>
+
+<section id="tab-bench">
+<main>
+  <div class="panel media" id="mediaList"></div>
+
+  <div id="stageWrap">
+    <div id="stageBox"><div id="stage"><div id="host"></div><div id="input"></div></div></div>
+    <div class="bar">
+      <label>colour <input type="color" id="color" value="#2a4fa0"></label>
+      <label>size <input type="range" id="size" min="1" max="80" step="0.5" value="16"><span id="sizeV">16</span></label>
+      <label>pressure <select id="pmode"><option value="auto">pen, or speed with a mouse</option><option value="fixed">fixed 0.6</option></select></label>
+      <button id="clear">clear</button>
+    </div>
+    <div class="bar">
+      <span class="note">test strokes:</span>
+      <span id="testButtons" class="bar"></span>
+      <button id="allTests">all five</button>
+    </div>
+    <div class="bar">
+      <button id="saveStrokes">save strokes (JSON)</button>
+      <label class="act">replay strokes <input type="file" id="loadStrokes" accept=".json" style="width: 170px"></label>
+      <button id="savePng">save picture</button>
+    </div>
+  </div>
+
+  <div class="side">
+    <div class="panel">
+      <h2 id="mName"></h2>
+      <p class="blurb" id="mBlurb"></p>
+      <ul class="src" id="mSrc"></ul>
+      <div id="controls"></div>
+    </div>
+    <div class="panel" id="learnedPanel">
+      <h2>Learned marks</h2>
+      <p class="note">A hand from the Hands library draws a picture; every stroke it lays is played through this medium (path, pressure, taper, width, hatch lines and dots carried over; the ink is the medium's).</p>
+      <div class="ctl"><label>hand</label><select id="lHand"></select><span></span></div>
+      <div class="ctl"><label>picture</label><select id="lPic"></select><span></span></div>
+      <div class="ctl"><label>or your own</label><input type="file" id="lUpload" accept="image/*"><span></span></div>
+      <div class="ctl"><label>restraint</label><input type="range" id="lRestraint" min="0" max="1" step="0.05" value="0.5"><span class="v" id="lRestraintV">0.5</span></div>
+      <div class="ctl"><label>strokes, at most</label><input type="range" id="lMax" min="100" max="8000" step="100" value="6000"><span class="v" id="lMaxV">6000</span></div>
+      <div class="ctl"><label>pressure ×</label><input type="range" id="lPress" min="0.3" max="2.5" step="0.05" value="1"><span class="v" id="lPressV">1</span></div>
+      <div class="ctl"><label>mark width ×</label><input type="range" id="lSize" min="0.3" max="3" step="0.05" value="1"><span class="v" id="lSizeV">1</span></div>
+      <div class="ctl"><label>colour</label><select id="lInk"><option value="hand">the hand's own ink</option><option value="picker">the colour picker</option><option value="picture">the picture's colour</option><option value="picture8">the picture, 8 colours</option><option value="colourhand">the colour hand chooses (palette below)</option></select><span></span></div>
+      <div class="ctl"><label>colour hand palette</label><input type="range" id="lPal" min="4" max="24" step="1" value="12"><span class="v" id="lPalV">12</span></div>
+      <div class="ctl"><label>colour weight</label><input type="range" id="lChroma" min="0" max="3" step="0.1" value="1"><span class="v" id="lChromaV">1</span></div>
+      <div class="ctl"><label>lay in colour first</label><select id="lLay"><option value="off">no</option><option value="on">yes</option></select><span></span></div>
+      <div class="ctl"><label>lay-in cell</label><input type="range" id="lCell" min="12" max="70" step="1" value="30"><span class="v" id="lCellV">30</span></div>
+      <div class="ctl"><label>lay-in strength</label><input type="range" id="lLayP" min="0.1" max="1" step="0.05" value="0.55"><span class="v" id="lLayPV">0.55</span></div>
+      <div class="ctl"><label>the hand sees the sheet</label><select id="lSync"><option value="25">every 25 strokes</option><option value="50">every 50 strokes</option><option value="100" selected>every 100 strokes</option><option value="300">every 300 strokes</option><option value="0">never</option></select><span></span></div>
+      <div class="ctl"><label>correct inks</label><select id="lCal"><option value="settings">calibrated settings only</option><option value="on">calibrated settings and colours</option><option value="off">no</option></select><span></span></div>
+      <div class="bar" style="margin-top: 6px"><button id="lDraw">draw with this hand</button><button id="lStop" disabled>stop</button><button id="lCalibrate">calibrate this medium</button></div>
+      <div class="note" id="lCalStatus"></div>
+      <div style="display: flex; gap: 8px; margin-top: 8px; align-items: flex-start"><img id="lThumb" style="width: 84px; border: 1px solid var(--line); border-radius: 3px"><div class="note" id="lStatus"></div></div>
+    </div>
+    <div class="panel">
+      <h2>Receipt</h2>
+      <p class="note">What was asked, what changed on the sheet, and how long it took to come to rest. Coverage: share of the stroke's reach that the medium marked. Spill: share of the change that landed outside that reach.</p>
+      <pre id="receipt">Draw a stroke, or run a test stroke.</pre>
+      <div class="bar" style="margin-top: 8px"><button id="saveReceipts">save all receipts (JSON)</button><span class="note" id="nReceipts">0 receipts</span></div>
+    </div>
+  </div>
+</main>
+</section>
+
+<section id="tab-sheet" class="hidden">
+  <div id="sheet">
+    <div class="bar">
+      <button id="runSheet">run</button>
+      <span class="note" id="sheetStatus">Runs the five test strokes on a fresh sheet of every medium, in real time (wet media need it), then lets each one settle. About a minute.</span>
+    </div>
+    <div id="sheetGrid"></div>
+    <h2 style="font-size: 15px; margin: 28px 0 6px">Calibration</h2>
+    <div class="bar">
+      <button id="calAll">calibrate every colour medium</button>
+      <label><input type="checkbox" id="calRedo"> redo ones already calibrated</label>
+      <span class="note" id="calAllStatus">Lays test swatches through each medium (as asked, corrected, corrected again) and keeps the setting that lands closest. Wet media take a minute or two each.</span>
+    </div>
+    <div class="scrollx"><table id="calTable" class="caltable"></table></div>
+  </div>
+  <div id="offstage"></div>
+</section>
+
+<section id="tab-mixing" class="hidden">
+  <div id="mixing">
+    <p class="note">The same two colours mixed three ways, left to right from all of the first to all of the second. Light is a screen's blend. Spectral estimates a pigment for any colour (spectral.js). Measured uses real tubes (Revigo K and S): only those pigments, nearest by masstone.</p>
+    <div id="mixPairs"></div>
+  </div>
+</section>
+
+<!-- classic scripts: globals used by the modules -->
+<script src="vendor/spectral/spectral.js"></script>
+<script src="vendor/measured/measured-tubes.js"></script>
+<script src="vendor/measured/measured-mix.js"></script>
+<script src="vendor/fluidpaint/wrappedgl.js"></script>
+<script src="vendor/fluidpaint/utilities.js"></script>
+<script src="vendor/fluidpaint/rectangle.js"></script>
+<script src="vendor/fluidpaint/simulator.js"></script>
+<script src="vendor/fluidpaint/brush.js"></script>
+<script type="module" src="bench/app.js"></script>
+</body>
+</html>

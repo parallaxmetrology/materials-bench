@@ -1,0 +1,14 @@
+[
+ {"medium":"pencil","hand":"Ingres","pic":"Ingres","seed":11,"name":"pencil-ingres"},
+ {"medium":"pencil","hand":"Menzel","pic":"Menzel","seed":11,"name":"pencil-menzel"},
+ {"medium":"charcoal","hand":"Kollwitz","pic":"Kollwitz","seed":11,"name":"charcoal-kollwitz"},
+ {"medium":"charcoal","hand":"Degas, charcoal","pic":"Degas, Portrait","seed":11,"name":"charcoal-degas"},
+ {"medium":"brushline","hand":"Hokusai","pic":"Hokusai","seed":11,"name":"brushline-hokusai"},
+ {"medium":"brushline","hand":"Kyōsai","pic":"Kyōsai","seed":11,"name":"brushline-kyosai"},
+ {"medium":"ballpoint","hand":"Van Gogh","pic":"Van Gogh","seed":11,"name":"ballpoint-vangogh"},
+ {"medium":"ballpoint","hand":"Russell Parrish","pic":"Rembrandt","seed":11,"name":"ballpoint-parrish-rembrandt"},
+ {"medium":"pastel","hand":"Degas, pastel (taught in colour)","pic":"Degas, Dancers","seed":11,"name":"pastel-degas-dancers"},
+ {"medium":"pastelstick","hand":"Degas, pastel (taught in colour)","pic":"Degas, Dancers","seed":11,"name":"pastelstick-degas-dancers"},
+ {"medium":"watercolour-pinned","hand":"Homer, watercolour (taught","pic":"Vermeer","seed":11,"name":"pinned-homer-vermeer"},
+ {"medium":"oil","hand":"Van Gogh","pic":"Degas, Dancers","seed":11,"max":3000,"name":"oil-vangogh-dancers"}
+]

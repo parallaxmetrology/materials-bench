@@ -1,0 +1,7 @@
+calibrated inkwash-exact in 137 s: variant {"strength":0.25}, dE 1.67
+fix_cez_s11: 873 strokes, 188 s, dE to picture 17.93, to hand 0.89
+fix_cez_s23: 872 strokes, 188 s, dE to picture 17.68, to hand 0.92
+fix_cez_s37: 861 strokes, 186 s, dE to picture 17.59, to hand 0.88
+fix_gau_s11: 800 strokes, 179 s, dE to picture 18.98, to hand 1.23
+fix_gau_s23: 805 strokes, 168 s, dE to picture 18.59, to hand 1.15
+fix_gau_s37: 778 strokes, 168 s, dE to picture 18.55, to hand 1.53

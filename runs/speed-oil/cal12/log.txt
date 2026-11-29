@@ -1,0 +1,21 @@
+calibrated oil in 34 s: variant {"load":1,"model":"rgb"}, dE 7.63
+cal12-oil-cez_s11: 1200 strokes, 140 s, dE to picture 18.44, to hand 0.68
+cal12-oil-cez_s23: 1200 strokes, 139 s, dE to picture 18.37, to hand 0.69
+cal12-oil-cez_s37: 1200 strokes, 142 s, dE to picture 18.31, to hand 0.69
+cal12-oil-gau_s11: 1200 strokes, 144 s, dE to picture 22.62, to hand 1.35
+cal12-oil-gau_s23: 1200 strokes, 140 s, dE to picture 23.08, to hand 1.35
+cal12-oil-gau_s37: 1200 strokes, 143 s, dE to picture 22.45, to hand 1.39
+calibrated acrylic in 34 s: variant {"load":1,"model":"rgb"}, dE 1.42
+cal12-acrylic-cez_s11: 1200 strokes, 134 s, dE to picture 16.88, to hand 0.84
+cal12-acrylic-cez_s23: 1200 strokes, 137 s, dE to picture 16.31, to hand 0.82
+cal12-acrylic-cez_s37: 1200 strokes, 135 s, dE to picture 16.59, to hand 0.85
+cal12-acrylic-gau_s11: 1200 strokes, 137 s, dE to picture 20.72, to hand 1.48
+cal12-acrylic-gau_s23: 1200 strokes, 139 s, dE to picture 21.01, to hand 1.53
+cal12-acrylic-gau_s37: 1200 strokes, 137 s, dE to picture 20.82, to hand 1.5
+calibrated knife in 12 s: variant {}, dE 2.07
+cal12-knife-cez_s11: 1200 strokes, 141 s, dE to picture 17.64, to hand 0.96
+cal12-knife-cez_s23: 1200 strokes, 141 s, dE to picture 17.34, to hand 0.96
+cal12-knife-cez_s37: 1200 strokes, 141 s, dE to picture 17.55, to hand 0.95
+cal12-knife-gau_s11: 1200 strokes, 139 s, dE to picture 20.38, to hand 1.7
+cal12-knife-gau_s23: 1200 strokes, 140 s, dE to picture 20.55, to hand 1.68
+cal12-knife-gau_s37: 1200 strokes, 136 s, dE to picture 20.72, to hand 1.69

@@ -1,0 +1,442 @@
+[
+  {
+    "id": "ho-01",
+    "title": "Two Ladies",
+    "date": "1880",
+    "collection": "The Metropolitan Museum of Art",
+    "accession": "18.123.3",
+    "medium_text": "Watercolor and graphite on off-white wove paper",
+    "source": "https://www.metmuseum.org/art/collection/search/11144",
+    "license": "CC0 (Met Open Access)",
+    "via": "museum API",
+    "short": "two ladies",
+    "rgb": [
+      140,
+      65,
+      33
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-02",
+    "title": "Boy in Boat, Gloucester",
+    "date": "1880/81",
+    "collection": "Art Institute of Chicago",
+    "accession": "1933.1243",
+    "medium_text": "Transparent watercolor, with touches of opaque watercolor and scraping, over graphite, on moderately thick, rough-textured, ivory wove paper",
+    "source": "https://www.artic.edu/artworks/16800",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "boy in boat, gloucester",
+    "rgb": [
+      174,
+      120,
+      41
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-03",
+    "title": "Tynemouth Priory, England",
+    "date": "1881",
+    "collection": "Art Institute of Chicago",
+    "accession": "1933.1254",
+    "medium_text": "Transparent watercolor, with traces of opaque watercolor, rewetting, blotting and touches of scraping, over graphite, on thick, rough-textured, cream wove paper (top and lower edges trimmed)",
+    "source": "https://www.artic.edu/artworks/16837",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "tynemouth priory, england",
+    "rgb": [
+      140,
+      130,
+      33
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-04",
+    "title": "The Watcher, Tynemouth",
+    "date": "1882",
+    "collection": "Art Institute of Chicago",
+    "accession": "1933.1255",
+    "medium_text": "Transparent and opaque watercolor, with rewetting, blotting, and scraping, heightened with gum glaze, over graphite, on moderately thick, slightly textured, cream wove paper (all edges trimmed)",
+    "source": "https://www.artic.edu/artworks/16840",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "the watcher, tynemouth",
+    "rgb": [
+      147,
+      174,
+      41
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-05",
+    "title": "Inside the Bar",
+    "date": "1883",
+    "collection": "The Metropolitan Museum of Art",
+    "accession": "54.183",
+    "medium_text": "Watercolor and graphite on off-white wove paper",
+    "source": "https://www.metmuseum.org/art/collection/search/11125",
+    "license": "CC0 (Met Open Access)",
+    "via": "museum API",
+    "short": "inside the bar",
+    "rgb": [
+      87,
+      140,
+      33
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-06",
+    "title": "Prout's Neck, Breaking Wave",
+    "date": "1887",
+    "collection": "Art Institute of Chicago",
+    "accession": "1933.1248",
+    "medium_text": "Transparent watercolor, with touches of opaque watercolor, rewetting, blotting and scraping, over resist and traces of graphite, on medium weight, moderately textured, ivory wove paper, laid down on cream wove paper",
+    "source": "https://www.artic.edu/artworks/16818",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "prout's neck, breaking wave",
+    "rgb": [
+      67,
+      174,
+      41
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-07",
+    "title": "Netting the Fish",
+    "date": "1889",
+    "collection": "Art Institute of Chicago",
+    "accession": "1933.526",
+    "medium_text": "Transparent watercolor, heightened with opaque white watercolor, with rewetting, blotting, and scraping, over graphite, on moderately thick, slightly textured, cream wove paper",
+    "source": "https://www.artic.edu/artworks/14837",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "netting the fish",
+    "rgb": [
+      33,
+      140,
+      44
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-08",
+    "title": "Leaping Trout",
+    "date": "1889",
+    "collection": "Cleveland Museum of Art",
+    "accession": "1973.142",
+    "medium_text": "watercolor over graphite",
+    "source": "https://clevelandart.org/art/1973.142",
+    "license": "CC0 (Cleveland Open Access)",
+    "via": "museum API",
+    "short": "leaping trout",
+    "rgb": [
+      41,
+      174,
+      94
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-09",
+    "title": "Adirondacks Guide",
+    "date": "1892",
+    "collection": "Art Institute of Chicago",
+    "accession": "1933.1234",
+    "medium_text": "Transparent watercolor with touches of opaque watercolor, rewetting, blotting and scraping, over traces of graphite, on thick, moderately textured, ivory wove paper (top edge trimmed)",
+    "source": "https://www.artic.edu/artworks/16772",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "adirondacks guide",
+    "rgb": [
+      33,
+      140,
+      108
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-10",
+    "title": "The Lone Boat, North Woods Club, Adirondacks",
+    "date": "1892",
+    "collection": "Art Institute of Chicago",
+    "accession": "1933.1242",
+    "medium_text": "Watercolor, with rewetting, blotting, and scraping, over traces of graphite, on thick, rough-textured, ivory wove paper",
+    "source": "https://www.artic.edu/artworks/16797",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "the lone boat, north woods c",
+    "rgb": [
+      41,
+      174,
+      174
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-11",
+    "title": "Mink Lake, Adirondacks",
+    "date": "1892",
+    "collection": "Cleveland Museum of Art",
+    "accession": "1954.833",
+    "medium_text": "watercolor",
+    "source": "https://clevelandart.org/art/1954.833",
+    "license": "CC0 (Cleveland Open Access)",
+    "via": "museum API",
+    "short": "mink lake, adirondacks",
+    "rgb": [
+      33,
+      108,
+      140
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-12",
+    "title": "The Rapids, Hudson River, Adirondacks",
+    "date": "1894",
+    "collection": "Art Institute of Chicago",
+    "accession": "1933.1250",
+    "medium_text": "Transparent watercolor, with traces of opaque watercolor, blotting, and scraping, over graphite, on thick, rough-textured, ivory wove paper",
+    "source": "https://www.artic.edu/artworks/16823",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "the rapids, hudson river, ad",
+    "rgb": [
+      41,
+      94,
+      174
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-13",
+    "title": "Breaking Storm, Coast of Maine",
+    "date": "1894",
+    "collection": "Art Institute of Chicago",
+    "accession": "1933.1236",
+    "medium_text": "Transparent watercolor, with touches of opaque watercolor, rewetting, blotting and traces of scraping, on thick, rough-textured, ivory wove paper",
+    "source": "https://www.artic.edu/artworks/16779",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "breaking storm, coast of mai",
+    "rgb": [
+      33,
+      44,
+      140
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-14",
+    "title": "The Outlook, Maine Coast",
+    "date": "1894",
+    "collection": "Art Institute of Chicago",
+    "accession": "1933.1246",
+    "medium_text": "Transparent watercolor, with traces of opaque watercolor, rewetting, blotting, spatter and traces of scraping, over graphite, on moderately thick, slightly textured, ivory wove paper",
+    "source": "https://www.artic.edu/artworks/16812",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "the outlook, maine coast",
+    "rgb": [
+      67,
+      41,
+      174
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-15",
+    "title": "The Water Fan",
+    "date": "1898/99",
+    "collection": "Art Institute of Chicago",
+    "accession": "1972.190",
+    "medium_text": "Watercolor, with blotting and touches of scraping, over graphite, on thick, rough twill-textured, ivory wove paper",
+    "source": "https://www.artic.edu/artworks/38666",
+    "license": "CC0 (AIC public domain)",
+    "via": "museum API",
+    "short": "the water fan",
+    "rgb": [
+      87,
+      33,
+      140
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-16",
+    "title": "Shore and Surf, Nassau",
+    "date": "1899",
+    "collection": "The Metropolitan Museum of Art",
+    "accession": "10.228.5",
+    "medium_text": "Watercolor and graphite on off-white wove paper",
+    "source": "https://www.metmuseum.org/art/collection/search/11138",
+    "license": "CC0 (Met Open Access)",
+    "via": "museum API",
+    "short": "shore and surf, nassau",
+    "rgb": [
+      147,
+      41,
+      174
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-17",
+    "title": "Flower Garden and Bungalow, Bermuda",
+    "date": "1899",
+    "collection": "The Metropolitan Museum of Art",
+    "accession": "10.228.10",
+    "medium_text": "Watercolor and graphite on off-white wove paper",
+    "source": "https://www.metmuseum.org/art/collection/search/11121",
+    "license": "CC0 (Met Open Access)",
+    "via": "museum API",
+    "short": "flower garden and bungalow, ",
+    "rgb": [
+      140,
+      33,
+      130
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-18",
+    "title": "Natural Bridge, Bermuda",
+    "date": "ca. 1901",
+    "collection": "The Metropolitan Museum of Art",
+    "accession": "10.228.12",
+    "medium_text": "Watercolor and graphite on white wove paper",
+    "source": "https://www.metmuseum.org/art/collection/search/11129",
+    "license": "CC0 (Met Open Access)",
+    "via": "museum API",
+    "short": "natural bridge, bermuda",
+    "rgb": [
+      174,
+      41,
+      120
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-19",
+    "title": "Fishing Boats, Key West",
+    "date": "1903",
+    "collection": "The Metropolitan Museum of Art",
+    "accession": "10.228.1",
+    "medium_text": "Watercolor and graphite on off-white wove paper",
+    "source": "https://www.metmuseum.org/art/collection/search/11120",
+    "license": "CC0 (Met Open Access)",
+    "via": "museum API",
+    "short": "fishing boats, key west",
+    "rgb": [
+      140,
+      33,
+      65
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  },
+  {
+    "id": "ho-20",
+    "title": "Channel Bass",
+    "date": "1904",
+    "collection": "The Metropolitan Museum of Art",
+    "accession": "52.155",
+    "medium_text": "Watercolor and graphite on white wove paper",
+    "source": "https://www.metmuseum.org/art/collection/search/11114",
+    "license": "CC0 (Met Open Access)",
+    "via": "museum API",
+    "short": "channel bass",
+    "rgb": [
+      174,
+      41,
+      41
+    ],
+    "colour": 0,
+    "sheet": true,
+    "labels": {
+      "where": "the sheet, "
+    }
+  }
+]

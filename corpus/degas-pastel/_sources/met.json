@@ -1,0 +1,466 @@
+[
+ {
+  "objectID": 330129,
+  "isHighlight": false,
+  "accessionNumber": "2021.28.2",
+  "accessionYear": "2021",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP-20972-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP-20972-001.jpg",
+  "additionalImages": [
+   "https://images.metmuseum.org/CRDImages/dp/original/KN340XX1.JPG"
+  ],
+  "constituents": [
+   {
+    "constituentID": 161821,
+    "role": "Artist",
+    "name": "Edgar Degas",
+    "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500115194",
+    "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q46373",
+    "gender": ""
+   }
+  ],
+  "department": "Drawings and Prints",
+  "objectName": "Drawing",
+  "title": "Portrait of Madame Dietz-Monnin",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Artist",
+  "artistPrefix": "",
+  "artistDisplayName": "Edgar Degas",
+  "artistDisplayBio": "French, Paris 1834–1917 Paris",
+  "artistSuffix": "",
+  "artistAlphaSort": "Degas, Edgar",
+  "artistNationality": "French",
+  "artistBeginDate": "1834",
+  "artistEndDate": "1917",
+  "artistGender": "",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q46373",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500115194",
+  "objectDate": "ca. 1879",
+  "objectBeginDate": 1874,
+  "objectEndDate": 1884,
+  "medium": "Pastel on toned greenish gray paper",
+  "dimensions": "Sheet: 19 1/4 × 12 1/2 in. (48.9 × 31.7 cm)",
+  "measurements": [
+   {
+    "elementName": "Sheet",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Height": 48.9,
+     "Width": 31.7
+    }
+   }
+  ],
+  "creditLine": "Bequest of Nanette B. Kelekian, 2020",
+  "geographyType": "",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Drawings",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-12-20T04:50:39.43Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/330129",
+  "tags": [
+   {
+    "term": "Portraits",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300015637",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q134307"
+   },
+   {
+    "term": "Women",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300025943",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q467"
+   }
+  ],
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q111836079",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+ },
+ {
+  "objectID": 333807,
+  "isHighlight": false,
+  "accessionNumber": "19.51.1",
+  "accessionYear": "1919",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP813405.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP813405.jpg",
+  "additionalImages": [
+   "https://images.metmuseum.org/CRDImages/dp/original/2275.jpg",
+   "https://images.metmuseum.org/CRDImages/dp/original/ep19.51.1.bw.R.jpg",
+   "https://images.metmuseum.org/CRDImages/dp/original/19.51.1.jpg"
+  ],
+  "constituents": [
+   {
+    "constituentID": 161821,
+    "role": "Artist",
+    "name": "Edgar Degas",
+    "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500115194",
+    "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q46373",
+    "gender": ""
+   }
+  ],
+  "department": "Drawings and Prints",
+  "objectName": "Drawing",
+  "title": "Violinist, Study for \"The Dance Lesson\"",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Artist",
+  "artistPrefix": "",
+  "artistDisplayName": "Edgar Degas",
+  "artistDisplayBio": "French, Paris 1834–1917 Paris",
+  "artistSuffix": "",
+  "artistAlphaSort": "Degas, Edgar",
+  "artistNationality": "French",
+  "artistBeginDate": "1834",
+  "artistEndDate": "1917",
+  "artistGender": "",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q46373",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500115194",
+  "objectDate": "ca. 1878–79",
+  "objectBeginDate": 1873,
+  "objectEndDate": 1884,
+  "medium": "Pastel and charcoal; squared in charcoal; letterpress printing on verso",
+  "dimensions": "15 3/8 x 11 3/4 in.  (39.1 x 29.8 cm)",
+  "measurements": [
+   {
+    "elementName": "Overall",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Height": 39.1,
+     "Width": 29.8
+    }
+   }
+  ],
+  "creditLine": "Rogers Fund, 1918",
+  "geographyType": "Made in",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "France",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Drawings",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2026-10-23T06:54:06.5Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/333807",
+  "tags": [
+   {
+    "term": "Men",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300025928",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q8441"
+   },
+   {
+    "term": "Violins",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300042215",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q8355"
+   },
+   {
+    "term": "Musicians",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300025666",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q639669"
+   }
+  ],
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q59590222",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+ },
+ {
+  "objectID": 333808,
+  "isHighlight": false,
+  "accessionNumber": "19.51.2",
+  "accessionYear": "1919",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP805815.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP805815.jpg",
+  "additionalImages": [
+   "https://images.metmuseum.org/CRDImages/dp/original/2304.jpg",
+   "https://images.metmuseum.org/CRDImages/dp/original/ep19.51.2.bw.R.jpg",
+   "https://images.metmuseum.org/CRDImages/dp/original/19.51.2.jpg"
+  ],
+  "constituents": [
+   {
+    "constituentID": 161821,
+    "role": "Artist",
+    "name": "Edgar Degas",
+    "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500115194",
+    "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q46373",
+    "gender": ""
+   }
+  ],
+  "department": "Drawings and Prints",
+  "objectName": "Drawing",
+  "title": "Bather Drying Herself",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Artist",
+  "artistPrefix": "",
+  "artistDisplayName": "Edgar Degas",
+  "artistDisplayBio": "French, Paris 1834–1917 Paris",
+  "artistSuffix": "",
+  "artistAlphaSort": "Degas, Edgar",
+  "artistNationality": "French",
+  "artistBeginDate": "1834",
+  "artistEndDate": "1917",
+  "artistGender": "",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q46373",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500115194",
+  "objectDate": "ca. 1883–84",
+  "objectBeginDate": 1878,
+  "objectEndDate": 1889,
+  "medium": "Charcoal and pastel on off-white laid paper",
+  "dimensions": "Sheet: 12 5/8 x 9 3/4 in. (32.1 x 24.8cm)",
+  "measurements": [
+   {
+    "elementName": "Overall",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Height": 32.1,
+     "Width": 24.8
+    }
+   }
+  ],
+  "creditLine": "Rogers Fund, 1918",
+  "geographyType": "Made in",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "France",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Drawings",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-12-20T04:50:39.43Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/333808",
+  "tags": [
+   {
+    "term": "Female Nudes",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300189568",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q40446"
+   },
+   {
+    "term": "Bathing",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300343854",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q327651"
+   }
+  ],
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q59590295",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+ },
+ {
+  "objectID": 333809,
+  "isHighlight": false,
+  "accessionNumber": "19.51.3",
+  "accessionYear": "1919",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP805814.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP805814.jpg",
+  "additionalImages": [
+   "https://images.metmuseum.org/CRDImages/dp/original/2291.jpg",
+   "https://images.metmuseum.org/CRDImages/dp/original/DP823931.jpg",
+   "https://images.metmuseum.org/CRDImages/dp/original/ep19.51.3.bw.R.jpg",
+   "https://images.metmuseum.org/CRDImages/dp/original/19.51.3.jpg"
+  ],
+  "constituents": [
+   {
+    "constituentID": 161821,
+    "role": "Artist",
+    "name": "Edgar Degas",
+    "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500115194",
+    "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q46373",
+    "gender": ""
+   }
+  ],
+  "department": "Drawings and Prints",
+  "objectName": "Drawing",
+  "title": "Bather Sponging Her Knee",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Artist",
+  "artistPrefix": "",
+  "artistDisplayName": "Edgar Degas",
+  "artistDisplayBio": "French, Paris 1834–1917 Paris",
+  "artistSuffix": "",
+  "artistAlphaSort": "Degas, Edgar",
+  "artistNationality": "French",
+  "artistBeginDate": "1834",
+  "artistEndDate": "1917",
+  "artistGender": "",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q46373",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500115194",
+  "objectDate": "ca. 1883–84",
+  "objectBeginDate": 1878,
+  "objectEndDate": 1889,
+  "medium": "Charcoal, pastel, and gray wash on off-white laid paper",
+  "dimensions": "Sheet: 12 1/8 x 9 3/8 in. (30.8 x 24.8cm)",
+  "measurements": [
+   {
+    "elementName": "Overall",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Height": 30.8,
+     "Width": 23.8
+    }
+   }
+  ],
+  "creditLine": "Rogers Fund, 1918",
+  "geographyType": "Made in",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "France",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Drawings",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2026-10-23T06:54:06.5Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/333809",
+  "tags": [
+   {
+    "term": "Female Nudes",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300189568",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q40446"
+   },
+   {
+    "term": "Bathing",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300343854",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q327651"
+   }
+  ],
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q59590541",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+ },
+ {
+  "objectID": 334223,
+  "isHighlight": false,
+  "accessionNumber": "61.101.18",
+  "accessionYear": "1961",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/dp/original/DP818918.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/dp/web-large/DP818918.jpg",
+  "additionalImages": [
+   "https://images.metmuseum.org/CRDImages/dp/original/172713.jpg",
+   "https://images.metmuseum.org/CRDImages/dp/original/ep61.101.18.bw.R.jpg",
+   "https://images.metmuseum.org/CRDImages/dp/original/DT257905.jpg"
+  ],
+  "constituents": [
+   {
+    "constituentID": 161821,
+    "role": "Artist",
+    "name": "Edgar Degas",
+    "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500115194",
+    "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q46373",
+    "gender": ""
+   }
+  ],
+  "department": "Drawings and Prints",
+  "objectName": "Drawing",
+  "title": "Bather Drying Herself",
+  "culture": "",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Artist",
+  "artistPrefix": "",
+  "artistDisplayName": "Edgar Degas",
+  "artistDisplayBio": "French, Paris 1834–1917 Paris",
+  "artistSuffix": "",
+  "artistAlphaSort": "Degas, Edgar",
+  "artistNationality": "French",
+  "artistBeginDate": "1834",
+  "artistEndDate": "1917",
+  "artistGender": "",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q46373",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500115194",
+  "objectDate": "ca. 1892",
+  "objectBeginDate": 1890,
+  "objectEndDate": 1894,
+  "medium": "Charcoal and pastel, heightened with white chalk, on tracing paper (mounted on cardboard)",
+  "dimensions": "Sheet: 10 3/8 x 10 3/8 in. (26.4 x 26.4cm)",
+  "measurements": [
+   {
+    "elementName": "Overall",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Height": 26.4,
+     "Width": 26.4
+    }
+   }
+  ],
+  "creditLine": "Bequest of Stephen C. Clark, 1960",
+  "geographyType": "Made in",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "France",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "Drawings",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2026-10-23T06:54:06.5Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/334223",
+  "tags": [
+   {
+    "term": "Female Nudes",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300189568",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q40446"
+   },
+   {
+    "term": "Bathing",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300343854",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q327651"
+   }
+  ],
+  "objectWikidata_URL": "",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+ }
+]

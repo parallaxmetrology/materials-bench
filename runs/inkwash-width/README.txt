@@ -1,0 +1,1 @@
+Ink wash, exact (32-bit), with the stroke size taken as the mark width (sizeAs width, set by pre as the control default, so the calibration and the drawings both use it); otherwise as runs/inkwash-exact.

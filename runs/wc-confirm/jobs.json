@@ -1,0 +1,353 @@
+[
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "C\u00e9zanne",
+"seed": 11,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1
+},
+"cal": "off",
+"name": "A-homer-cezanne_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "C\u00e9zanne",
+"seed": 23,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1
+},
+"cal": "off",
+"name": "A-homer-cezanne_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "C\u00e9zanne",
+"seed": 37,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1
+},
+"cal": "off",
+"name": "A-homer-cezanne_s37"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Gauguin",
+"seed": 11,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1
+},
+"cal": "off",
+"name": "A-homer-gauguin_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Gauguin",
+"seed": 23,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1
+},
+"cal": "off",
+"name": "A-homer-gauguin_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Gauguin",
+"seed": 37,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1
+},
+"cal": "off",
+"name": "A-homer-gauguin_s37"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "C\u00e9zanne",
+"seed": 11,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1
+},
+"cal": "off",
+"name": "A-hokusai-cezanne_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "C\u00e9zanne",
+"seed": 23,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1
+},
+"cal": "off",
+"name": "A-hokusai-cezanne_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "C\u00e9zanne",
+"seed": 37,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1
+},
+"cal": "off",
+"name": "A-hokusai-cezanne_s37"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "Gauguin",
+"seed": 11,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1
+},
+"cal": "off",
+"name": "A-hokusai-gauguin_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "Gauguin",
+"seed": 23,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1
+},
+"cal": "off",
+"name": "A-hokusai-gauguin_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "Gauguin",
+"seed": 37,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1
+},
+"cal": "off",
+"name": "A-hokusai-gauguin_s37"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 37,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1
+},
+"cal": "off",
+"name": "A-homer-hurricane_s37"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "C\u00e9zanne",
+"seed": 11,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1,
+"paper": "khadi"
+},
+"cal": "off",
+"name": "K-homer-cezanne_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "C\u00e9zanne",
+"seed": 23,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1,
+"paper": "khadi"
+},
+"cal": "off",
+"name": "K-homer-cezanne_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "C\u00e9zanne",
+"seed": 37,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1,
+"paper": "khadi"
+},
+"cal": "off",
+"name": "K-homer-cezanne_s37"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Gauguin",
+"seed": 11,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1,
+"paper": "khadi"
+},
+"cal": "off",
+"name": "K-homer-gauguin_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Gauguin",
+"seed": 23,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1,
+"paper": "khadi"
+},
+"cal": "off",
+"name": "K-homer-gauguin_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Gauguin",
+"seed": 37,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1,
+"paper": "khadi"
+},
+"cal": "off",
+"name": "K-homer-gauguin_s37"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "C\u00e9zanne",
+"seed": 11,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1,
+"paper": "khadi"
+},
+"cal": "off",
+"name": "K-hokusai-cezanne_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "C\u00e9zanne",
+"seed": 23,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1,
+"paper": "khadi"
+},
+"cal": "off",
+"name": "K-hokusai-cezanne_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "C\u00e9zanne",
+"seed": 37,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1,
+"paper": "khadi"
+},
+"cal": "off",
+"name": "K-hokusai-cezanne_s37"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "Gauguin",
+"seed": 11,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1,
+"paper": "khadi"
+},
+"cal": "off",
+"name": "K-hokusai-gauguin_s11"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "Gauguin",
+"seed": 23,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1,
+"paper": "khadi"
+},
+"cal": "off",
+"name": "K-hokusai-gauguin_s23"
+},
+{
+"medium": "watercolour",
+"hand": "Hokusai",
+"pic": "Gauguin",
+"seed": 37,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1,
+"paper": "khadi"
+},
+"cal": "off",
+"name": "K-hokusai-gauguin_s37"
+},
+{
+"medium": "watercolour",
+"hand": "Homer",
+"pic": "Homer, Hurricane",
+"seed": 37,
+"params": {
+"load": 0.6,
+"water": 0.25,
+"dry": 1,
+"paper": "khadi"
+},
+"cal": "off",
+"name": "K-homer-hurricane_s37"
+}
+]

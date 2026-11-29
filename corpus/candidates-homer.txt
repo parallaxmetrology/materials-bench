@@ -1,0 +1,54 @@
+met  11109     1899         | The Bather                                       | Watercolor and graphite on off-white wove paper
+met  11114     1904         | Channel Bass                                     | Watercolor and graphite on white wove paper
+met  11120     1903         | Fishing Boats, Key West                          | Watercolor and graphite on off-white wove paper
+met  11121     1899         | Flower Garden and Bungalow, Bermuda              | Watercolor and graphite on off-white wove paper
+met  11124     1898         | Hurricane, Bahamas                               | Watercolor and graphite on off-white wove paper
+met  11125     1883         | Inside the Bar                                   | Watercolor and graphite on off-white wove paper
+met  11128     1899         | Nassau                                           | Watercolor and graphite on off-white wove paper
+met  11129     ca. 1901     | Natural Bridge, Bermuda                          | Watercolor and graphite on white wove paper
+met  11131     1898         | Palm Tree, Nassau                                | Watercolor and graphite on off-white wove paper
+met  11132     1900         | The Pioneer                                      | Watercolor and graphite on white wove paper
+met  11138     1899         | Shore and Surf, Nassau                           | Watercolor and graphite on off-white wove paper
+met  11139     1899         | Sloop, Nassau                                    | Watercolor and graphite on off-white wove paper
+met  11143     1903         | Taking on Wet Provisions (Schooner Marked Newpor | Watercolor and graphite on off-white wove paper
+met  11144     1880         | Two Ladies                                       | Watercolor and graphite on off-white wove paper
+met  11147     1898         | A Wall, Nassau                                   | Watercolor and graphite on off-white wove paper
+met  12388     1873         | A Basket of Clams                                | Watercolor on wove paper
+met  17053     1873         | Boys in a Dory                                   | Watercolor washes and gouache over graphite underdrawing on medium rou
+aic  16776     1899         | After the Hurricane, Bahamas                     | Transparent watercolor, with touches of opaque watercolor, rewetting, 
+aic  38666     1898/99      | The Water Fan                                    | Watercolor, with blotting and touches of scraping, over graphite, on t
+aic  16794     probably 189 | The Gulf Stream                                  | Transparent watercolor, with touches of opaque watercolor and traces o
+aic  189152    1904         | Life-Size Black Bass                             | Transparent watercolor, with touches of opaque watercolor, rewetting, 
+aic  16831     1903         | Stowing Sail                                     | Transparent watercolor, with touches of opaque watercolor, rewetting, 
+aic  113100    1892         | North Woods Club, Adirondacks (The Interrupted T | Watercolor, with rewetting, blotting and scraping, over graphite, on t
+aic  16779     1894         | Breaking Storm, Coast of Maine                   | Transparent watercolor, with touches of opaque watercolor, rewetting, 
+aic  93433     1887         | For to Be a Farmer's Boy                         | Transparent and opaque watercolor, with rewetting, blotting, and scrap
+aic  16823     1894         | The Rapids, Hudson River, Adirondacks            | Transparent watercolor, with traces of opaque watercolor, blotting, an
+aic  14837     1889         | Netting the Fish                                 | Transparent watercolor, heightened with opaque white watercolor, with 
+aic  16788     1882         | Fishing off Scarborough                          | Graphite and opaque white watercolor, with traces of black chalk, on m
+aic  16772     1892         | Adirondacks Guide                                | Transparent watercolor with touches of opaque watercolor, rewetting, b
+aic  16840     1882         | The Watcher, Tynemouth                           | Transparent and opaque watercolor, with rewetting, blotting, and scrap
+aic  16800     1880/81      | Boy in Boat, Gloucester                          | Transparent watercolor, with touches of opaque watercolor and scraping
+aic  16791     1882         | Flamborough Head, England                        | Graphite and opaque white watercolor on medium thick, slightly texture
+aic  16782     c. 1892      | Campfire, Adirondacks                            | Transparent and opaque watercolor, with blotting and scraping, on thic
+aic  16815     1883         | Prout's Neck, Breakers                           | Watercolor, with blotting and sanding, over charcoal, on moderately th
+aic  45349     1874         | Children Sitting on a Fence                      | Various graphites, heightened with opaque white watercolor, on medium 
+aic  16803     1880         | Two Boys Watching Schooners                      | Watercolor, with graphite, on moderately thick, rough-textured, ivory 
+aic  16834     1894         | Sunshine and Shadow, Prout's Neck                | Watercolor, with rewetting and blotting, over graphite, on thick, roug
+aic  16785     1890         | The End of the Day, Adirondacks                  | Transparent watercolor, with traces of opaque watercolor, rewetting, b
+aic  16818     1887         | Prout's Neck, Breaking Wave                      | Transparent watercolor, with touches of opaque watercolor, rewetting, 
+aic  16797     1892         | The Lone Boat, North Woods Club, Adirondacks     | Watercolor, with rewetting, blotting, and scraping, over traces of gra
+aic  16821     c. 1894      | Prout's Neck, Evening                            | Watercolor, with rewetting and blotting, over traces of graphite, on t
+aic  99603     1885         | The Cock Fight                                   | Transparent and opaque watercolor, with traces of scraping, over graph
+aic  113064    1881         | The Return, Tynemouth (recto) Study (verso)      | Transparent watercolor, with touches of opaque watercolor, rewetting, 
+aic  16837     1881         | Tynemouth Priory, England                        | Transparent watercolor, with traces of opaque watercolor, rewetting, b
+aic  16812     1894         | The Outlook, Maine Coast                         | Transparent watercolor, with traces of opaque watercolor, rewetting, b
+aic  145823    1898/99      | Schooner - Nassau                                | Transparent watercolor, with traces of opaque watercolor, rewetting, b
+cma  131337    1873         | Boy with Anchor                                  | Watercolor and graphite on paper
+cma  147393    1889         | Leaping Trout                                    | watercolor over graphite
+cma  124235    1873         | A Clam-Bake                                      | watercolor, gouache, and graphite
+cma  123437    1873         | A Fisherman's Daughter                           | watercolor and gouache over graphite
+cma  123466    1895         | Indian Camp, Roberval, P.Q.                      | watercolor with gouache over graphite
+cma  132366    1892         | Mink Lake, Adirondacks                           | watercolor
+cma  172893    1885         | The Buccaneers                                   | watercolor
+cma  153394    late 1800s   | Spearing Eels                                    | watercolor with graphite

@@ -1,0 +1,482 @@
+[
+ {
+  "id": 147393,
+  "accession_number": "1973.142",
+  "share_license_status": "CC0",
+  "tombstone": "Leaping Trout, 1889. Winslow Homer (American, 1836–1910). Watercolor over graphite; sheet: 35 x 50.6 cm (13 3/4 x 19 15/16 in.). The Cleveland Museum of Art, Anonymous Gift, 1973.142",
+  "current_location": null,
+  "title": "Leaping Trout",
+  "creation_date": "1889",
+  "creation_date_earliest": 1889,
+  "creation_date_latest": 1889,
+  "artists_tags": [
+   "male"
+  ],
+  "culture": [
+   "America"
+  ],
+  "technique": "watercolor over graphite",
+  "support_materials": [
+   {
+    "description": "cream(2) wove paper",
+    "watermarks": []
+   }
+  ],
+  "department": "Drawings",
+  "collection": "DR - American 19th Century",
+  "type": "Drawing",
+  "measurements": "Sheet: 35 x 50.6 cm (13 3/4 x 19 15/16 in.)",
+  "dimensions": {
+   "sheet": {
+    "height": 0.35,
+    "height_inch": 13,
+    "height_inch_fraction": 0.75,
+    "width": 0.506,
+    "width_inch": 19,
+    "width_inch_fraction": 0.9375
+   }
+  },
+  "state_of_the_work": null,
+  "edition_of_the_work": null,
+  "copyright": null,
+  "inscriptions": [
+   {
+    "inscription": "signed, lower right, in black watercolor: Homer '89\r\n",
+    "inscription_translation": null,
+    "inscription_remark": null,
+    "sortorder": null
+   }
+  ],
+  "exhibitions": {
+   "current": [
+    {
+     "id": 301878,
+     "title": "Year in Review: 1973",
+     "description": "<i>Year in Review: 1973</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (January 30-March 17, 1974).",
+     "opening_date": "1974-01-30T05:00:00"
+    },
+    {
+     "id": 361522,
+     "title": "Winslow Homer Watercolors",
+     "description": "<i>Winslow Homer Watercolors</i>. Amon Carter Museum, Fort Worth, TX (June 6-July 27, 1986); Yale University Art Gallery, New Haven, CT (September 11-November 2, 1986).",
+     "opening_date": "1986-03-02T05:00:00"
+    },
+    {
+     "id": 361410,
+     "title": "Winslow Homer",
+     "description": "<i>Winslow Homer</i>. National Gallery of Art, Landover, MD (organizer) (October 15, 1995-January 28, 1996); Museum of Fine Arts, Boston, Boston, MA (February 21-May 26, 1996); The Metropolitan Museum of Art, New York, NY (June 20-September 22, 1996).",
+     "opening_date": "1995-10-15T04:00:00"
+    },
+    {
+     "id": 192019,
+     "title": "Master Drawings from the Cleveland Museum of Art",
+     "description": "<i>Master Drawings from the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 27-October 17, 2000); The Morgan Library & Museum, New York, NY (May 23-August 19, 2001); Museum of Fine Arts, Houston, Houston, TX (October 14, 2001-January 6, 2002).",
+     "opening_date": "2000-08-27T00:00:00"
+    },
+    {
+     "id": 216800,
+     "title": "Watercolors by Winslow Homer: The Color of Light",
+     "description": "<i>Watercolors by Winslow Homer: The Color of Light</i>. The Art Institute of Chicago, Chicago, IL (organizer) (February 16-May 11, 2008).",
+     "opening_date": "2008-02-16T00:00:00"
+    },
+    {
+     "id": 204986,
+     "title": "Treasures on Paper from the Collection of the Cleveland Museum of Art",
+     "description": "<i>Treasures on Paper from the Collection of the Cleveland Museum of Art</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (March 9-June 8, 2014).",
+     "opening_date": "2014-03-09T00:00:00"
+    }
+   ],
+   "legacy": [
+    {
+     "description": "<em>Winslow Homer</em>. Whitney Museum of American Art (organizer) (April 3- June 3, 1973); Los Angeles County Museum of Art (July 3- August 15, 1973); The Art Institute of Chicago (September 8- October 21, 1973).",
+     "opening_date": "1973-04-03T00:00:00"
+    },
+    {
+     "description": "<em>Exhibition of American Painting from 1860 until Today</em>. Cleveland, OH: The Cleveland Museum of Art (June 23, 1937 - October 4, 1937).",
+     "opening_date": "1937-06-23T00:00:00"
+    },
+    {
+     "description": "<em>Fourth Exhibition of Water Colors and Pastels,</em> Cleveland, OH: The Cleveland Museum of Art (February 17 – March 13, 1927).",
+     "opening_date": "1927-03-13T00:00:00"
+    },
+    {
+     "description": "<em>Thirty-two Watercolors Conceived in the Adirondacks</em>. Reichard &amp; Co, New York (February, 1890).",
+     "opening_date": null
+    }
+   ]
+  },
+  "provenance": [
+   {
+    "description": "(F.W. Bayley & Son, Boston, MA.)",
+    "citations": [],
+    "footnotes": [],
+    "date": "c. 1925",
+    "sortorder": null
+   },
+   {
+    "description": "(Macbeth Gallery, New York, New York, sold to Ralph T. King, Sr. on 5/21/1925.)",
+    "citations": [],
+    "footnotes": [],
+    "date": "2/10/1925-5/21/1925",
+    "sortorder": 2
+   },
+   {
+    "description": "Mr. and Mrs. Ralph T. King, Cleveland, OH.",
+    "citations": [],
+    "footnotes": null,
+    "date": "1925-?",
+    "sortorder": 3
+   },
+   {
+    "description": "Anonymous donor, purchased from the Ralph T. King, Sr. Collection.",
+    "citations": [],
+    "footnotes": null,
+    "date": "After 1937-1973",
+    "sortorder": 4
+   },
+   {
+    "description": "The Cleveland Museum of Art, Cleveland, OH, gift of anonymous donor.",
+    "citations": [],
+    "footnotes": null,
+    "date": "1973-",
+    "sortorder": 5
+   }
+  ],
+  "find_spot": null,
+  "related_works": [],
+  "former_accession_numbers": [
+   "349.27",
+   "2333.37"
+  ],
+  "did_you_know": "Noted for his technical variety in watercolors, Homer used a technique called scraping—removing softened paint and paper fibers by taking a blunt or sharp object to the paper’s wet surface—to produce the pond’s two glistening white highlights.",
+  "early_education_description": null,
+  "artlens_description": null,
+  "description": "In 1886, Winslow Homer began to produce oil paintings and watercolors of subjects in the Adirondack Mountains, where he and his brother Charles had fished and hunted since the 1870s. In <em>Leaping Trout</em>, a silvery trout propels itself from the water in pursuit of a hapless insect or a fisherman’s fly. Homer’s choice to adopt the fish’s perspective, rather than a fisherman’s, is quite unconventional and heightens the drama and immediacy of the scene. His technique, influenced by the free brushwork of French Impressionism, similarly animates his still-life subject. Luminous washes of transparent blue and grey watercolor suggest the fish’s iridescent skin, while opaque pricks of bright red on its body lend a decorative effect reminiscent of Japanese prints. On the water’s surface, Homer uses scraping to create two brilliant white highlights, and dry brushing to produce the impression of a reflective surface. Although the overall effect is mysterious and dreamlike, the color and movement of the fish is carefully studied, suggesting Homer’s desire to appeal to the sportsmen who might buy his works.",
+  "external_resources": {
+   "wikidata": [
+    "https://www.wikidata.org/wiki/Q79926401"
+   ],
+   "internet_archive": [
+    "https://archive.org/details/clevelandart-1973.142-leaping-trout"
+   ]
+  },
+  "citations": [
+   {
+    "citation": "Cleveland Museum of Art. <em>Catalogue of an Exhibition of American Painting from 1860 Until Today</em>. Cleveland, OH: Printed by the Artcraft Printing Co., 1937.",
+    "page_number": "Mentioned: no. 92, p. 26",
+    "url": null
+   },
+   {
+    "citation": "Whitney Museum of American Art and Lloyd Goodrich. <em>Winslow Homer</em>. New York: Whitney Museum of American Art, 1973.",
+    "page_number": "Mentioned: p. 139, no. 119",
+    "url": null
+   },
+   {
+    "citation": "\"Annual Report for 1973.\" <em>The Bulletin of the Cleveland Museum of Art</em> 61, no. 6 (1974): 179-213.",
+    "page_number": "Mentioned: p. 186",
+    "url": null
+   },
+   {
+    "citation": "\"The Year in Review for 1973.\" <em>The Bulletin of the Cleveland Museum of Art</em> 61, no. 2 (1974): 31-78.",
+    "page_number": "Mentioned and Reproduced: p. 52, p. 74, no. 36",
+    "url": null
+   },
+   {
+    "citation": "Hendricks, Gordon. <em>The Life and Work of Winslow Homer</em>. New York: Harry N. Abram, 1979.",
+    "page_number": "Reproduced: Plate CL-561, p. 318",
+    "url": null
+   },
+   {
+    "citation": "Cooper, Helen A. <em>Winslow Homer Watercolors</em>. Washington: National Gallery of Art, 1986.",
+    "page_number": "Mentioned and Reproduced: no. 154, p. 166, p. 252",
+    "url": null
+   },
+   {
+    "citation": "The Cleveland Museum of Art. <em>Handbook of the Cleveland Museum of Art/1991</em>. Cleveland, OH: The Cleveland Museum of Art, 1991.",
+    "page_number": "Reproduced: p. 134",
+    "url": null
+   },
+   {
+    "citation": "Cikovsky, Nicolai. <em>Winslow Homer Watercolors</em>. Southport, Conn.: Hugh Lauter Levin Associates, 1991.",
+    "page_number": "Mentioned and Reproduced: p. 24, color pl. 8",
+    "url": null
+   },
+   {
+    "citation": "Cikovsky, Nicolai, Franklin Kelly, and Winslow Homer. <em>Winslow Homer. </em>Washington: National Gallery of Art, 1995.",
+    "page_number": "Mentioned and Reproduced: pp. 266-67, no. 165",
+    "url": null
+   },
+   {
+    "citation": "Tatham, David, Hallie Bond, and Tom Rosenbauer.<em> Fishing in the North Woods: Winslow Homer</em>. Boston: Museum of Fine Arts, 1995.",
+    "page_number": "Reproduced: p. 47",
+    "url": null
+   },
+   {
+    "citation": "Tatham, David. <em>Winslow Homer in the Adirondacks</em>. Syracuse: Syracuse University Press, 1996.",
+    "page_number": "Mentioned: Appendix B, p. 140",
+    "url": null
+   },
+   {
+    "citation": "Cleveland Museum of Art, Diane DeGrazia, and Carter E. Foster. <em>Master Drawings from the Cleveland Museum of Art.</em> Cleveland, OH: Cleveland Museum of Art in association with Rizzoli International Publications, New York, 2000.",
+    "page_number": "Mentioned and Reproduced: cat. no. 87, pp. 210-211, p. 295; Reproduced: p. 211",
+    "url": null
+   },
+   {
+    "citation": "Gerdts, Abigail Booth and Lloyd Goodrich. <em>Record of Works by Winslow Homer</em>, vol. 4.2. New York: City University of New York, 2005-2014.",
+    "page_number": "Mentioned and Reproduced: p. 488, no. 1418.",
+    "url": null
+   },
+   {
+    "citation": "Griffin, Randall C. <em>Winslow Homer: An American Vision. </em>New York: Phaidon Press, Inc., 2006.",
+    "page_number": "Mentioned and Reproduced: pp. 147-148",
+    "url": null
+   },
+   {
+    "citation": "Tedeschi, Martha, Kristi Dahm, Judith Walsh, and Karen Huang. <em>Watercolors by Winslow Homer: The Color of Light.</em> Chicago: Art Institute of Chicago, 2008.",
+    "page_number": "Mentioned and Reproduced: pp. 138-139, no. 56",
+    "url": null
+   },
+   {
+    "citation": "Glaubinger, Jane and Lemonedes, Heather. “Treasures on Paper: The Crème de la crème of the museum’s prints and drawings collection is now on view.” <em>Cleveland Art: Cleveland Museum of Art Members Magazine</em> 54, no. 2 (March/April 2014): 6-9.",
+    "page_number": "Mentioned: p. 9",
+    "url": "https://archive.org/details/CMAMM2014-02"
+   }
+  ],
+  "url": "https://clevelandart.org/art/1973.142",
+  "images": {
+   "annotation": null,
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1973.142/1973.142_web.jpg",
+    "width": "1263",
+    "height": "887",
+    "filesize": "729442",
+    "filename": "1973.142_web.jpg"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1973.142/1973.142_print.jpg",
+    "width": "3400",
+    "height": "2388",
+    "filesize": "5801974",
+    "filename": "1973.142_print.jpg"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1973.142/1973.142_full.tif",
+    "width": "5984",
+    "height": "4203",
+    "filesize": "75484912",
+    "filename": "1973.142_full.tif"
+   }
+  },
+  "alternate_images": [],
+  "creditline": "Anonymous Gift",
+  "image_credit": null,
+  "sketchfab_id": null,
+  "sketchfab_url": null,
+  "models": null,
+  "gallery_donor_text": null,
+  "athena_id": 147393,
+  "creators": [
+   {
+    "id": 3143,
+    "description": "Winslow Homer (American, 1836–1910)",
+    "extent": null,
+    "qualifier": null,
+    "role": "artist",
+    "biography": null,
+    "name_in_original_language": null,
+    "birth_year": "1836",
+    "death_year": "1910",
+    "use_in_caption": true,
+    "include_extent": false,
+    "weight": 1
+   }
+  ],
+  "legal_status": "accessioned",
+  "accession_date": "1973-08-06T00:00:00",
+  "sortable_date": 1889,
+  "date_added_to_oa": null,
+  "date_text": "1889",
+  "collapse_artists": false,
+  "on_loan": false,
+  "recently_acquired": false,
+  "record_type": "object",
+  "conservation_statement": null,
+  "has_conservation_images": false,
+  "cover_accession_number": null,
+  "is_nazi_era_provenance": false,
+  "impression": null,
+  "alternate_titles": [],
+  "is_highlight": false,
+  "updated_at": "2026-05-29 07:33:11.765000"
+ },
+ {
+  "id": 132366,
+  "accession_number": "1954.833",
+  "share_license_status": "CC0",
+  "tombstone": "Mink Lake, Adirondacks, 1892. Winslow Homer (American, 1836–1910). Watercolor. The Cleveland Museum of Art, Anonymous Gift, 1954.833",
+  "current_location": null,
+  "title": "Mink Lake, Adirondacks",
+  "creation_date": "1892",
+  "creation_date_earliest": 1892,
+  "creation_date_latest": 1892,
+  "artists_tags": [
+   "male"
+  ],
+  "culture": [
+   "America"
+  ],
+  "technique": "watercolor",
+  "support_materials": [],
+  "department": "Drawings",
+  "collection": "DR - American 19th Century",
+  "type": "Drawing",
+  "dimensions": {},
+  "state_of_the_work": null,
+  "edition_of_the_work": null,
+  "copyright": null,
+  "inscriptions": [],
+  "exhibitions": {
+   "current": [
+    {
+     "id": 304725,
+     "title": "Winslow Homer: Portrait of America",
+     "description": "<i>Winslow Homer: Portrait of America</i>. The Cleveland Museum of Art, Cleveland, OH (November 10, 1965-May 16, 1966).",
+     "opening_date": "1965-11-10T05:00:00"
+    },
+    {
+     "id": 178036,
+     "title": "Nature Sublime: Landscapes from the 19th Century",
+     "description": "<i>Nature Sublime: Landscapes from the 19th Century</i>. The Cleveland Museum of Art, Cleveland, OH (organizer) (August 15-November 14, 2004).",
+     "opening_date": "2004-08-15T00:00:00"
+    },
+    {
+     "id": 231223,
+     "title": "Winslow Homer's Empire State: Houghton Farm and Beyond",
+     "description": "<i>Winslow Homer's Empire State: Houghton Farm and Beyond</i>. Syracuse University Art Galleries, Syracuse, NY (organizer) (August 18-October 11, 2009).",
+     "opening_date": "2009-08-18T00:00:00"
+    }
+   ],
+   "legacy": [
+    {
+     "description": "Cleveland, Ohio: The Cleveland Museum of Art; 8/15/04-11/14/04. \"Nature Sublime: Landscapes from the 19th Century\".  No exhibition catalogue.",
+     "opening_date": "2004-08-15T00:00:00"
+    },
+    {
+     "description": "Syracuse University Art Galleries, NY (8/18/2009 - 10/11/2009):  \"Winslow Homer's Empire State:  Houghton Farm and Beyond\", cat. no. 26, p. 73",
+     "opening_date": "2009-08-18T00:00:00"
+    }
+   ]
+  },
+  "provenance": [],
+  "find_spot": null,
+  "related_works": [],
+  "former_accession_numbers": [],
+  "did_you_know": null,
+  "early_education_description": null,
+  "artlens_description": null,
+  "description": "Mink Pond was Homer’s favorite haunt in the Adirondacks. With a subtle range of smoky blue washes, the artist conveyed the grandeur of the mountains and a stormy sky towering above a diminutive canoe with a casting fisherman. Small breaks of brightness provide moments of relief in the monochromatic tonality of the whole.",
+  "external_resources": {
+   "wikidata": [
+    "https://www.wikidata.org/wiki/Q80024386"
+   ],
+   "internet_archive": [
+    "https://archive.org/details/clevelandart-1954.833-mink-lake-adirondack"
+   ]
+  },
+  "citations": [
+   {
+    "citation": "Francis, Henry. \"Recent Additions to the Collection of Homer.\" <em>The Bulletin of the Cleveland Museum of Art </em>42, no. 3 (March 1955): 51-54.",
+    "page_number": "Mentioned and Reproduced: p. 51",
+    "url": "https://www.jstor.org/stable/25142026"
+   }
+  ],
+  "url": "https://clevelandart.org/art/1954.833",
+  "images": {
+   "annotation": null,
+   "web": {
+    "url": "https://openaccess-cdn.clevelandart.org/1954.833/1954.833_web.jpg",
+    "width": "1263",
+    "height": "819",
+    "filesize": "215989",
+    "filename": "1954.833_web.jpg"
+   },
+   "print": {
+    "url": "https://openaccess-cdn.clevelandart.org/1954.833/1954.833_print.jpg",
+    "width": "3400",
+    "height": "2205",
+    "filesize": "1793013",
+    "filename": "1954.833_print.jpg"
+   },
+   "full": {
+    "url": "https://openaccess-cdn.clevelandart.org/1954.833/1954.833_full.tif",
+    "width": "5354",
+    "height": "3473",
+    "filesize": "55808032",
+    "filename": "1954.833_full.tif"
+   }
+  },
+  "alternate_images": [
+   {
+    "web": {
+     "url": "https://openaccess-cdn.clevelandart.org/1954.833/1954.833_alt0_web.jpg",
+     "width": "1263",
+     "height": "844",
+     "filesize": "829487"
+    },
+    "print": {
+     "url": "https://openaccess-cdn.clevelandart.org/1954.833/1954.833_alt0_print.jpg",
+     "width": "3400",
+     "height": "2271",
+     "filesize": "6073701"
+    },
+    "full": {
+     "url": "https://openaccess-cdn.clevelandart.org/1954.833/1954.833_alt0_full.tif",
+     "width": "5000",
+     "height": "3340",
+     "filesize": "50126580"
+    },
+    "annotation": ""
+   }
+  ],
+  "creditline": "Anonymous Gift",
+  "image_credit": null,
+  "sketchfab_id": null,
+  "sketchfab_url": null,
+  "models": null,
+  "gallery_donor_text": null,
+  "athena_id": 132366,
+  "creators": [
+   {
+    "id": 3143,
+    "description": "Winslow Homer (American, 1836–1910)",
+    "extent": null,
+    "qualifier": null,
+    "role": "artist",
+    "biography": null,
+    "name_in_original_language": null,
+    "birth_year": "1836",
+    "death_year": "1910",
+    "use_in_caption": true,
+    "include_extent": false,
+    "weight": 1
+   }
+  ],
+  "legal_status": "accessioned",
+  "accession_date": "1954-12-04T00:00:00",
+  "sortable_date": 1892,
+  "date_added_to_oa": null,
+  "date_text": "1892",
+  "collapse_artists": false,
+  "on_loan": false,
+  "recently_acquired": false,
+  "record_type": "object",
+  "conservation_statement": null,
+  "has_conservation_images": false,
+  "cover_accession_number": null,
+  "is_nazi_era_provenance": false,
+  "impression": null,
+  "alternate_titles": [],
+  "is_highlight": false,
+  "updated_at": "2026-05-29 06:49:19.226000"
+ }
+]

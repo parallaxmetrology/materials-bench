@@ -1,0 +1,191 @@
+[
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 11,
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0,
+   "pinExact": 1
+  },
+  "pre": "(async () => { (await import('/media/watercolour-pinned.js')).watercolourPinned.floatWet = false; return true; })()",
+  "name": "W-exact-homer-cezanne_s11"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 23,
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0,
+   "pinExact": 1
+  },
+  "pre": "(async () => { (await import('/media/watercolour-pinned.js')).watercolourPinned.floatWet = false; return true; })()",
+  "name": "W-exact-homer-cezanne_s23"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 37,
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0,
+   "pinExact": 1
+  },
+  "pre": "(async () => { (await import('/media/watercolour-pinned.js')).watercolourPinned.floatWet = false; return true; })()",
+  "name": "W-exact-homer-cezanne_s37"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 11,
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0,
+   "pinExact": 0
+  },
+  "pre": "(async () => { (await import('/media/watercolour-pinned.js')).watercolourPinned.floatWet = true; return true; })()",
+  "name": "W-floatwet-homer-cezanne_s11"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 23,
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0,
+   "pinExact": 0
+  },
+  "pre": "(async () => { (await import('/media/watercolour-pinned.js')).watercolourPinned.floatWet = true; return true; })()",
+  "name": "W-floatwet-homer-cezanne_s23"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 37,
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0,
+   "pinExact": 0
+  },
+  "pre": "(async () => { (await import('/media/watercolour-pinned.js')).watercolourPinned.floatWet = true; return true; })()",
+  "name": "W-floatwet-homer-cezanne_s37"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 11,
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0,
+   "pinExact": 1
+  },
+  "pre": "(async () => { (await import('/media/watercolour-pinned.js')).watercolourPinned.floatWet = true; return true; })()",
+  "name": "W-both-homer-cezanne_s11"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 23,
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0,
+   "pinExact": 1
+  },
+  "pre": "(async () => { (await import('/media/watercolour-pinned.js')).watercolourPinned.floatWet = true; return true; })()",
+  "name": "W-both-homer-cezanne_s23"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 37,
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0,
+   "pinExact": 1
+  },
+  "pre": "(async () => { (await import('/media/watercolour-pinned.js')).watercolourPinned.floatWet = true; return true; })()",
+  "name": "W-both-homer-cezanne_s37"
+ }
+]

@@ -1,0 +1,2 @@
+calibrated inkwash-exact in 180 s: variant {"strength":0.25}, dE 1.82
+fix-speed-tints-cez_s11: 898 strokes, 190 s, dE to picture 17.79, to hand 1

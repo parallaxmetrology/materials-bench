@@ -1,0 +1,33 @@
+watercolour_cezanne_s11: 816 strokes, 81 s, dE to picture 21.54, to hand 1.06
+watercolour_cezanne_s23: 708 strokes, 73 s, dE to picture 21, to hand 1.45
+watercolour_cezanne_s37: 817 strokes, 81 s, dE to picture 21.28, to hand 1.14
+watercolour_gauguin_s11: 715 strokes, 74 s, dE to picture 21.54, to hand 1.85
+watercolour_gauguin_s23: 632 strokes, 69 s, dE to picture 21.73, to hand 2.13
+watercolour_gauguin_s37: 689 strokes, 73 s, dE to picture 21.54, to hand 3.46
+calibrated inkwash in 157 s: variant {"strength":2}, dE 4.27
+inkwash_cezanne_s11: 475 strokes, 106 s, dE to picture 34.72, to hand 2.62
+inkwash_cezanne_s23: 410 strokes, 96 s, dE to picture 34.51, to hand 1.2
+inkwash_cezanne_s37: 473 strokes, 106 s, dE to picture 34, to hand 2.63
+inkwash_gauguin_s11: 434 strokes, 100 s, dE to picture 33.77, to hand 2.61
+inkwash_gauguin_s23: 420 strokes, 94 s, dE to picture 33.15, to hand 2
+inkwash_gauguin_s37: 404 strokes, 96 s, dE to picture 33.92, to hand 1.59
+oil_cezanne_s11: 1200 strokes, 141 s, dE to picture 18.31, to hand 0.71
+oil_cezanne_s23: 1200 strokes, 141 s, dE to picture 18.68, to hand 0.69
+oil_cezanne_s37: 1200 strokes, 142 s, dE to picture 18.35, to hand 0.69
+oil_gauguin_s11: 1200 strokes, 144 s, dE to picture 22.56, to hand 1.35
+oil_gauguin_s23: 1200 strokes, 144 s, dE to picture 22.99, to hand 1.36
+oil_gauguin_s37: 1200 strokes, 146 s, dE to picture 22.67, to hand 1.35
+calibrated acrylic in 112 s: variant {"load":1,"model":"rgb"}, dE 0.92
+acrylic_cezanne_s11: 1200 strokes, 136 s, dE to picture 16.21, to hand 0.82
+acrylic_cezanne_s23: 1200 strokes, 136 s, dE to picture 16.49, to hand 0.85
+acrylic_cezanne_s37: 1200 strokes, 136 s, dE to picture 16.8, to hand 0.86
+acrylic_gauguin_s11: 1200 strokes, 138 s, dE to picture 20.72, to hand 1.51
+acrylic_gauguin_s23: 1200 strokes, 138 s, dE to picture 20.73, to hand 1.5
+acrylic_gauguin_s37: 1200 strokes, 141 s, dE to picture 20.73, to hand 1.52
+calibrated knife in 38 s: variant {}, dE 1.79
+knife_cezanne_s11: 1200 strokes, 145 s, dE to picture 17.32, to hand 0.95
+knife_cezanne_s23: 1200 strokes, 143 s, dE to picture 17.48, to hand 0.97
+knife_cezanne_s37: 1200 strokes, 143 s, dE to picture 17.1, to hand 0.96
+knife_gauguin_s11: 1200 strokes, 141 s, dE to picture 20.5, to hand 1.66
+knife_gauguin_s23: 1200 strokes, 138 s, dE to picture 20.92, to hand 1.67
+knife_gauguin_s37: 1200 strokes, 142 s, dE to picture 20.56, to hand 1.68

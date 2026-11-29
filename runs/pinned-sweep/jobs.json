@@ -1,0 +1,287 @@
+[
+{
+"medium": "watercolour-pinned",
+"hand": "Homer, watercolour (taught",
+"pic": "Cézanne",
+"seed": 11,
+"cal": "off",
+"params": {
+"load": 0.6,
+"water": 0.25,
+"paper": "khadi",
+"edge": 0.9,
+"pin": 0,
+"rim": 0,
+"pool": 0,
+"dry": 1,
+"bleed": 0.2
+},
+"name": "P0-homer-cezanne_s11"
+},
+{
+"medium": "watercolour-pinned",
+"hand": "Homer, watercolour (taught",
+"pic": "Cézanne",
+"seed": 23,
+"cal": "off",
+"params": {
+"load": 0.6,
+"water": 0.25,
+"paper": "khadi",
+"edge": 0.9,
+"pin": 0,
+"rim": 0,
+"pool": 0,
+"dry": 1,
+"bleed": 0.2
+},
+"name": "P0-homer-cezanne_s23"
+},
+{
+"medium": "watercolour-pinned",
+"hand": "Homer, watercolour (taught",
+"pic": "Cézanne",
+"seed": 37,
+"cal": "off",
+"params": {
+"load": 0.6,
+"water": 0.25,
+"paper": "khadi",
+"edge": 0.9,
+"pin": 0,
+"rim": 0,
+"pool": 0,
+"dry": 1,
+"bleed": 0.2
+},
+"name": "P0-homer-cezanne_s37"
+},
+{
+"medium": "watercolour-pinned",
+"hand": "Homer, watercolour (taught",
+"pic": "Cézanne",
+"seed": 11,
+"cal": "off",
+"params": {
+"load": 0.6,
+"water": 0.25,
+"paper": "khadi",
+"edge": 0.9,
+"pin": 1,
+"rim": 1,
+"pool": 1,
+"dry": 1,
+"bleed": 0.2
+},
+"name": "P1-homer-cezanne_s11"
+},
+{
+"medium": "watercolour-pinned",
+"hand": "Homer, watercolour (taught",
+"pic": "Cézanne",
+"seed": 23,
+"cal": "off",
+"params": {
+"load": 0.6,
+"water": 0.25,
+"paper": "khadi",
+"edge": 0.9,
+"pin": 1,
+"rim": 1,
+"pool": 1,
+"dry": 1,
+"bleed": 0.2
+},
+"name": "P1-homer-cezanne_s23"
+},
+{
+"medium": "watercolour-pinned",
+"hand": "Homer, watercolour (taught",
+"pic": "Cézanne",
+"seed": 37,
+"cal": "off",
+"params": {
+"load": 0.6,
+"water": 0.25,
+"paper": "khadi",
+"edge": 0.9,
+"pin": 1,
+"rim": 1,
+"pool": 1,
+"dry": 1,
+"bleed": 0.2
+},
+"name": "P1-homer-cezanne_s37"
+},
+{
+"medium": "watercolour-pinned",
+"hand": "Homer, watercolour (taught",
+"pic": "Cézanne",
+"seed": 11,
+"cal": "off",
+"params": {
+"load": 0.6,
+"water": 0.25,
+"paper": "khadi",
+"edge": 0.9,
+"pin": 1,
+"rim": 1,
+"pool": 1,
+"dry": 0.4,
+"bleed": 1
+},
+"name": "P2-homer-cezanne_s11"
+},
+{
+"medium": "watercolour-pinned",
+"hand": "Homer, watercolour (taught",
+"pic": "Cézanne",
+"seed": 23,
+"cal": "off",
+"params": {
+"load": 0.6,
+"water": 0.25,
+"paper": "khadi",
+"edge": 0.9,
+"pin": 1,
+"rim": 1,
+"pool": 1,
+"dry": 0.4,
+"bleed": 1
+},
+"name": "P2-homer-cezanne_s23"
+},
+{
+"medium": "watercolour-pinned",
+"hand": "Homer, watercolour (taught",
+"pic": "Cézanne",
+"seed": 37,
+"cal": "off",
+"params": {
+"load": 0.6,
+"water": 0.25,
+"paper": "khadi",
+"edge": 0.9,
+"pin": 1,
+"rim": 1,
+"pool": 1,
+"dry": 0.4,
+"bleed": 1
+},
+"name": "P2-homer-cezanne_s37"
+},
+{
+"medium": "watercolour-pinned",
+"hand": "Homer, watercolour (taught",
+"pic": "Cézanne",
+"seed": 11,
+"cal": "off",
+"params": {
+"load": 0.6,
+"water": 0.25,
+"paper": "khadi",
+"edge": 0.9,
+"pin": 1,
+"rim": 1,
+"pool": 0,
+"dry": 0.4,
+"bleed": 1
+},
+"name": "P3-homer-cezanne_s11"
+},
+{
+"medium": "watercolour-pinned",
+"hand": "Homer, watercolour (taught",
+"pic": "Cézanne",
+"seed": 23,
+"cal": "off",
+"params": {
+"load": 0.6,
+"water": 0.25,
+"paper": "khadi",
+"edge": 0.9,
+"pin": 1,
+"rim": 1,
+"pool": 0,
+"dry": 0.4,
+"bleed": 1
+},
+"name": "P3-homer-cezanne_s23"
+},
+{
+"medium": "watercolour-pinned",
+"hand": "Homer, watercolour (taught",
+"pic": "Cézanne",
+"seed": 37,
+"cal": "off",
+"params": {
+"load": 0.6,
+"water": 0.25,
+"paper": "khadi",
+"edge": 0.9,
+"pin": 1,
+"rim": 1,
+"pool": 0,
+"dry": 0.4,
+"bleed": 1
+},
+"name": "P3-homer-cezanne_s37"
+},
+{
+"medium": "watercolour-pinned",
+"hand": "Homer, watercolour (taught",
+"pic": "Cézanne",
+"seed": 11,
+"cal": "off",
+"params": {
+"load": 0.6,
+"water": 0.25,
+"paper": "khadi",
+"edge": 0.9,
+"pin": 1,
+"rim": 1,
+"pool": 1,
+"dry": 0.6,
+"bleed": 0.6
+},
+"name": "P4-homer-cezanne_s11"
+},
+{
+"medium": "watercolour-pinned",
+"hand": "Homer, watercolour (taught",
+"pic": "Cézanne",
+"seed": 23,
+"cal": "off",
+"params": {
+"load": 0.6,
+"water": 0.25,
+"paper": "khadi",
+"edge": 0.9,
+"pin": 1,
+"rim": 1,
+"pool": 1,
+"dry": 0.6,
+"bleed": 0.6
+},
+"name": "P4-homer-cezanne_s23"
+},
+{
+"medium": "watercolour-pinned",
+"hand": "Homer, watercolour (taught",
+"pic": "Cézanne",
+"seed": 37,
+"cal": "off",
+"params": {
+"load": 0.6,
+"water": 0.25,
+"paper": "khadi",
+"edge": 0.9,
+"pin": 1,
+"rim": 1,
+"pool": 1,
+"dry": 0.6,
+"bleed": 0.6
+},
+"name": "P4-homer-cezanne_s37"
+}
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 11,
+  "pre": "(async()=>{(await import('/media/inkwash-exact.js')).inkwashExact.calSpeed=1.2;})()",
+  "name": "sync50-cez_s11",
+  "sync": 50
+ },
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 11,
+  "pre": "(async()=>{(await import('/media/inkwash-exact.js')).inkwashExact.calSpeed=1.2;})()",
+  "name": "sync25-cez_s11",
+  "sync": 25
+ }
+]

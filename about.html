@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Materials bench · how it works</title>
+<meta name="description" content="Eleven drawing and painting media behind one stroke format, each returning a receipt; what the bench found in the engines it borrows, with live figures.">
+<style>
+  :root { --ink: #1f1d1a; --mute: #6f6a62; --line: #ddd7cc; --bg: #f4f1ea; --card: #fbfaf6; --acc: #2f5d50; --warn: #8a4b2a; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 18px/1.62 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+  a { color: var(--acc); text-underline-offset: 2px; }
+  nav.top { max-width: 760px; margin: 0 auto; padding: 22px 24px 0; font: 12px/1 ui-sans-serif, system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; display: flex; gap: 22px; }
+  nav.top a { color: var(--mute); text-decoration: none; }
+  nav.top a:hover { color: var(--ink); }
+  header { max-width: 760px; margin: 0 auto; padding: 56px 24px 18px; }
+  .kicker { font: 12px/1 ui-sans-serif, system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--mute); }
+  h1 { font: 300 clamp(40px, 7vw, 62px)/1.05 ui-sans-serif, system-ui, -apple-system, "Helvetica Neue", sans-serif; letter-spacing: -.02em; margin: 14px 0 18px; }
+  .lede { font-size: 21px; color: #3a3631; margin: 0; }
+  article { max-width: 760px; margin: 0 auto; padding: 0 24px 80px; }
+  section { margin-top: 64px; }
+  .num { font: 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--mute); }
+  h2 { font: 400 28px/1.2 ui-sans-serif, system-ui, -apple-system, "Helvetica Neue", sans-serif; letter-spacing: -.01em; margin: 6px 0 16px; }
+  p { margin: 0 0 16px; }
+  code { font: 14.5px/1 ui-monospace, SFMono-Regular, Menlo, monospace; background: #ece7dc; padding: 1px 4px; border-radius: 3px; }
+  pre { font: 13.5px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: #1f1d1a; color: #ece7dc; padding: 14px 16px; border-radius: 6px; overflow-x: auto; margin: 0 0 18px; }
+  pre code { background: none; padding: 0; font-size: inherit; }
+  table { border-collapse: collapse; width: 100%; margin: 6px 0 20px; font: 14px/1.45 ui-sans-serif, system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; color: var(--mute); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; }
+  td.n, th.n { text-align: right; }
+  .wide { overflow-x: auto; }
+  ul { padding-left: 22px; margin: 0 0 16px; }
+  li { margin: 4px 0; }
+  figure { margin: 26px 0 30px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+  figcaption { font: 14px/1.5 ui-sans-serif, system-ui, sans-serif; color: var(--mute); margin-top: 12px; }
+  figcaption b { color: var(--ink); font-weight: 600; letter-spacing: .06em; font-size: 12px; margin-right: 6px; }
+  .ctrls { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font: 13px/1.3 ui-sans-serif, system-ui, sans-serif; margin-bottom: 12px; }
+  .ctrls label { color: var(--mute); text-transform: uppercase; letter-spacing: .1em; font-size: 11px; }
+  .ctrls select, .ctrls button { font: inherit; padding: 6px 12px; border: 1px solid var(--line); background: #fff; border-radius: 6px; color: var(--ink); }
+  .ctrls button { cursor: pointer; background: var(--acc); border-color: var(--acc); color: #fff; }
+  .ctrls button:disabled { opacity: .5; cursor: default; }
+  .status { color: var(--mute); font: 13px/1.3 ui-sans-serif, system-ui, sans-serif; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+  .cell { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 8px; font: 12px/1.4 ui-sans-serif, system-ui, sans-serif; cursor: pointer; }
+  .cell.on { outline: 2px solid var(--acc); }
+  .cell h4 { margin: 0 0 6px; font-size: 12.5px; font-weight: 600; }
+  .cell canvas, .cell img { width: 100%; display: block; background: #fff; }
+  .cell .r { color: var(--mute); margin-top: 6px; font-variant-numeric: tabular-nums; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+  .gallery div { font: 12.5px/1.4 ui-sans-serif, system-ui, sans-serif; }
+  .gallery img { width: 100%; display: block; border-radius: 3px; }
+  .gallery .t { font-weight: 600; margin-top: 6px; }
+  .gallery .m { color: var(--mute); font-variant-numeric: tabular-nums; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .pair > div { font: 13px/1.4 ui-sans-serif, system-ui, sans-serif; }
+  .pair canvas { width: 100%; display: block; background: #fff; border: 1px solid var(--line); border-radius: 4px; }
+  .pair .t { font-weight: 600; margin: 0 0 6px; }
+  .big { font: 300 22px/1.3 ui-sans-serif, system-ui, sans-serif; margin: 8px 0; }
+  .verdict { font: 15px/1.5 ui-sans-serif, system-ui, sans-serif; padding: 10px 12px; border-radius: 6px; background: #fff; border: 1px solid var(--line); margin-top: 10px; }
+  #receiptOut { margin-top: 12px; max-height: 300px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .chips button { font: 12.5px/1 ui-sans-serif, system-ui, sans-serif; padding: 6px 10px; border: 1px solid var(--line); background: #fff; border-radius: 999px; cursor: pointer; color: var(--ink); }
+  .chips button.on { background: var(--acc); border-color: var(--acc); color: #fff; }
+  #strokeImg { width: 100%; display: block; border-radius: 4px; border: 1px solid var(--line); }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 16px; font: 12.5px/1.4 ui-sans-serif, system-ui, sans-serif; color: var(--mute); margin-top: 8px; }
+  .pairs { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
+  .pairs .card { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 8px; font: 12.5px/1.4 ui-sans-serif, system-ui, sans-serif; }
+  .pairs .two { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; align-items: start; }
+  .pairs img { width: 100%; display: block; border-radius: 2px; }
+  .pairs .t { font-weight: 600; margin-top: 6px; }
+  .pairs .m { color: var(--mute); }
+  .note { font: 14px/1.55 ui-sans-serif, system-ui, sans-serif; color: var(--mute); border-left: 3px solid var(--line); padding: 2px 0 2px 14px; margin: 0 0 18px; }
+  footer { max-width: 760px; margin: 0 auto; padding: 24px 24px 60px; font: 13px/1.5 ui-sans-serif, system-ui, sans-serif; color: var(--mute); border-top: 1px solid var(--line); }
+  #offstage { position: fixed; left: -20000px; top: 0; }
+  @media (max-width: 600px) { body { font-size: 17px; } .pair { grid-template-columns: 1fr; } figure { padding: 12px; } }
+</style>
+</head>
+<body>
+<nav class="top"><a href="./">← the bench</a><a href="https://github.com/parallaxmetrology/materials-bench">source</a><a href="https://github.com/parallaxmetrology/materials-bench/blob/main/NOTES.md">lab notes</a></nav>
+<header>
+  <div class="kicker">materials bench · how it works</div>
+  <h1>one stroke, eleven media</h1>
+  <p class="lede">A test bench for drawing and painting media in the browser: the same stroke goes into every medium, and every medium says what it did with it. This page explains how it is put together and what it found in the engines it borrows, with figures that run the real media in your browser.</p>
+</header>
+<article>
+
+<section id="why">
+  <div class="num">01</div>
+  <h2>why a bench</h2>
+  <p>Digital media are usually built one at a time, each with its own idea of what a stroke is. That makes them hard to compare: is this watercolour darker than that one because of the paper, the pigment, the speed of the hand, or the way the program stores numbers? The bench puts eleven media behind one stroke format, so the same input can go into each, and it asks every medium for a <em>receipt</em>: what changed on the sheet, where, by how much, and how long it took to come to rest.</p>
+  <p>The second reason is drawing. A separate project, the Hands library, learns how particular artists draw (the marks they use and how they place them) from public-domain sheets in museum collections. Through the bench, any of those hands can draw a picture in any medium, and the finished sheet can be measured against the picture. When a drawing comes out wrong, the receipts say whether the hand or the medium is responsible.</p>
+</section>
+
+<section id="stroke">
+  <div class="num">02</div>
+  <h2>a stroke and its receipt</h2>
+  <p>A stroke is a list of points, each with a position on the sheet in pixels, a pressure from 0 to 1, and a time in milliseconds, plus a colour and a size:</p>
+<pre><code>{ points: [ { x: 67, y: 218, p: 0.6, t: 0 },
+            { x: 76, y: 214, p: 0.6, t: 10.4 }, … ],
+  color: '#2a4fa0', size: 16 }</code></pre>
+  <p>Every medium implements the same small interface: <code>begin</code>, <code>move</code> and <code>end</code> for a stroke, <code>settle</code> to wait until wet paint stops moving, <code>dry</code> to force it, and <code>snapshot</code> to read the sheet. Strokes are replayed in real time, because wet media simulate in real time: a slow stroke on wet paper is a different stroke.</p>
+  <p>The receipt compares the sheet before and after, pixel by pixel in CIELAB, counting a pixel as changed when it moved by at least 2 ΔE (about a just-noticeable difference). The <em>footprint</em> is the area the stroke asked for: its path widened to twice its size. <em>Coverage</em> is the share of the footprint the medium marked; <em>spill</em> is the share of the change that landed outside it; ΔL is the mean change in lightness (negative is darker).</p>
+  <figure>
+    <div class="chips" id="strokeChips"></div>
+    <img id="strokeImg" src="docs/figures/strokes-watercolour-pinned.jpg" alt="the five test strokes in the selected medium">
+    <div class="legend"><span>top: pressure ramp, light to heavy</span><span>fast S-curve, even pressure</span><span>bottom left: six hatching strokes</span><span>blue under yellow, for mixing</span><span>bottom right: land, rest, lift</span></div>
+    <figcaption><b>FIG 1</b>The same five strokes in each medium, at its default size, colour and settings (headless, on a 960 × 640 sheet; <code>tools/stroke_sheets.mjs</code>, records in <code>runs/stroke-sheets/</code>). Pick a medium to see what it does with them: watercolour's strokes feather and pool at their ends, the oil engine drags blue into the yellow, the pencil's light end catches only the paper's tooth, the ballpoint skips where pressure is light.</figcaption>
+  </figure>
+  <p>The same strokes can be run live, here in your browser, with each one's receipt:</p>
+  <figure>
+    <div class="ctrls"><label for="testSel">stroke</label><select id="testSel"></select><button id="runAll">Run every medium</button><span class="status" id="runStatus"></span></div>
+    <div class="grid" id="mediaGrid"></div>
+    <pre id="receiptOut" hidden></pre>
+    <figcaption><b>FIG 2</b>The bench's five test strokes, run live in each medium on a fresh 480 × 320 sheet, with each medium's default settings and colour. Each cell shows the stroke's part of the sheet and its receipt in short; select a cell to see the full receipt. The wet media take a few seconds each to settle.</figcaption>
+  </figure>
+</section>
+
+<section id="media">
+  <div class="num">03</div>
+  <h2>eleven media, four engines</h2>
+  <p>The wet media come from three open-source simulators, used as their authors wrote them and wrapped in the bench's interface. The dry media, the brush line, the ballpoint and the relief were written for the bench, after ideas in other open projects (named in each medium's sources; no code was taken from projects without an open licence).</p>
+  <div class="wide"><table>
+    <tr><th>Medium</th><th>Engine</th><th>Licence</th></tr>
+    <tr><td>Watercolour</td><td><a href="https://github.com/msurguy/watercolor-playground">Watercolor Playground</a>, Maksim Surguy (its fluid solver from Pavel Dobryakov's WebGL-Fluid-Simulation)</td><td>MIT</td></tr>
+    <tr><td>Ink wash</td><td><a href="https://github.com/johnowhitaker/inkwash">inkwash</a>, Jonathan Whitaker</td><td>MIT</td></tr>
+    <tr><td>Oil, acrylic, palette knife</td><td><a href="https://github.com/dli/paint">Fluid Paint</a>, David Li</td><td>MIT</td></tr>
+    <tr><td>Brush line</td><td>written here: dabs after libmypaint and p5.brush; colour mixing by <a href="https://github.com/rvanwijnen/spectral.js">spectral.js</a> or by 16 measured paint tubes (spectra via <a href="https://github.com/aliceisjustplaying/claude-paint">claude-paint</a>)</td><td>MIT; CC0 spectra</td></tr>
+    <tr><td>Pencil, charcoal, soft pastel, pastel stick</td><td>written here: the paper's grain gates the mark, so light pressure catches only the tooth</td><td>MIT</td></tr>
+    <tr><td>Ballpoint, relief</td><td>written here</td><td>MIT</td></tr>
+  </table></div>
+  <p>Two of the wet engines have a second, changed copy on the bench, for reasons sections 05 and 06 explain: <em>Watercolour, pinned edges</em> and <em>Ink wash, exact</em>. Each change in a copy is a switch, and with every switch off the copy is the upstream engine, so the two can be compared on the same strokes. The originals stay untouched.</p>
+</section>
+
+<section id="hands">
+  <div class="num">04</div>
+  <h2>a hand draws through a medium</h2>
+  <p>A hand file holds the marks one artist's sheets taught it (Hokusai's swelling brush contours, Van Gogh's reed-pen dashes) and the engine that places them: it looks at a picture, measures what is still wrong, and lays the mark that helps most, until the next mark stops helping. The bench carries the 24 hands of the Hands library and six more taught here, from Degas pastels and Homer watercolours. Each learned stroke keeps its path, pressure, width and taper; the medium supplies the paper, the tooth and the wet behaviour.</p>
+  <p>For colour, the hand runs as a <em>colour hand</em>: it reads the picture in CIELAB, gives every stroke an ink from the picture's palette, and keeps its own picture of what it expects the sheet to look like. Two things keep that expectation honest. Each medium is <em>calibrated</em> first: it lays rows of swatches in test inks, and the bench fits how far one layer actually goes toward its ink, so the hand's inks can be corrected for that medium. And every hundred strokes the hand looks at the real sheet and starts again from what is there.</p>
+  <figure>
+    <div class="gallery">
+      <div><img src="docs/figures/painting-cezanne.jpg" alt="Cézanne, Still Life with Apples and a Pot of Primroses" loading="lazy"><div class="t">the picture</div><div class="m">Cézanne, <i>Still Life with Apples and a Pot of Primroses</i> (Met, public domain)</div></div>
+      <div><img src="docs/figures/watercolour-pinned-homer.jpg" alt="watercolour drawing" loading="lazy"><div class="t">Watercolour, pinned edges</div><div class="m">a hand taught here from 20 Homer watercolours · ΔE 16.0 · ΔL +0.9</div></div>
+      <div><img src="docs/figures/watercolour.jpg" alt="watercolour drawing" loading="lazy"><div class="t">Watercolour</div><div class="m">Hokusai's hand · ΔE 18.0 · ΔL −5.3</div></div>
+      <div><img src="docs/figures/acrylic-3000.jpg" alt="acrylic drawing" loading="lazy"><div class="t">Acrylic</div><div class="m">Van Gogh's hand, 3,000 strokes · ΔE 14.8 · ΔL +5.7</div></div>
+      <div><img src="docs/figures/oil-3000.jpg" alt="oil drawing" loading="lazy"><div class="t">Oil</div><div class="m">Van Gogh's hand, 3,000 strokes · ΔE 16.5 · ΔL +7.8</div></div>
+      <div><img src="docs/figures/knife.jpg" alt="palette knife drawing" loading="lazy"><div class="t">Palette knife</div><div class="m">Van Gogh's hand, 1,200 strokes · ΔE 17.3 · ΔL +7.1</div></div>
+    </div>
+    <figcaption><b>FIG 3</b>One painting drawn by learned hands through the wet media (headless runs, seed 11; the records are in <code>runs/</code>). ΔE is the mean CIELAB difference between the finished sheet and the painting over the picture's area; ΔL is the mean difference in lightness (positive: the sheet is lighter than the painting). These are drawings in a medium, not copies: a hand lays a limited number of its own marks.</figcaption>
+  </figure>
+  <p>Not every picture suits every medium: a pen hand fattens in oil, and a dark interior turns to mud in watercolour. Where the hand and the medium suit the picture:</p>
+  <figure>
+    <div class="pairs">
+      <div class="card"><div class="two"><img src="docs/figures/pic-towel.jpg" alt="the picture" loading="lazy"><img src="docs/figures/draw-towel.jpg" alt="Soft pastel drawing" loading="lazy"></div><div class="t">Soft pastel</div><div class="m">Degas's charcoal hand, as a colour hand, 6,000 strokes<br>Degas, <i>Woman with a Towel</i> (Met)</div></div>
+      <div class="card"><div class="two"><img src="docs/figures/pic-dancers.jpg" alt="the picture" loading="lazy"><img src="docs/figures/draw-dancers.jpg" alt="Soft pastel, stick drawing" loading="lazy"></div><div class="t">Soft pastel, stick</div><div class="m">a Degas hand taught here from 20 of his pastels, 6,000 strokes<br>Degas, <i>Dancers, Pink and Green</i> (Met)</div></div>
+      <div class="card"><div class="two"><img src="docs/figures/pic-hurricane.jpg" alt="the picture" loading="lazy"><img src="docs/figures/draw-hurricane.jpg" alt="Watercolour, pinned edges drawing" loading="lazy"></div><div class="t">Watercolour, pinned edges</div><div class="m">a hand taught here from 20 Homer watercolours, 1,200 strokes<br>Homer, <i>Hurricane, Bahamas</i> (Met; held out from the corpus the hand learned from)</div></div>
+      <div class="card"><div class="two"><img src="docs/figures/pic-hokusai.jpg" alt="the picture" loading="lazy"><img src="docs/figures/draw-hokusai.jpg" alt="Brush line drawing" loading="lazy"></div><div class="t">Brush line</div><div class="m">Hokusai's hand, 2,917 strokes<br>Hokusai, <i>Lady Holding a Cat</i> (Freer Gallery of Art)</div></div>
+      <div class="card"><div class="two"><img src="docs/figures/pic-ingres.jpg" alt="the picture" loading="lazy"><img src="docs/figures/draw-ingres.jpg" alt="Pencil drawing" loading="lazy"></div><div class="t">Pencil</div><div class="m">Ingres's hand, 2,608 strokes<br>Ingres, <i>Self-Portrait</i>, 1822 (National Gallery of Art)</div></div>
+      <div class="card"><div class="two"><img src="docs/figures/pic-degas-profile.jpg" alt="the picture" loading="lazy"><img src="docs/figures/draw-degas-profile.jpg" alt="Charcoal drawing" loading="lazy"></div><div class="t">Charcoal</div><div class="m">Degas's charcoal hand, with one measured hatching mark added here, 3,181 strokes<br>Degas, <i>Portrait of Hortense Valpinçon</i>, 1883 (Met)</div></div>
+      <div class="card"><div class="two"><img src="docs/figures/pic-vangogh.jpg" alt="the picture" loading="lazy"><img src="docs/figures/draw-vangogh.jpg" alt="Ballpoint drawing" loading="lazy"></div><div class="t">Ballpoint</div><div class="m">Van Gogh's reed-pen hand, 6,000 strokes<br>Van Gogh, <i>Fountain in the Garden of Saint-Paul Hospital</i>, 1889 (Van Gogh Museum)</div></div>
+    </div>
+    <figcaption><b>FIG 4</b>The picture (left) and the drawing (right), each in the medium and with the hand that suit it (headless runs, seed 11; records in <code>runs/showcase/</code>, <code>runs/showcase2/</code>, <code>runs/pinned-final/</code> and <code>runs/wet-check/</code>). The drawings in charcoal, pencil, brush line and ballpoint use the hand's own ink; the others are colour hands choosing from the picture's palette.</figcaption>
+  </figure>
+</section>
+
+<section id="halffloat">
+  <div class="num">05</div>
+  <h2>the GPU that rounds down</h2>
+  <p>The wet engines keep their state in floating-point textures on the GPU: pigment, water and the water's velocity, rewritten by shaders every frame. To save memory they store pigment and water as <em>half floats</em>, 16-bit numbers with about three significant digits. Between 8 and 16, for example, a half float can only hold multiples of 1/128.</p>
+  <p>When a shader writes a value a half float cannot hold, the GPU has to round it. On the machine this bench was built on (an Apple M1 Max, in Chrome, which draws WebGL through Metal), it rounds <em>toward zero</em>: 10.006 is stored as 10.0, not as the nearer 10.0078. One write loses very little. But a wet wash is rewritten every frame as the water moves it, and every rewrite rounds down again, so pigment drains away while the paper is wet. At 3.0, a value that gains 0.001 per frame never moves at all.</p>
+  <figure>
+    <div class="ctrls"><button id="hfRun">Test this browser's GPU</button><span class="status" id="hfStatus"></span></div>
+    <div id="hfOut"></div>
+    <figcaption><b>FIG 5</b>Run on your own machine: a shader writes chosen values into a half-float texture; a second shader copies that texture into a 32-bit one, which is read back, so the readback does no conversion of its own. Then 1,000 passes each add 0.001 to 3.0, which should end at 4.0.</figcaption>
+  </figure>
+  <p>Measured on the bench, from the last stroke until the paper was dry (the engines' own textures, summed):</p>
+  <div class="wide"><table>
+    <tr><th>Engine</th><th>Test</th><th class="n">half float</th><th class="n">32-bit</th></tr>
+    <tr><td>inkwash</td><td>six pen lines</td><td class="n">−24.8%</td><td class="n">−0.2%</td></tr>
+    <tr><td>inkwash</td><td>six pen lines, then a water wash over them</td><td class="n">−51.3%</td><td class="n">−8.5%</td></tr>
+    <tr><td>Watercolor Playground</td><td>one swatch (copy with only the storage switched)</td><td class="n">−31.4%</td><td class="n">+0.6%</td></tr>
+  </table></div>
+  <p>Both changed copies store pigment and water as 32-bit floats where the browser allows it. In the watercolour, the loss had also been eating the soft fringe of every wash; with it gone, what sharpens a wash's edge turned out to be a different change, the pinned wet front (a wash on dry paper stops at its own boundary). The loss is reported upstream: <a href="https://github.com/msurguy/watercolor-playground/issues/6">watercolor-playground#6</a>, <a href="https://github.com/johnowhitaker/inkwash/issues/2">inkwash#2</a>.</p>
+</section>
+
+<section id="aspect">
+  <div class="num">06</div>
+  <h2>the pen that reads the sheet's shape</h2>
+  <p>Ink wash drawings came out far too dark: Hokusai's hand on the Cézanne read ΔE 34.7, with the sheet 26.7 L* darker than the painting. The hand's own log showed why: every hundred strokes darkened the sheet 2.5 to 3.4 times as much as the hand expected, and a glaze cannot be taken back.</p>
+  <p>The cause was in how the pen measures its own speed. Each frame it takes the distance it moved, in texture coordinates that run 0 to 1 across the sheet and 0 to 1 down it. On a sheet wider than it is tall, a unit across is longer than a unit down, but the pen treats them the same, while its radius is measured in sheet heights. So a stroke drawn across a landscape sheet reads as slower than the same stroke drawn down it, and a slow pen pools ink and lays a darker line. The bench's calibration swatches are horizontal strokes on a sheet more than twice as wide as it is tall; the drawings are on a sheet one and a half times as wide. The calibration was reading lighter marks than the hand would lay.</p>
+<pre><code>const dist = Math.hypot(dx, dy);                                 // upstream
+const dist = Math.hypot(dx * canvas.width / canvas.height, dy);  // the fix</code></pre>
+  <figure>
+    <div class="ctrls"><button id="asRun">Draw across and down</button><span class="status" id="asStatus"></span></div>
+    <div class="pair" id="asOut"></div>
+    <figcaption><b>FIG 6</b>The same ink, size, pressure and speed (1.2 px/ms, the speed the hands draw at), three strokes across and three down, on a 960 × 640 sheet: left, the inkwash engine as upstream; right, the same engine with only the distance fixed. Core L* is the darkest lightness across each stroke (lower is darker). Measured on the bench with upstream's storage: 49 to 51 across against 37 to 43 down; with the fix, 38 to 39 against 39 to 42.</figcaption>
+  </figure>
+  <p>With the fix, the calibration chose a quarter of the ink strength it had chosen before, and the drawings came out at ΔE 17.7 on the Cézanne and 18.7 on Gauguin's <i>Vision after the Sermon</i> (three seeds each), against 34.1 and 33.6 for the engine as upstream: as close as the watercolour, and 3 to 4 L* darker than the paintings instead of more than 20.</p>
+</section>
+
+<section id="speed">
+  <div class="num">07</div>
+  <h2>does the medium care how fast you draw?</h2>
+  <p>The calibration draws its swatches slowly (0.18 px/ms); the hands draw about seven times faster (1.2 px/ms). If a medium lays a different mark at the two speeds, it is calibrated on marks unlike the ones it will be given.</p>
+  <figure>
+    <div class="ctrls"><label for="spSel">medium</label><select id="spSel"></select><button id="spRun">Draw at five speeds</button><span class="status" id="spStatus"></span></div>
+    <div id="spOut"></div>
+    <figcaption><b>FIG 7</b>One mark of size 7, pressure 0.6, 160 px long, at 0.06, 0.18, 0.5, 1.2 and 2.5 px/ms, on a 960 × 640 sheet with the medium's defaults. Amount is the summed darkening across the mark (L* × px, median along it).</figcaption>
+  </figure>
+  <p>Across every medium, the amount laid at the hands' speed against the calibration's:</p>
+  <div class="wide"><table>
+    <tr><th>Medium</th><th class="n">1.2 ÷ 0.18 px/ms</th><th>Reading</th></tr>
+    <tr><td>Pencil, charcoal, pastels, ballpoint, brush line</td><td class="n">0.98 – 1.21</td><td>speed makes little difference</td></tr>
+    <tr><td>Watercolour, both</td><td class="n">0.90 – 0.92</td><td>little difference</td></tr>
+    <tr><td>Ink wash</td><td class="n">3.36</td><td>the pen pools when slow and lays a full line when fast; <i>Ink wash, exact</i> now calibrates at the hands' speed</td></tr>
+    <tr><td>Oil, acrylic</td><td class="n">0.54 – 0.55</td><td>a faster stroke leaves less paint from the bristles</td></tr>
+    <tr><td>Palette knife</td><td class="n">0.78</td><td></td></tr>
+  </table></div>
+  <p>Oil and acrylic looked like the next case, since their drawings run 7 to 13 L* lighter than the paintings. Calibrating them at the hands' speed changed the drawings by 0.34 ΔE or less. Their receipts said why: the sheet matched what the hand expected to within ΔE 1.7, so the lightness was in what the hand laid, not in how the paint responded. The hand was still darkening when its budget of 1,200 strokes ran out; at 3,000 strokes oil went from ΔE 18.7 to 16.5 and acrylic from 16.7 to 14.8, and there it levels off.</p>
+</section>
+
+<section id="limits">
+  <div class="num">08</div>
+  <h2>where it stops</h2>
+  <ul>
+    <li><b>The palette knife</b> is the oil engine with a broad, heavily loaded brush. It reads as a loaded smear, not a blade; a knife needs its own model.</li>
+    <li><b>Pen hands in oil</b> fatten: the oil engine's smallest brush is wider than a pen line.</li>
+    <li><b>Ink wash character.</b> Measured against ink drawings by Goya, Hugo, Hokusai, Kyōsai and Tiepolo (statistics of tone, line direction and colour at eight scales, compared with each artist's own sheets), ink wash drawings sit 1.7 to 3.8 from the artists' own sheets, where the sheets themselves sit 0.70 to 0.87 from each other at the median: too much broad, soft tone and too little fine line. The fixes in sections 05 and 06 put the colour right and left this where it was. The pinned watercolour, on the same scale, reads 0.86 to 2.1.</li>
+    <li><b>One machine.</b> The half-float measurements are from one Apple M1 Max in two Chromium builds. Figure 5 will say what yours does.</li>
+  </ul>
+  <p>Every number on this page, with the runs behind it and the dead ends, is in the <a href="https://github.com/parallaxmetrology/materials-bench/blob/main/NOTES.md">lab notes</a>.</p>
+</section>
+
+<section id="made">
+  <div class="num">09</div>
+  <h2>made by</h2>
+  <p>Russell Parrish. More info: Parallax Metrology at <a href="https://www.parallaxmetrology.com">www.parallaxmetrology.com</a></p>
+  <p>It stands on other people's open work: Maksim Surguy's Watercolor Playground, Jonathan Whitaker's inkwash (whose <a href="https://johnowhitaker.github.io/inkwash/about">own explainer</a> is the model for this page), David Li's Fluid Paint, Ronald van Wijnen's spectral.js, and the paint measurements gathered in claude-paint. The pictures are public-domain works from the Metropolitan Museum of Art, the Art Institute of Chicago and the Cleveland Museum of Art.</p>
+</section>
+</article>
+<footer>Code MIT; text, figures and data CC BY 4.0 (Russell Parrish / Parallax Metrology). Third-party engines keep their own licences: see <a href="https://github.com/parallaxmetrology/materials-bench/blob/main/NOTICES.md">NOTICES.md</a>.</footer>
+<div id="offstage"></div>
+
+<script>
+(() => {
+  const M = [['watercolour','Watercolour'],['watercolour-pinned','Watercolour, pinned edges'],['inkwash','Ink wash'],['inkwash-exact','Ink wash, exact'],['oil','Oil'],['acrylic','Acrylic'],['knife','Palette knife'],['brushline','Brush line'],['pencil','Pencil'],['charcoal','Charcoal'],['pastel','Soft pastel'],['pastelstick','Soft pastel, stick'],['ballpoint','Ballpoint'],['relief','Relief']];
+  const box = document.getElementById('strokeChips'), img = document.getElementById('strokeImg');
+  M.forEach(([id, name]) => { const b = document.createElement('button'); b.textContent = name; b.onclick = () => { img.src = 'docs/figures/strokes-' + id + '.jpg'; img.alt = 'the five test strokes in ' + name; box.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); }; if (id === 'watercolour-pinned') b.classList.add('on'); box.appendChild(b); });
+})();
+</script>
+<script src="vendor/spectral/spectral.js"></script>
+<script src="vendor/measured/measured-tubes.js"></script>
+<script src="vendor/measured/measured-mix.js"></script>
+<script src="vendor/fluidpaint/wrappedgl.js"></script>
+<script src="vendor/fluidpaint/utilities.js"></script>
+<script src="vendor/fluidpaint/rectangle.js"></script>
+<script src="vendor/fluidpaint/simulator.js"></script>
+<script src="vendor/fluidpaint/brush.js"></script>
+<script type="module">
+import { TESTS, buildTest, play, settleOrDry, receipt, sleep } from './bench/core.js';
+import { MEDIA } from './bench/registry.js';
+import { inkwashExact } from './media/inkwash-exact.js';
+
+const $ = id => document.getElementById(id);
+const off = $('offstage');
+const frames = () => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+const lin = v => { v /= 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; };
+const Lstar = (d, i) => { const Y = 0.2126 * lin(d[i]) + 0.7152 * lin(d[i + 1]) + 0.0722 * lin(d[i + 2]); return Y > 0.008856 ? 116 * Math.cbrt(Y) - 16 : 903.3 * Y; };
+const defaults = m => Object.fromEntries(m.controls.map(c => [c.key, c.value]));
+const webgl2 = (() => { try { return !!document.createElement('canvas').getContext('webgl2'); } catch { return false; } })();
+
+async function sheet(m, w, h) {
+  const box = document.createElement('div');
+  box.style.cssText = `width:${w}px;height:${h}px;position:relative`;
+  off.appendChild(box);
+  const inst = await m.create(box, { w, h });
+  await frames();
+  return { inst, done() { try { inst.destroy(); } catch {} box.remove(); } };
+}
+function crop(src, x, y, w, h, outW) {
+  const c = document.createElement('canvas'); c.width = outW; c.height = Math.round(outW * h / w);
+  c.getContext('2d').drawImage(src, x, y, w, h, 0, 0, c.width, c.height); return c;
+}
+
+// ---- FIG 1: five test strokes, every medium
+TESTS.forEach((t, i) => $('testSel').add(new Option(`${t.name}: ${t.note}`, i)));
+$('testSel').value = 1;
+$('runAll').onclick = async () => {
+  const btn = $('runAll'); btn.disabled = true;
+  const grid = $('mediaGrid'); grid.innerHTML = ''; $('receiptOut').hidden = true;
+  const t = TESTS[+$('testSel').value], W = 480, H = 320, k = W / 960;
+  for (const m of MEDIA) {
+    const cell = document.createElement('div'); cell.className = 'cell';
+    cell.innerHTML = `<h4>${m.name}</h4><div class="r">waiting…</div>`; grid.appendChild(cell);
+  }
+  const cells = [...grid.children];
+  for (let i = 0; i < MEDIA.length; i++) {
+    const m = MEDIA[i], cell = cells[i];
+    $('runStatus').textContent = `${m.name} (${i + 1} of ${MEDIA.length})…`;
+    cell.querySelector('.r').textContent = 'drawing…';
+    let s;
+    try {
+      s = await sheet(m, W, H);
+      const params = defaults(m);
+      const strokes = buildTest(t, W, H, Math.max(1, (m.defaultSize || 16) * k), m.defaultColor || '#2a4fa0');
+      const before = s.inst.snapshot();
+      for (const st of strokes) await play(s.inst, st, params);
+      const settle = await settleOrDry(s.inst, 2500);
+      const after = s.inst.snapshot();
+      const r = receipt({ medium: m.id, params, strokes, before, after, settle });
+      const xs = strokes.flatMap(q => q.points.map(p => p.x)), ys = strokes.flatMap(q => q.points.map(p => p.y)), pad = 28;
+      const x0 = Math.max(0, Math.min(...xs) - pad), x1 = Math.min(W, Math.max(...xs) + pad);
+      const y0 = Math.max(0, Math.min(...ys) - pad), y1 = Math.min(H, Math.max(...ys) + pad);
+      cell.innerHTML = `<h4>${m.name}</h4>`;
+      cell.appendChild(crop(after, x0, y0, x1 - x0, y1 - y0, 400));
+      const d = r.did;
+      cell.insertAdjacentHTML('beforeend', `<div class="r">changed ${d.changed_px.toLocaleString()} px · coverage ${d.coverage} · spill ${d.spill} · ΔL ${d.mean_dL} · ${settle.atRest ? 'settled in ' + settle.ms + ' ms' : 'still wet'}</div>`);
+      cell.onclick = () => { grid.querySelectorAll('.cell').forEach(c => c.classList.remove('on')); cell.classList.add('on'); const o = $('receiptOut'); o.hidden = false; o.textContent = JSON.stringify(r, null, 2); };
+    } catch (e) {
+      cell.innerHTML = `<h4>${m.name}</h4><div class="r">did not run here: ${e.message}</div>`;
+    } finally { s?.done(); }
+  }
+  $('runStatus').textContent = 'Done. Select a cell for its full receipt.';
+  btn.disabled = false;
+};
+
+// ---- FIG 3: half-float rounding on this GPU
+const halfStep = x => 2 ** (Math.floor(Math.log2(Math.abs(x))) - 10);
+const nearest = x => Math.round(x / halfStep(x)) * halfStep(x);
+const towardZero = x => Math.trunc(x / halfStep(x)) * halfStep(x);
+$('hfRun').onclick = () => {
+  const out = $('hfOut');
+  try {
+    const c = document.createElement('canvas'); c.width = c.height = 4;
+    const gl = c.getContext('webgl2');
+    if (!gl) { out.innerHTML = '<div class="verdict">This browser has no WebGL 2, so the wet media will not run here.</div>'; return; }
+    if (!gl.getExtension('EXT_color_buffer_float')) { out.innerHTML = '<div class="verdict">This browser cannot render to float textures (no EXT_color_buffer_float), so the wet media will not run here.</div>'; return; }
+    const dbg = gl.getExtension('WEBGL_debug_renderer_info');
+    const renderer = dbg ? gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL) : gl.getParameter(gl.RENDERER);
+    const sh = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(o)); return o; };
+    const VS = '#version 300 es\nvoid main(){ vec2 p = vec2((gl_VertexID<<1)&2, gl_VertexID&2); gl_Position = vec4(p*2.0-1.0,0,1); }';
+    const prog = fs => { const p = gl.createProgram(); gl.attachShader(p, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(p, sh(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(p); return p; };
+    const tgt = ifmt => { const t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t); gl.texStorage2D(gl.TEXTURE_2D, 1, ifmt, 1, 1);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+      const f = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, f); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, t, 0); return { t, f }; };
+    const set = prog('#version 300 es\nprecision highp float; uniform vec4 v; out vec4 o; void main(){ o = v; }');
+    const add = prog('#version 300 es\nprecision highp float; uniform sampler2D s; uniform vec4 v; out vec4 o; void main(){ o = texelFetch(s, ivec2(0), 0) + v; }');
+    const cpy = prog('#version 300 es\nprecision highp float; uniform sampler2D s; out vec4 o; void main(){ o = texelFetch(s, ivec2(0), 0); }');
+    gl.viewport(0, 0, 1, 1);
+    const H = [tgt(gl.RGBA16F), tgt(gl.RGBA16F)], F = tgt(gl.RGBA32F);
+    const read = h => { gl.useProgram(cpy); gl.bindFramebuffer(gl.FRAMEBUFFER, F.f); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, h.t); gl.uniform1i(gl.getUniformLocation(cpy, 's'), 0); gl.drawArrays(gl.TRIANGLES, 0, 3);
+      const px = new Float32Array(4); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.FLOAT, px); return [...px]; };
+    const write = (h, v) => { gl.useProgram(set); gl.bindFramebuffer(gl.FRAMEBUFFER, h.f); gl.uniform4fv(gl.getUniformLocation(set, 'v'), v); gl.drawArrays(gl.TRIANGLES, 0, 3); };
+    const vals = [10.006, 10.0075, 1.0019, 0.30004];
+    write(H[0], vals); const got = read(H[0]);
+    write(H[0], [3, 3, 3, 3]); let a = 0;
+    for (let i = 0; i < 1000; i++) { gl.useProgram(add); gl.bindFramebuffer(gl.FRAMEBUFFER, H[1 - a].f); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, H[a].t);
+      gl.uniform1i(gl.getUniformLocation(add, 's'), 0); gl.uniform4fv(gl.getUniformLocation(add, 'v'), [0.001, 0.001, 0.001, 0.001]); gl.drawArrays(gl.TRIANGLES, 0, 3); a = 1 - a; }
+    const rep = read(H[a])[0];
+    const eq = (x, y) => Math.abs(x - y) < 1e-7 * Math.max(1, Math.abs(y));
+    const isTZ = vals.every((v, i) => eq(got[i], towardZero(v))), isRN = vals.every((v, i) => eq(got[i], nearest(v)));
+    const fmt = x => (+x.toFixed(6)).toString();
+    out.innerHTML = `<div class="wide"><table><tr><th>written</th><th class="n">read back</th><th class="n">nearest half</th><th class="n">toward zero</th></tr>` +
+      vals.map((v, i) => `<tr><td>${v}</td><td class="n"><b>${fmt(got[i])}</b></td><td class="n">${fmt(nearest(v))}</td><td class="n">${fmt(towardZero(v))}</td></tr>`).join('') +
+      `<tr><td>3.0 + 1,000 × 0.001</td><td class="n"><b>${fmt(rep)}</b></td><td class="n" colspan="2">exact: 4</td></tr></table></div>` +
+      `<div class="verdict">${isTZ ? '<b>This GPU rounds half floats toward zero.</b> Wet media that store pigment as half floats lose some of it while the paper is wet.' : isRN ? '<b>This GPU rounds half floats to nearest.</b> The drain described here should be small or absent on it.' : '<b>This GPU rounds half floats some other way</b> (neither to nearest nor toward zero for every value above).'}<br><span class="status">Renderer: ${renderer}</span></div>`;
+  } catch (e) { out.innerHTML = `<div class="verdict">The test could not run here: ${e.message}</div>`; }
+};
+
+// shared: a horizontal or vertical stroke at a set speed, and its reading
+function line(x0, y0, x1, y1, v, size, color, p = 0.6) {
+  const ms = Math.hypot(x1 - x0, y1 - y0) / v, points = [];
+  for (let i = 0; i <= 16; i++) points.push({ x: x0 + (x1 - x0) * i / 16, y: y0 + (y1 - y0) * i / 16, p, t: ms * i / 16 });
+  return { points, color, size };
+}
+function reader(canvas) {
+  const W = canvas.width, d = canvas.getContext('2d').getImageData(0, 0, W, canvas.height).data;
+  const L = (x, y) => Lstar(d, 4 * (y * W + x));
+  let paper = 0, n = 0; for (let y = 560; y < 600; y += 4) for (let x = 400; x < 600; x += 8) { paper += L(x, y); n++; } paper /= n;
+  const med = a => a.sort((p, q) => p - q)[a.length >> 1];
+  return (horiz, c, a0) => { const cores = [], amts = []; for (let a = a0; a < a0 + 80; a += 2) { let m = 999, s = 0; for (let dd = -28; dd <= 28; dd++) { const v = horiz ? L(a, c + dd) : L(c + dd, a); m = Math.min(m, v); s += Math.max(0, paper - v); } cores.push(m); amts.push(s); } return { core: med(cores), amount: med(amts) }; };
+}
+
+// ---- FIG 4: the pen across and down
+$('asRun').onclick = async () => {
+  const btn = $('asRun'); btn.disabled = true; const out = $('asOut'); out.innerHTML = '';
+  if (!webgl2) { $('asStatus').textContent = 'This browser has no WebGL 2.'; return; }
+  const keep = { floatInk: inkwashExact.floatInk, floatWet: inkwashExact.floatWet, aspectFix: inkwashExact.aspectFix };
+  const runs = [['inkwash, as upstream', false], ['inkwash, distance fixed', true]];
+  try {
+    for (const [label, fix] of runs) {
+      $('asStatus').textContent = `${label}: drawing, then letting it dry (about 15 s)…`;
+      Object.assign(inkwashExact, { floatInk: false, floatWet: false, aspectFix: fix });
+      const s = await sheet(inkwashExact, 960, 640);
+      try {
+        const params = { ...defaults(inkwashExact), strength: 0.5 };
+        for (let k = 0; k < 3; k++) await play(s.inst, line(60, 80 + 90 * k, 220, 80 + 90 * k, 1.2, 5, '#3b5b8c'), params);
+        for (let k = 0; k < 3; k++) await play(s.inst, line(500 + 110 * k, 60, 500 + 110 * k, 220, 1.2, 5, '#3b5b8c'), params);
+        await s.inst.settle(8000); s.inst.dry(); await s.inst.settle(5000);
+        const snap = s.inst.snapshot(), rd = reader(snap);
+        const across = [0, 1, 2].map(k => rd(true, 80 + 90 * k, 100).core), down = [0, 1, 2].map(k => rd(false, 500 + 110 * k, 100).core);
+        const div = document.createElement('div');
+        div.innerHTML = `<div class="t">${label}</div>`;
+        div.appendChild(crop(snap, 30, 30, 800, 290, 520));
+        const f = a => a.map(v => v.toFixed(0)).join(', ');
+        div.insertAdjacentHTML('beforeend', `<div class="big">across ${f(across)} · down ${f(down)}</div><div class="status">core L* of each stroke</div>`);
+        out.appendChild(div);
+      } finally { s.done(); }
+    }
+    $('asStatus').textContent = 'Done.';
+  } catch (e) { $('asStatus').textContent = 'Could not run here: ' + e.message; }
+  finally { Object.assign(inkwashExact, keep); btn.disabled = false; }
+};
+
+// ---- FIG 5: one mark at five speeds
+const SPEEDS = [0.06, 0.18, 0.5, 1.2, 2.5];
+for (const m of MEDIA) if (m.id !== 'relief') $('spSel').add(new Option(m.name, m.id));
+$('spSel').value = 'oil';
+$('spRun').onclick = async () => {
+  const btn = $('spRun'); btn.disabled = true; const out = $('spOut'); out.innerHTML = '';
+  const m = MEDIA.find(x => x.id === $('spSel').value);
+  if (m.needsTime && !webgl2) { $('spStatus').textContent = 'This browser has no WebGL 2.'; btn.disabled = false; return; }
+  $('spStatus').textContent = `${m.name}: drawing five marks${m.needsTime ? ', then letting them dry' : ''}…`;
+  let s;
+  try {
+    s = await sheet(m, 960, 640);
+    const params = { ...defaults(m), ...(m.drawingParams || {}) };
+    for (let k = 0; k < SPEEDS.length; k++) await play(s.inst, line(60, 60 + 70 * k, 220, 60 + 70 * k, SPEEDS[k], 7, '#3b5b8c'), params, { realtime: !!m.needsTime });
+    if (s.inst.settle) { await s.inst.settle(12000); s.inst.dry?.(); await s.inst.settle(5000); }
+    const snap = s.inst.snapshot(), rd = reader(snap);
+    const res = SPEEDS.map((v, k) => rd(true, 60 + 70 * k, 100));
+    const strip = crop(snap, 30, 25, 230, 350, 230);
+    strip.style.cssText = 'width:230px;max-width:45%;float:left;margin-right:16px;border:1px solid var(--line);border-radius:4px';
+    out.appendChild(strip);
+    out.insertAdjacentHTML('beforeend', `<table style="width:auto;min-width:50%"><tr><th class="n">px/ms</th><th class="n">core L*</th><th class="n">amount</th></tr>` +
+      res.map((r, k) => `<tr><td class="n">${SPEEDS[k]}</td><td class="n">${r.core.toFixed(1)}</td><td class="n">${Math.round(r.amount)}</td></tr>`).join('') +
+      `</table><div class="big">at the hands' speed: ${(res[3].amount / Math.max(1, res[1].amount)).toFixed(2)} × the calibration's</div><div style="clear:both"></div>`);
+    $('spStatus').textContent = 'Done.';
+  } catch (e) { $('spStatus').textContent = 'Could not run here: ' + e.message; }
+  finally { s?.done(); btn.disabled = false; }
+};
+</script>
+</body>
+</html>

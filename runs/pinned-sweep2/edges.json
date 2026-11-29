@@ -1,0 +1,47 @@
+{
+ "runs/pinned-sweep2/P1b-homer-cezanne_s11.png": {
+  "median_px": 3.5,
+  "crisp_share": 0.096,
+  "edges": 3000
+ },
+ "runs/pinned-sweep2/P1b-homer-cezanne_s23.png": {
+  "median_px": 3.5,
+  "crisp_share": 0.087,
+  "edges": 3000
+ },
+ "runs/pinned-sweep2/P1b-homer-cezanne_s37.png": {
+  "median_px": 3.75,
+  "crisp_share": 0.106,
+  "edges": 3000
+ },
+ "runs/pinned-sweep2/P2b-homer-cezanne_s11.png": {
+  "median_px": 4.25,
+  "crisp_share": 0.106,
+  "edges": 3000
+ },
+ "runs/pinned-sweep2/P2b-homer-cezanne_s23.png": {
+  "median_px": 4.75,
+  "crisp_share": 0.117,
+  "edges": 3000
+ },
+ "runs/pinned-sweep2/P2b-homer-cezanne_s37.png": {
+  "median_px": 4.0,
+  "crisp_share": 0.141,
+  "edges": 3000
+ },
+ "runs/pinned-sweep2/P5-homer-cezanne_s11.png": {
+  "median_px": 3.75,
+  "crisp_share": 0.095,
+  "edges": 3000
+ },
+ "runs/pinned-sweep2/P5-homer-cezanne_s23.png": {
+  "median_px": 3.75,
+  "crisp_share": 0.103,
+  "edges": 3000
+ },
+ "runs/pinned-sweep2/P5-homer-cezanne_s37.png": {
+  "median_px": 4.0,
+  "crisp_share": 0.097,
+  "edges": 3000
+ }
+}

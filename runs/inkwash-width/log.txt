@@ -1,0 +1,7 @@
+calibrated inkwash-exact in 157 s: variant {}, dE 3.92
+width_cez_s11: 559 strokes, 127 s, dE to picture 33.18, to hand 1.35
+width_cez_s23: 551 strokes, 124 s, dE to picture 32.84, to hand 1.11
+width_cez_s37: 581 strokes, 129 s, dE to picture 32.65, to hand 1.33
+width_gau_s11: 593 strokes, 129 s, dE to picture 33.76, to hand 2.69
+width_gau_s23: 538 strokes, 120 s, dE to picture 33.08, to hand 1.87
+width_gau_s37: 594 strokes, 126 s, dE to picture 32.59, to hand 2.39

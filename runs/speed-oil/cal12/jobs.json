@@ -1,0 +1,146 @@
+[
+ {
+  "medium": "oil",
+  "hand": "Van Gogh",
+  "pic": "Cézanne",
+  "seed": 11,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-oil-cez_s11"
+ },
+ {
+  "medium": "oil",
+  "hand": "Van Gogh",
+  "pic": "Cézanne",
+  "seed": 23,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-oil-cez_s23"
+ },
+ {
+  "medium": "oil",
+  "hand": "Van Gogh",
+  "pic": "Cézanne",
+  "seed": 37,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-oil-cez_s37"
+ },
+ {
+  "medium": "oil",
+  "hand": "Van Gogh",
+  "pic": "Gauguin",
+  "seed": 11,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-oil-gau_s11"
+ },
+ {
+  "medium": "oil",
+  "hand": "Van Gogh",
+  "pic": "Gauguin",
+  "seed": 23,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-oil-gau_s23"
+ },
+ {
+  "medium": "oil",
+  "hand": "Van Gogh",
+  "pic": "Gauguin",
+  "seed": 37,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-oil-gau_s37"
+ },
+ {
+  "medium": "acrylic",
+  "hand": "Van Gogh",
+  "pic": "Cézanne",
+  "seed": 11,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-acrylic-cez_s11"
+ },
+ {
+  "medium": "acrylic",
+  "hand": "Van Gogh",
+  "pic": "Cézanne",
+  "seed": 23,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-acrylic-cez_s23"
+ },
+ {
+  "medium": "acrylic",
+  "hand": "Van Gogh",
+  "pic": "Cézanne",
+  "seed": 37,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-acrylic-cez_s37"
+ },
+ {
+  "medium": "acrylic",
+  "hand": "Van Gogh",
+  "pic": "Gauguin",
+  "seed": 11,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-acrylic-gau_s11"
+ },
+ {
+  "medium": "acrylic",
+  "hand": "Van Gogh",
+  "pic": "Gauguin",
+  "seed": 23,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-acrylic-gau_s23"
+ },
+ {
+  "medium": "acrylic",
+  "hand": "Van Gogh",
+  "pic": "Gauguin",
+  "seed": 37,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-acrylic-gau_s37"
+ },
+ {
+  "medium": "knife",
+  "hand": "Van Gogh",
+  "pic": "Cézanne",
+  "seed": 11,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-knife-cez_s11"
+ },
+ {
+  "medium": "knife",
+  "hand": "Van Gogh",
+  "pic": "Cézanne",
+  "seed": 23,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-knife-cez_s23"
+ },
+ {
+  "medium": "knife",
+  "hand": "Van Gogh",
+  "pic": "Cézanne",
+  "seed": 37,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-knife-cez_s37"
+ },
+ {
+  "medium": "knife",
+  "hand": "Van Gogh",
+  "pic": "Gauguin",
+  "seed": 11,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-knife-gau_s11"
+ },
+ {
+  "medium": "knife",
+  "hand": "Van Gogh",
+  "pic": "Gauguin",
+  "seed": 23,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-knife-gau_s23"
+ },
+ {
+  "medium": "knife",
+  "hand": "Van Gogh",
+  "pic": "Gauguin",
+  "seed": 37,
+  "pre": "(async()=>{const m=await import('/media/oil.js'); for (const k of ['oil','acrylic','knife']) m[k].calSpeed=1.2;})()",
+  "name": "cal12-knife-gau_s37"
+ }
+]

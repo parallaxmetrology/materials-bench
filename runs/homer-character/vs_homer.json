@@ -1,0 +1,236 @@
+{
+ "corpus": "books/homer-watercolour",
+ "sheets": 20,
+ "mean": {
+  "band_1": 0.1623,
+  "band_2": 0.1787,
+  "band_4": 0.2623,
+  "band_8": 0.3967,
+  "coherence_q50": 0.7844,
+  "coherence_q90": 0.9553,
+  "hatch": 0.8224,
+  "edge_kurtosis": 14.0939,
+  "chroma_fine": 0.3777,
+  "value_spread": 0.5684
+ },
+ "sd": {
+  "band_1": 0.0282,
+  "band_2": 0.0238,
+  "band_4": 0.0163,
+  "band_8": 0.0516,
+  "coherence_q50": 0.0614,
+  "coherence_q90": 0.0198,
+  "hatch": 0.0497,
+  "edge_kurtosis": 6.1122,
+  "chroma_fine": 0.0592,
+  "value_spread": 0.0998
+ },
+ "images": {
+  "hh-01.look.png": {
+   "distance": 0.952,
+   "z": {
+    "band_1": -1.47,
+    "band_2": -0.22,
+    "band_4": 1.58,
+    "band_8": 0.4,
+    "coherence_q50": 1.28,
+    "coherence_q90": 1.43,
+    "hatch": 0.67,
+    "edge_kurtosis": -1.05,
+    "chroma_fine": -0.67,
+    "value_spread": 0.74
+   }
+  },
+  "cezanne.jpg": {
+   "distance": 1.571,
+   "z": {
+    "band_1": -2.96,
+    "band_2": -1.36,
+    "band_4": 2.43,
+    "band_8": 1.47,
+    "coherence_q50": 1.13,
+    "coherence_q90": 1.16,
+    "hatch": -0.43,
+    "edge_kurtosis": -0.57,
+    "chroma_fine": -2.93,
+    "value_spread": 1.28
+   }
+  },
+  "gauguin.jpg": {
+   "distance": 1.439,
+   "z": {
+    "band_1": -2.47,
+    "band_2": -1.05,
+    "band_4": 1.59,
+    "band_8": 1.33,
+    "coherence_q50": 1.09,
+    "coherence_q90": 1.42,
+    "hatch": 0.42,
+    "edge_kurtosis": -0.65,
+    "chroma_fine": -2.67,
+    "value_spread": 1.71
+   }
+  },
+  "watercolour_cezanne_s11.png": {
+   "distance": 2.023,
+   "z": {
+    "band_1": -3.97,
+    "band_2": -1.58,
+    "band_4": 2.47,
+    "band_8": 2.11,
+    "coherence_q50": 1.0,
+    "coherence_q90": 0.57,
+    "hatch": -1.34,
+    "edge_kurtosis": -1.18,
+    "chroma_fine": -2.84,
+    "value_spread": 3.18
+   }
+  },
+  "watercolour_cezanne_s23.png": {
+   "distance": 2.081,
+   "z": {
+    "band_1": -4.11,
+    "band_2": -1.69,
+    "band_4": 2.96,
+    "band_8": 2.09,
+    "coherence_q50": 1.02,
+    "coherence_q90": 0.57,
+    "hatch": -1.37,
+    "edge_kurtosis": -1.29,
+    "chroma_fine": -2.57,
+    "value_spread": 3.14
+   }
+  },
+  "watercolour_cezanne_s37.png": {
+   "distance": 2.043,
+   "z": {
+    "band_1": -3.94,
+    "band_2": -1.52,
+    "band_4": 2.85,
+    "band_8": 1.95,
+    "coherence_q50": 0.97,
+    "coherence_q90": 0.6,
+    "hatch": -1.48,
+    "edge_kurtosis": -1.11,
+    "chroma_fine": -2.86,
+    "value_spread": 3.13
+   }
+  },
+  "watercolour_gauguin_s11.png": {
+   "distance": 2.175,
+   "z": {
+    "band_1": -4.26,
+    "band_2": -2.32,
+    "band_4": 1.66,
+    "band_8": 2.87,
+    "coherence_q50": 1.27,
+    "coherence_q90": 0.84,
+    "hatch": -0.85,
+    "edge_kurtosis": -0.64,
+    "chroma_fine": -3.53,
+    "value_spread": 3.52
+   }
+  },
+  "watercolour_gauguin_s23.png": {
+   "distance": 2.229,
+   "z": {
+    "band_1": -4.34,
+    "band_2": -2.38,
+    "band_4": 1.84,
+    "band_8": 2.88,
+    "coherence_q50": 1.32,
+    "coherence_q90": 0.88,
+    "hatch": -0.81,
+    "edge_kurtosis": -0.5,
+    "chroma_fine": -3.75,
+    "value_spread": 3.6
+   }
+  },
+  "watercolour_gauguin_s37.png": {
+   "distance": 2.285,
+   "z": {
+    "band_1": -4.46,
+    "band_2": -2.59,
+    "band_4": 1.55,
+    "band_8": 3.14,
+    "coherence_q50": 1.32,
+    "coherence_q90": 0.84,
+    "hatch": -0.89,
+    "edge_kurtosis": -0.59,
+    "chroma_fine": -3.81,
+    "value_spread": 3.67
+   }
+  },
+  "oil_cezanne_s11.png": {
+   "distance": 1.833,
+   "z": {
+    "band_1": -3.42,
+    "band_2": -0.22,
+    "band_4": 4.94,
+    "band_8": 0.41,
+    "coherence_q50": 1.68,
+    "coherence_q90": 1.5,
+    "hatch": -1.45,
+    "edge_kurtosis": -1.53,
+    "chroma_fine": -1.93,
+    "value_spread": 1.25
+   }
+  },
+  "acrylic_cezanne_s11.png": {
+   "distance": 1.748,
+   "z": {
+    "band_1": -3.01,
+    "band_2": 0.37,
+    "band_4": 5.06,
+    "band_8": -0.12,
+    "coherence_q50": 1.52,
+    "coherence_q90": 1.42,
+    "hatch": -1.39,
+    "edge_kurtosis": -1.68,
+    "chroma_fine": -1.72,
+    "value_spread": 1.19
+   }
+  },
+  "inkwash_cezanne_s11.png": {
+   "distance": 2.813,
+   "z": {
+    "band_1": -5.19,
+    "band_2": -4.17,
+    "band_4": 2.15,
+    "band_8": 4.07,
+    "coherence_q50": 2.52,
+    "coherence_q90": 1.92,
+    "hatch": 0.02,
+    "edge_kurtosis": -1.9,
+    "chroma_fine": -2.8,
+    "value_spread": 3.4
+   }
+  }
+ },
+ "leave_one_out": {
+  "median": 0.861,
+  "max": 1.565,
+  "each": [
+   0.677,
+   1.548,
+   0.508,
+   0.397,
+   1.239,
+   0.582,
+   0.872,
+   1.565,
+   0.445,
+   1.031,
+   1.189,
+   0.85,
+   0.856,
+   0.993,
+   0.949,
+   0.962,
+   0.866,
+   0.728,
+   0.519,
+   0.503
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 11,
+  "pre": "(async()=>{(await import('/media/inkwash-exact.js')).inkwashExact.controls.find(c=>c.key==='sizeAs').value='width';})()",
+  "name": "sizeas-cez_s11"
+ },
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 23,
+  "pre": "(async()=>{(await import('/media/inkwash-exact.js')).inkwashExact.controls.find(c=>c.key==='sizeAs').value='width';})()",
+  "name": "sizeas-cez_s23"
+ },
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 37,
+  "pre": "(async()=>{(await import('/media/inkwash-exact.js')).inkwashExact.controls.find(c=>c.key==='sizeAs').value='width';})()",
+  "name": "sizeas-cez_s37"
+ },
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Gauguin",
+  "seed": 11,
+  "pre": "(async()=>{(await import('/media/inkwash-exact.js')).inkwashExact.controls.find(c=>c.key==='sizeAs').value='width';})()",
+  "name": "sizeas-gau_s11"
+ },
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Gauguin",
+  "seed": 23,
+  "pre": "(async()=>{(await import('/media/inkwash-exact.js')).inkwashExact.controls.find(c=>c.key==='sizeAs').value='width';})()",
+  "name": "sizeas-gau_s23"
+ },
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Gauguin",
+  "seed": 37,
+  "pre": "(async()=>{(await import('/media/inkwash-exact.js')).inkwashExact.controls.find(c=>c.key==='sizeAs').value='width';})()",
+  "name": "sizeas-gau_s37"
+ }
+]

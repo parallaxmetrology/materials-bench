@@ -1,0 +1,1 @@
+Showcase drawings for the public README and about page (2026-11-28): each dry medium with a hand that suits it, on that artist's own studio picture; Degas's taught pastel hand on Dancers; Homer's taught watercolour hand on Vermeer; Van Gogh in oil on Dancers. One seed each, bench defaults.

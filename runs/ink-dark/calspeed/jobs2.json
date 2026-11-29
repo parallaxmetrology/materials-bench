@@ -1,0 +1,11 @@
+[
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 11,
+  "name": "calspeed-width05-cez_s11",
+  "pre": "(async()=>{(await import('/media/inkwash-exact.js')).inkwashExact.calSpeed=1.2;})()",
+  "size": 0.5
+ }
+]

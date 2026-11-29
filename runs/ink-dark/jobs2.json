@@ -1,0 +1,27 @@
+[
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 11,
+  "name": "A-width05",
+  "size": 0.5
+ },
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 11,
+  "name": "C-sync25",
+  "sync": 25
+ },
+ {
+  "medium": "inkwash-exact",
+  "hand": "Hokusai",
+  "pic": "Cézanne",
+  "seed": 11,
+  "name": "AC-width05-sync25",
+  "size": 0.5,
+  "sync": 25
+ }
+]

@@ -1,0 +1,30 @@
+[
+ {
+  "file": "cezanne.jpg",
+  "name": "Cézanne, Still Life with Apples and a Pot of Primroses (colour)"
+ },
+ {
+  "file": "gauguin.jpg",
+  "name": "Gauguin, Vision after the Sermon (colour)"
+ },
+ {
+  "file": "klimt.jpg",
+  "name": "Klimt, Mäda Primavesi (colour)"
+ },
+ {
+  "file": "degas.jpg",
+  "name": "Degas, Dancers, Pink and Green (colour)"
+ },
+ {
+  "file": "towel.jpg",
+  "name": "Degas, Woman with a Towel, pastel (colour)"
+ },
+ {
+  "file": "vermeer.jpg",
+  "name": "Vermeer, A Maid Asleep (colour)"
+ },
+ {
+  "file": "hurricane.jpg",
+  "name": "Homer, Hurricane, Bahamas, watercolour (colour; held out from the Homer corpus)"
+ }
+]

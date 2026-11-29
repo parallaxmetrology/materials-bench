@@ -1,0 +1,342 @@
+[
+ {
+  "museum": "The Metropolitan Museum of Art",
+  "accession": "18.123.3",
+  "title": "Two Ladies",
+  "date": "1880",
+  "medium_text": "Watercolor and graphite on off-white wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (Met Open Access)",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/ap18.123.3.jpg",
+  "page": "https://www.metmuseum.org/art/collection/search/11144",
+  "via": "museum API",
+  "file": "sheets/the-18-123-3.jpg",
+  "pixels": [
+   1977,
+   1722
+  ]
+ },
+ {
+  "museum": "The Metropolitan Museum of Art",
+  "accession": "54.183",
+  "title": "Inside the Bar",
+  "date": "1883",
+  "medium_text": "Watercolor and graphite on off-white wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (Met Open Access)",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/ap54.183.jpg",
+  "page": "https://www.metmuseum.org/art/collection/search/11125",
+  "via": "museum API",
+  "file": "sheets/the-54-183.jpg",
+  "pixels": [
+   2400,
+   1281
+  ]
+ },
+ {
+  "museum": "The Metropolitan Museum of Art",
+  "accession": "10.228.5",
+  "title": "Shore and Surf, Nassau",
+  "date": "1899",
+  "medium_text": "Watercolor and graphite on off-white wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (Met Open Access)",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/DP-21450-001.jpg",
+  "page": "https://www.metmuseum.org/art/collection/search/11138",
+  "via": "museum API",
+  "file": "sheets/the-10-228-5.jpg",
+  "pixels": [
+   2400,
+   1688
+  ]
+ },
+ {
+  "museum": "The Metropolitan Museum of Art",
+  "accession": "10.228.10",
+  "title": "Flower Garden and Bungalow, Bermuda",
+  "date": "1899",
+  "medium_text": "Watercolor and graphite on off-white wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (Met Open Access)",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/DP-21451-001.jpg",
+  "page": "https://www.metmuseum.org/art/collection/search/11121",
+  "via": "museum API",
+  "file": "sheets/the-10-228-10.jpg",
+  "pixels": [
+   2400,
+   1603
+  ]
+ },
+ {
+  "museum": "The Metropolitan Museum of Art",
+  "accession": "10.228.12",
+  "title": "Natural Bridge, Bermuda",
+  "date": "ca. 1901",
+  "medium_text": "Watercolor and graphite on white wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (Met Open Access)",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/DP-21452-001.jpg",
+  "page": "https://www.metmuseum.org/art/collection/search/11129",
+  "via": "museum API",
+  "file": "sheets/the-10-228-12.jpg",
+  "pixels": [
+   2400,
+   1678
+  ]
+ },
+ {
+  "museum": "The Metropolitan Museum of Art",
+  "accession": "52.155",
+  "title": "Channel Bass",
+  "date": "1904",
+  "medium_text": "Watercolor and graphite on white wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (Met Open Access)",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/DP-21453-001.jpg",
+  "page": "https://www.metmuseum.org/art/collection/search/11114",
+  "via": "museum API",
+  "file": "sheets/the-52-155.jpg",
+  "pixels": [
+   2400,
+   1428
+  ]
+ },
+ {
+  "museum": "The Metropolitan Museum of Art",
+  "accession": "10.228.1",
+  "title": "Fishing Boats, Key West",
+  "date": "1903",
+  "medium_text": "Watercolor and graphite on off-white wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (Met Open Access)",
+  "image": "https://images.metmuseum.org/CRDImages/ad/original/DP119111.jpg",
+  "page": "https://www.metmuseum.org/art/collection/search/11120",
+  "via": "museum API",
+  "file": "sheets/the-10-228-1.jpg",
+  "pixels": [
+   2400,
+   1526
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1933.1255",
+  "title": "The Watcher, Tynemouth",
+  "date": "1882",
+  "medium_text": "Transparent and opaque watercolor, with rewetting, blotting, and scraping, heightened with gum glaze, over graphite, on moderately thick, slightly textured, cream wove paper (all edges trimmed)",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/a6808add-86d2-bd2a-0c0d-adec7ca85025/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/16840",
+  "via": "museum API",
+  "file": "sheets/art-1933-1255.jpg",
+  "pixels": [
+   1686,
+   941
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1933.1254",
+  "title": "Tynemouth Priory, England",
+  "date": "1881",
+  "medium_text": "Transparent watercolor, with traces of opaque watercolor, rewetting, blotting and touches of scraping, over graphite, on thick, rough-textured, cream wove paper (top and lower edges trimmed)",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/7799cb5b-69ae-77ca-b69c-f56a629eab99/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/16837",
+  "via": "museum API",
+  "file": "sheets/art-1933-1254.jpg",
+  "pixels": [
+   1686,
+   873
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1933.1243",
+  "title": "Boy in Boat, Gloucester",
+  "date": "1880/81",
+  "medium_text": "Transparent watercolor, with touches of opaque watercolor and scraping, over graphite, on moderately thick, rough-textured, ivory wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/2ba29e23-e11f-1346-971f-a8c63f94bc54/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/16800",
+  "via": "museum API",
+  "file": "sheets/art-1933-1243.jpg",
+  "pixels": [
+   843,
+   563
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1933.1248",
+  "title": "Prout's Neck, Breaking Wave",
+  "date": "1887",
+  "medium_text": "Transparent watercolor, with touches of opaque watercolor, rewetting, blotting and scraping, over resist and traces of graphite, on medium weight, moderately textured, ivory wove paper, laid down on cream wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/69dbbcad-e538-e72b-5dca-5f7ba0819d52/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/16818",
+  "via": "museum API",
+  "file": "sheets/art-1933-1248.jpg",
+  "pixels": [
+   1686,
+   1177
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1933.526",
+  "title": "Netting the Fish",
+  "date": "1889",
+  "medium_text": "Transparent watercolor, heightened with opaque white watercolor, with rewetting, blotting, and scraping, over graphite, on moderately thick, slightly textured, cream wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/3d3c78e3-3360-f2d1-894d-556b5e289dab/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/14837",
+  "via": "museum API",
+  "file": "sheets/art-1933-526.jpg",
+  "pixels": [
+   843,
+   591
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1933.1234",
+  "title": "Adirondacks Guide",
+  "date": "1892",
+  "medium_text": "Transparent watercolor with touches of opaque watercolor, rewetting, blotting and scraping, over traces of graphite, on thick, moderately textured, ivory wove paper (top edge trimmed)",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/df7155be-b189-9ef6-b86e-c2eb140e1e1d/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/16772",
+  "via": "museum API",
+  "file": "sheets/art-1933-1234.jpg",
+  "pixels": [
+   1686,
+   1029
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1933.1242",
+  "title": "The Lone Boat, North Woods Club, Adirondacks",
+  "date": "1892",
+  "medium_text": "Watercolor, with rewetting, blotting, and scraping, over traces of graphite, on thick, rough-textured, ivory wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/4f75fd95-c957-7aa2-3b21-e4fd84bb8676/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/16797",
+  "via": "museum API",
+  "file": "sheets/art-1933-1242.jpg",
+  "pixels": [
+   1686,
+   1184
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1933.1250",
+  "title": "The Rapids, Hudson River, Adirondacks",
+  "date": "1894",
+  "medium_text": "Transparent watercolor, with traces of opaque watercolor, blotting, and scraping, over graphite, on thick, rough-textured, ivory wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/5873d7d7-732d-6e45-2bc0-8402afd7c0f0/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/16823",
+  "via": "museum API",
+  "file": "sheets/art-1933-1250.jpg",
+  "pixels": [
+   1686,
+   1184
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1933.1236",
+  "title": "Breaking Storm, Coast of Maine",
+  "date": "1894",
+  "medium_text": "Transparent watercolor, with touches of opaque watercolor, rewetting, blotting and traces of scraping, on thick, rough-textured, ivory wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/6794f986-98db-4e2e-9b38-8d13b7201d10/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/16779",
+  "via": "museum API",
+  "file": "sheets/art-1933-1236.jpg",
+  "pixels": [
+   1686,
+   1184
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1933.1246",
+  "title": "The Outlook, Maine Coast",
+  "date": "1894",
+  "medium_text": "Transparent watercolor, with traces of opaque watercolor, rewetting, blotting, spatter and traces of scraping, over graphite, on moderately thick, slightly textured, ivory wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/89b873dc-2118-7705-ca4b-5d9ac7b2eb3b/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/16812",
+  "via": "museum API",
+  "file": "sheets/art-1933-1246.jpg",
+  "pixels": [
+   1686,
+   1171
+  ]
+ },
+ {
+  "museum": "Art Institute of Chicago",
+  "accession": "1972.190",
+  "title": "The Water Fan",
+  "date": "1898/99",
+  "medium_text": "Watercolor, with blotting and touches of scraping, over graphite, on thick, rough twill-textured, ivory wove paper",
+  "attribution": "Winslow Homer",
+  "license": "CC0 (AIC public domain)",
+  "image": "https://www.artic.edu/iiif/2/1de73bb7-52d6-e099-f4e1-763e201e78fa/full/1686,/0/default.jpg",
+  "page": "https://www.artic.edu/artworks/38666",
+  "via": "museum API",
+  "file": "sheets/art-1972-190.jpg",
+  "pixels": [
+   1686,
+   1174
+  ]
+ },
+ {
+  "museum": "Cleveland Museum of Art",
+  "accession": "1973.142",
+  "title": "Leaping Trout",
+  "date": "1889",
+  "medium_text": "watercolor over graphite",
+  "attribution": "Winslow Homer (American, 1836–1910)",
+  "license": "CC0 (Cleveland Open Access)",
+  "image": "https://openaccess-cdn.clevelandart.org/1973.142/1973.142_print.jpg",
+  "page": "https://clevelandart.org/art/1973.142",
+  "via": "museum API",
+  "file": "sheets/cleveland-1973-142.jpg",
+  "pixels": [
+   2400,
+   1686
+  ]
+ },
+ {
+  "museum": "Cleveland Museum of Art",
+  "accession": "1954.833",
+  "title": "Mink Lake, Adirondacks",
+  "date": "1892",
+  "medium_text": "watercolor",
+  "attribution": "Winslow Homer (American, 1836–1910)",
+  "license": "CC0 (Cleveland Open Access)",
+  "image": "https://openaccess-cdn.clevelandart.org/1954.833/1954.833_print.jpg",
+  "page": "https://clevelandart.org/art/1954.833",
+  "via": "museum API",
+  "file": "sheets/cleveland-1954-833.jpg",
+  "pixels": [
+   2400,
+   1556
+  ]
+ }
+]

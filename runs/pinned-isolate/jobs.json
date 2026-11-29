@@ -1,0 +1,59 @@
+[
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "Homer, Hurricane",
+  "seed": 11,
+  "cal": "off",
+  "params": {
+   "load": 0.6,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "rim": 0,
+   "pin": 1,
+   "pool": 1
+  },
+  "name": "I-both-homer-hurricane_s11"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "Homer, Hurricane",
+  "seed": 11,
+  "cal": "off",
+  "params": {
+   "load": 0.6,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "rim": 0,
+   "pin": 1,
+   "pool": 0
+  },
+  "name": "I-pinonly-homer-hurricane_s11"
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "Homer, Hurricane",
+  "seed": 11,
+  "cal": "off",
+  "params": {
+   "load": 0.6,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "rim": 0,
+   "pin": 0,
+   "pool": 1
+  },
+  "name": "I-poolonly-homer-hurricane_s11"
+ }
+]

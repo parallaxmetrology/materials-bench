@@ -1,0 +1,9 @@
+F-load60-homer-cezanne_s11: 829 strokes, 94 s, dE to picture 17.66, to hand 0.96
+F-load60-homer-cezanne_s23: 836 strokes, 97 s, dE to picture 17.69, to hand 1.03
+F-load60-homer-cezanne_s37: 771 strokes, 91 s, dE to picture 17.82, to hand 1.23
+F-load45-homer-cezanne_s11: 1134 strokes, 142 s, dE to picture 15.93, to hand 1.07
+F-load45-homer-cezanne_s23: 1158 strokes, 139 s, dE to picture 16.23, to hand 1.05
+F-load45-homer-cezanne_s37: 1160 strokes, 141 s, dE to picture 16.32, to hand 1.02
+F-load30-homer-cezanne_s11: 1200 strokes, 167 s, dE to picture 16.71, to hand 0.69
+F-load30-homer-cezanne_s23: 1200 strokes, 168 s, dE to picture 16.9, to hand 0.69
+F-load30-homer-cezanne_s37: 1200 strokes, 171 s, dE to picture 16.99, to hand 0.67

@@ -1,0 +1,115 @@
+[
+ {
+  "objectID": 11124,
+  "isHighlight": false,
+  "accessionNumber": "10.228.7",
+  "accessionYear": "1910",
+  "isPublicDomain": true,
+  "primaryImage": "https://images.metmuseum.org/CRDImages/ad/original/DP-17779-001.jpg",
+  "primaryImageSmall": "https://images.metmuseum.org/CRDImages/ad/web-large/DP-17779-001.jpg",
+  "additionalImages": [
+   "https://images.metmuseum.org/CRDImages/ad/original/DT234564.jpg",
+   "https://images.metmuseum.org/CRDImages/ad/original/APS2310.jpg",
+   "https://images.metmuseum.org/CRDImages/ad/original/9644.jpg"
+  ],
+  "constituents": [
+   {
+    "constituentID": 161996,
+    "role": "Artist",
+    "name": "Winslow Homer",
+    "constituentULAN_URL": "http://vocab.getty.edu/page/ulan/500019202",
+    "constituentWikidata_URL": "https://www.wikidata.org/wiki/Q344838",
+    "gender": ""
+   }
+  ],
+  "department": "The American Wing",
+  "objectName": "Watercolor",
+  "title": "Hurricane, Bahamas",
+  "culture": "American",
+  "period": "",
+  "dynasty": "",
+  "reign": "",
+  "portfolio": "",
+  "artistRole": "Artist",
+  "artistPrefix": "",
+  "artistDisplayName": "Winslow Homer",
+  "artistDisplayBio": "American, Boston, Massachusetts 1836–1910 Prouts Neck, Maine",
+  "artistSuffix": "",
+  "artistAlphaSort": "Homer, Winslow",
+  "artistNationality": "American",
+  "artistBeginDate": "1836",
+  "artistEndDate": "1910",
+  "artistGender": "",
+  "artistWikidata_URL": "https://www.wikidata.org/wiki/Q344838",
+  "artistULAN_URL": "http://vocab.getty.edu/page/ulan/500019202",
+  "objectDate": "1898",
+  "objectBeginDate": 1898,
+  "objectEndDate": 1898,
+  "medium": "Watercolor and graphite on off-white wove paper",
+  "dimensions": "14 7/16 x 21 1/16 in. (36.7 x 53.5 cm)\r\nFramed: 24 1/2 x 30 1/2 in. (62.2 x 77.5 cm)",
+  "measurements": [
+   {
+    "elementName": "Overall",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Height": 36.7,
+     "Width": 53.4989
+    }
+   },
+   {
+    "elementName": "Mat",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Height": 55.88011,
+     "Width": 71.12014
+    }
+   },
+   {
+    "elementName": "Framed",
+    "elementDescription": null,
+    "elementMeasurements": {
+     "Height": 62.230125,
+     "Width": 77.47015
+    }
+   }
+  ],
+  "creditLine": "Amelia B. Lazarus Fund, 1910",
+  "geographyType": "",
+  "city": "",
+  "state": "",
+  "county": "",
+  "country": "",
+  "region": "",
+  "subregion": "",
+  "locale": "",
+  "locus": "",
+  "excavation": "",
+  "river": "",
+  "classification": "",
+  "rightsAndReproduction": "",
+  "linkResource": "",
+  "metadataDate": "2025-09-27T04:50:39.59Z",
+  "repository": "Metropolitan Museum of Art, New York, NY",
+  "objectURL": "https://www.metmuseum.org/art/collection/search/11124",
+  "tags": [
+   {
+    "term": "Houses",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300005433",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q3947"
+   },
+   {
+    "term": "Hurricanes",
+    "AAT_URL": "http://vocab.getty.edu/page/aat/300054737",
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q58197759"
+   },
+   {
+    "term": "Palms",
+    "AAT_URL": null,
+    "Wikidata_URL": "https://www.wikidata.org/wiki/Q14080"
+   }
+  ],
+  "objectWikidata_URL": "https://www.wikidata.org/wiki/Q20854848",
+  "isTimelineWork": false,
+  "GalleryNumber": ""
+ }
+]

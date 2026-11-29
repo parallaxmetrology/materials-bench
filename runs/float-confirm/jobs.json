@@ -1,0 +1,515 @@
+[
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "Homer, Hurricane",
+  "seed": 11,
+  "name": "X-homer-hurricane_s11",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "Homer, Hurricane",
+  "seed": 23,
+  "name": "X-homer-hurricane_s23",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "Homer, Hurricane",
+  "seed": 37,
+  "name": "X-homer-hurricane_s37",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 11,
+  "name": "X-homer-cezanne_s11",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 23,
+  "name": "X-homer-cezanne_s23",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "C\u00e9zanne",
+  "seed": 37,
+  "name": "X-homer-cezanne_s37",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "Gauguin",
+  "seed": 11,
+  "name": "X-homer-gauguin_s11",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "Gauguin",
+  "seed": 23,
+  "name": "X-homer-gauguin_s23",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (taught",
+  "pic": "Gauguin",
+  "seed": 37,
+  "name": "X-homer-gauguin_s37",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (edges",
+  "pic": "Homer, Hurricane",
+  "seed": 11,
+  "name": "X-homeredge-hurricane_s11",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (edges",
+  "pic": "Homer, Hurricane",
+  "seed": 23,
+  "name": "X-homeredge-hurricane_s23",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (edges",
+  "pic": "Homer, Hurricane",
+  "seed": 37,
+  "name": "X-homeredge-hurricane_s37",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (edges",
+  "pic": "C\u00e9zanne",
+  "seed": 11,
+  "name": "X-homeredge-cezanne_s11",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (edges",
+  "pic": "C\u00e9zanne",
+  "seed": 23,
+  "name": "X-homeredge-cezanne_s23",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (edges",
+  "pic": "C\u00e9zanne",
+  "seed": 37,
+  "name": "X-homeredge-cezanne_s37",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (edges",
+  "pic": "Gauguin",
+  "seed": 11,
+  "name": "X-homeredge-gauguin_s11",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (edges",
+  "pic": "Gauguin",
+  "seed": 23,
+  "name": "X-homeredge-gauguin_s23",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Homer, watercolour (edges",
+  "pic": "Gauguin",
+  "seed": 37,
+  "name": "X-homeredge-gauguin_s37",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Hokusai",
+  "pic": "Homer, Hurricane",
+  "seed": 11,
+  "name": "X-hokusai-hurricane_s11",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Hokusai",
+  "pic": "Homer, Hurricane",
+  "seed": 23,
+  "name": "X-hokusai-hurricane_s23",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Hokusai",
+  "pic": "Homer, Hurricane",
+  "seed": 37,
+  "name": "X-hokusai-hurricane_s37",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Hokusai",
+  "pic": "C\u00e9zanne",
+  "seed": 11,
+  "name": "X-hokusai-cezanne_s11",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Hokusai",
+  "pic": "C\u00e9zanne",
+  "seed": 23,
+  "name": "X-hokusai-cezanne_s23",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Hokusai",
+  "pic": "C\u00e9zanne",
+  "seed": 37,
+  "name": "X-hokusai-cezanne_s37",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Hokusai",
+  "pic": "Gauguin",
+  "seed": 11,
+  "name": "X-hokusai-gauguin_s11",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Hokusai",
+  "pic": "Gauguin",
+  "seed": 23,
+  "name": "X-hokusai-gauguin_s23",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ },
+ {
+  "medium": "watercolour-pinned",
+  "hand": "Hokusai",
+  "pic": "Gauguin",
+  "seed": 37,
+  "name": "X-hokusai-gauguin_s37",
+  "cal": "off",
+  "params": {
+   "load": 0.45,
+   "water": 0.25,
+   "paper": "khadi",
+   "edge": 0.9,
+   "dry": 1,
+   "bleed": 0.2,
+   "pin": 1,
+   "pool": 1,
+   "rim": 0
+  }
+ }
+]

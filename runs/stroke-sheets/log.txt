@@ -1,0 +1,14 @@
+watercolour ramp 20607px · curve 23572px · hatch 36629px · overlap 40638px · dwell 4541px
+watercolour-pinned ramp 19780px · curve 21900px · hatch 32529px · overlap 42128px · dwell 4269px
+inkwash ramp 13583px · curve 11098px · hatch 21448px · overlap 29875px · dwell 2898px
+inkwash-exact ramp 12301px · curve 9899px · hatch 21316px · overlap 30315px · dwell 2880px
+oil ramp 32357px · curve 35449px · hatch 49842px · overlap 48507px · dwell 8093px
+acrylic ramp 31085px · curve 33530px · hatch 47507px · overlap 44884px · dwell 7628px
+knife ramp 68996px · curve 71871px · hatch 64812px · overlap 99329px · dwell 25256px
+brushline ramp 12297px · curve 15114px · hatch 30330px · overlap 34024px · dwell 3092px
+pencil ramp 2746px · curve 3205px · hatch 4793px · overlap 6709px · dwell 487px
+charcoal ramp 3926px · curve 3840px · hatch 6201px · overlap 12824px · dwell 470px
+pastel ramp 8631px · curve 10285px · hatch 15297px · overlap 21845px · dwell 1625px
+pastelstick ramp 7204px · curve 8348px · hatch 12882px · overlap 21797px · dwell 1182px
+ballpoint ramp 1790px · curve 1983px · hatch 2955px · overlap 2891px · dwell 386px
+relief ramp 14409px · curve 15820px · hatch 24430px · overlap 26047px · dwell 3180px

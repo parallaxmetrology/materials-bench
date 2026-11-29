@@ -1,0 +1,60 @@
+{
+ "corpus": "books/homer-watercolour",
+ "sheets": 20,
+ "mean": {
+  "band_1": 0.1623,
+  "band_2": 0.1787,
+  "band_4": 0.2623,
+  "band_8": 0.3967,
+  "coherence_q50": 0.7844,
+  "coherence_q90": 0.9553,
+  "hatch": 0.8224,
+  "edge_kurtosis": 14.0939,
+  "chroma_fine": 0.3777,
+  "value_spread": 0.5684
+ },
+ "sd": {
+  "band_1": 0.0282,
+  "band_2": 0.0238,
+  "band_4": 0.0163,
+  "band_8": 0.0516,
+  "coherence_q50": 0.0614,
+  "coherence_q90": 0.0198,
+  "hatch": 0.0497,
+  "edge_kurtosis": 6.1122,
+  "chroma_fine": 0.0592,
+  "value_spread": 0.0998
+ },
+ "images": {
+  "S-homer-hurricane_s11.png": {
+   "distance": 1.255,
+   "z": {
+    "band_1": 0.05,
+    "band_2": 1.03,
+    "band_4": 2.49,
+    "band_8": -1.29,
+    "coherence_q50": 0.13,
+    "coherence_q90": 0.41,
+    "hatch": -2.08,
+    "edge_kurtosis": -1.85,
+    "chroma_fine": 2.52,
+    "value_spread": 0.71
+   }
+  },
+  "S-homer-cezanne_s11.png": {
+   "distance": 1.472,
+   "z": {
+    "band_1": -3.04,
+    "band_2": -0.14,
+    "band_4": 2.16,
+    "band_8": 1.04,
+    "coherence_q50": 0.77,
+    "coherence_q90": 0.23,
+    "hatch": -1.27,
+    "edge_kurtosis": -1.25,
+    "chroma_fine": -2.37,
+    "value_spread": 2.44
+   }
+  }
+ }
+}

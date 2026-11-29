@@ -1,0 +1,74 @@
+[
+ {
+  "name": "float-pin1-pool0",
+  "medium": "watercolour-pinned",
+  "params": {
+   "pin": 1,
+   "pool": 0,
+   "rim": 0,
+   "dry": 1,
+   "bleed": 0.2,
+   "edge": 0.9,
+   "paper": "khadi",
+   "load": 0.6,
+   "water": 0.25
+  },
+  "dry": {
+   "median_px": 2.25,
+   "crisp_share": 0.124,
+   "edges": 3000
+  },
+  "wet": {
+   "median_px": 7.75,
+   "crisp_share": 0.016,
+   "edges": 2320
+  }
+ },
+ {
+  "name": "float-pin0-pool0",
+  "medium": "watercolour-pinned",
+  "params": {
+   "pin": 0,
+   "pool": 0,
+   "rim": 0,
+   "dry": 1,
+   "bleed": 0.2,
+   "edge": 0.9,
+   "paper": "khadi",
+   "load": 0.6,
+   "water": 0.25
+  },
+  "dry": {
+   "median_px": 2.25,
+   "crisp_share": 0.118,
+   "edges": 3000
+  },
+  "wet": {
+   "median_px": 8,
+   "crisp_share": 0.016,
+   "edges": 2315
+  }
+ },
+ {
+  "name": "half-pin0-pool0-drawset",
+  "medium": "watercolour",
+  "params": {
+   "dry": 1,
+   "bleed": 0.2,
+   "edge": 0.9,
+   "paper": "khadi",
+   "load": 0.6,
+   "water": 0.25
+  },
+  "dry": {
+   "median_px": 2.25,
+   "crisp_share": 0.135,
+   "edges": 3000
+  },
+  "wet": {
+   "median_px": 6.75,
+   "crisp_share": 0.012,
+   "edges": 2356
+  }
+ }
+]

@@ -1,0 +1,28 @@
+calibrated pencil in 1 s: variant {}, dE 47.79
+pencil-ingres: attempt 1 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+pencil-ingres: attempt 2 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+pencil-menzel: attempt 1 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+pencil-menzel: attempt 2 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+calibrated charcoal in 1 s: variant {}, dE 48.91
+charcoal-kollwitz: attempt 1 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+charcoal-kollwitz: attempt 2 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+charcoal-degas: attempt 1 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+charcoal-degas: attempt 2 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+calibrated brushline in 1 s: variant {"opacity":1}, dE 12.53
+brushline-hokusai: attempt 1 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+brushline-hokusai: attempt 2 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+brushline-kyosai: attempt 1 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+brushline-kyosai: attempt 2 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+calibrated ballpoint in 1 s: variant {"flow":1}, dE 10.8
+ballpoint-vangogh: attempt 1 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+ballpoint-vangogh: attempt 2 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+ballpoint-parrish-rembrandt: attempt 1 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+ballpoint-parrish-rembrandt: attempt 2 failed (Cannot read properties of undefined (reading 'file')); reopening the page
+calibrated pastel in 1 s: variant {"grade":0.85}, dE 2.33
+pastel-degas-dancers: 6000 strokes, 27 s, dE to picture 8.47, to hand 1.97
+calibrated pastelstick in 1 s: variant {"grade":0.85}, dE 5.05
+pastelstick-degas-dancers: 6000 strokes, 27 s, dE to picture 8.92, to hand 1.68
+calibrated watercolour-pinned in 137 s: variant {"load":1,"water":0.25}, dE 0.73
+pinned-homer-vermeer: 816 strokes, 112 s, dE to picture 11.74, to hand 1.02
+calibrated oil in 112 s: variant {"load":1,"model":"rgb"}, dE 0.41
+oil-vangogh-dancers: 1007 strokes, 122 s, dE to picture 18.21, to hand 1.41

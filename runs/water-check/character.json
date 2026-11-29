@@ -1,0 +1,45 @@
+{
+ "corpus": "books/homer-watercolour",
+ "sheets": 20,
+ "mean": {
+  "band_1": 0.1623,
+  "band_2": 0.1787,
+  "band_4": 0.2623,
+  "band_8": 0.3967,
+  "coherence_q50": 0.7844,
+  "coherence_q90": 0.9553,
+  "hatch": 0.8224,
+  "edge_kurtosis": 14.0939,
+  "chroma_fine": 0.3777,
+  "value_spread": 0.5684
+ },
+ "sd": {
+  "band_1": 0.0282,
+  "band_2": 0.0238,
+  "band_4": 0.0163,
+  "band_8": 0.0516,
+  "coherence_q50": 0.0614,
+  "coherence_q90": 0.0198,
+  "hatch": 0.0497,
+  "edge_kurtosis": 6.1122,
+  "chroma_fine": 0.0592,
+  "value_spread": 0.0998
+ },
+ "images": {
+  "D-homer-cezanne_s11.png": {
+   "distance": 1.256,
+   "z": {
+    "band_1": -2.82,
+    "band_2": -0.08,
+    "band_4": 1.1,
+    "band_8": 1.23,
+    "coherence_q50": 0.46,
+    "coherence_q90": -0.14,
+    "hatch": -1.21,
+    "edge_kurtosis": -1.01,
+    "chroma_fine": -2.55,
+    "value_spread": 1.96
+   }
+  }
+ }
+}

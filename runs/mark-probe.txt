@@ -1,0 +1,7 @@
+inkwash-exact    {"paper":95.3,"size4":{"fwhm_x":3,"w10_x":4,"core_L":1.1},"size8":{"fwhm_x":2.5,"w10_x":3.75,"core_L":19},"size16":{"fwhm_x":1.13,"w10_x":1.75,"core_L":18.2},"cross":{"one_L":23.6,"crossing_L":0}}
+inkwash          {"paper":95.3,"size4":{"fwhm_x":3,"w10_x":4,"core_L":7},"size8":{"fwhm_x":2.75,"w10_x":4,"core_L":39},"size16":{"fwhm_x":1.25,"w10_x":1.88,"core_L":38.5},"cross":{"one_L":44.5,"crossing_L":1.5}}
+wc-pinned        {"paper":91.1,"size4":{"fwhm_x":1,"w10_x":1.5,"core_L":66.4},"size8":{"fwhm_x":1.5,"w10_x":1.5,"core_L":69.2},"size16":{"fwhm_x":1.31,"w10_x":1.5,"core_L":68.5},"cross":{"one_L":65.8,"crossing_L":65.4}}
+brushline        {"paper":97.6,"size4":{"fwhm_x":1.25,"w10_x":1.75,"core_L":86.5},"size8":{"fwhm_x":1.25,"w10_x":1.88,"core_L":78.3},"size16":{"fwhm_x":1.25,"w10_x":1.75,"core_L":69.8},"cross":{"one_L":68.6,"crossing_L":75.3}}
+exact width      {"paper":95.3,"size4":{"fwhm_x":2,"w10_x":2.5,"core_L":1.1},"size8":{"fwhm_x":1.75,"w10_x":2.5,"core_L":0.5},"size16":{"fwhm_x":1.25,"w10_x":1.81,"core_L":9.3},"cross":{"one_L":0.2,"crossing_L":0}}
+exact width s2   {"paper":95.3,"size2":{"fwhm_x":2,"w10_x":3,"core_L":0.4},"size3":{"fwhm_x":2,"w10_x":2.67,"core_L":1.1},"size6":{"fwhm_x":1.67,"w10_x":2.33,"core_L":1.7},"cross":{"one_L":0.7,"crossing_L":0.1}}
+exact+aspect s0.25 {"paper":95.3,"size4":{"fwhm_x":2,"w10_x":3.5,"core_L":43.3},"size8":{"fwhm_x":2.25,"w10_x":3.5,"core_L":37.4},"size16":{"fwhm_x":1,"w10_x":1.63,"core_L":36.1},"cross":{"one_L":30.4,"crossing_L":11.4}}

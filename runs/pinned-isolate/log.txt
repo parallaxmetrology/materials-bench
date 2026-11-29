@@ -1,0 +1,3 @@
+I-both-homer-hurricane_s11: 1200 strokes, 228 s, dE to picture 52.03, to hand 8.54
+I-pinonly-homer-hurricane_s11: 1200 strokes, 140 s, dE to picture 13.29, to hand 1.62
+I-poolonly-homer-hurricane_s11: 1200 strokes, 228 s, dE to picture 56.93, to hand 9.44

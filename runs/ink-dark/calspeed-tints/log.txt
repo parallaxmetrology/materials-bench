@@ -1,0 +1,2 @@
+calibrated inkwash-exact in 180 s: variant {}, dE 2.7
+tints-cez_s11: 583 strokes, 128 s, dE to picture 32.9, to hand 1.38

@@ -1,0 +1,44 @@
+[
+ {
+  "medium": "oil",
+  "hand": "Van Gogh",
+  "pic": "Cézanne",
+  "seed": 11,
+  "name": "base-oil-cez_s11"
+ },
+ {
+  "medium": "oil",
+  "hand": "Van Gogh",
+  "pic": "Gauguin",
+  "seed": 11,
+  "name": "base-oil-gau_s11"
+ },
+ {
+  "medium": "acrylic",
+  "hand": "Van Gogh",
+  "pic": "Cézanne",
+  "seed": 11,
+  "name": "base-acrylic-cez_s11"
+ },
+ {
+  "medium": "acrylic",
+  "hand": "Van Gogh",
+  "pic": "Gauguin",
+  "seed": 11,
+  "name": "base-acrylic-gau_s11"
+ },
+ {
+  "medium": "knife",
+  "hand": "Van Gogh",
+  "pic": "Cézanne",
+  "seed": 11,
+  "name": "base-knife-cez_s11"
+ },
+ {
+  "medium": "knife",
+  "hand": "Van Gogh",
+  "pic": "Gauguin",
+  "seed": 11,
+  "name": "base-knife-gau_s11"
+ }
+]

@@ -1,0 +1,137 @@
+{
+ "runs/float-confirm/X-homer-hurricane_s11.png": {
+  "median_px": 4.0,
+  "crisp_share": 0.148,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homer-hurricane_s23.png": {
+  "median_px": 4.5,
+  "crisp_share": 0.12,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homer-hurricane_s37.png": {
+  "median_px": 4.12,
+  "crisp_share": 0.159,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homer-cezanne_s11.png": {
+  "median_px": 4.5,
+  "crisp_share": 0.101,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homer-cezanne_s23.png": {
+  "median_px": 4.75,
+  "crisp_share": 0.108,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homer-cezanne_s37.png": {
+  "median_px": 5.0,
+  "crisp_share": 0.092,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homer-gauguin_s11.png": {
+  "median_px": 4.5,
+  "crisp_share": 0.095,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homer-gauguin_s23.png": {
+  "median_px": 4.5,
+  "crisp_share": 0.1,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homer-gauguin_s37.png": {
+  "median_px": 4.0,
+  "crisp_share": 0.105,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homeredge-hurricane_s11.png": {
+  "median_px": 4.75,
+  "crisp_share": 0.107,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homeredge-hurricane_s23.png": {
+  "median_px": 4.75,
+  "crisp_share": 0.114,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homeredge-hurricane_s37.png": {
+  "median_px": 4.88,
+  "crisp_share": 0.104,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homeredge-cezanne_s11.png": {
+  "median_px": 4.0,
+  "crisp_share": 0.099,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homeredge-cezanne_s23.png": {
+  "median_px": 4.75,
+  "crisp_share": 0.091,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homeredge-cezanne_s37.png": {
+  "median_px": 4.5,
+  "crisp_share": 0.092,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homeredge-gauguin_s11.png": {
+  "median_px": 4.75,
+  "crisp_share": 0.103,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homeredge-gauguin_s23.png": {
+  "median_px": 4.5,
+  "crisp_share": 0.116,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-homeredge-gauguin_s37.png": {
+  "median_px": 4.25,
+  "crisp_share": 0.104,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-hokusai-hurricane_s11.png": {
+  "median_px": 4.25,
+  "crisp_share": 0.115,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-hokusai-hurricane_s23.png": {
+  "median_px": 4.5,
+  "crisp_share": 0.121,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-hokusai-hurricane_s37.png": {
+  "median_px": 4.25,
+  "crisp_share": 0.101,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-hokusai-cezanne_s11.png": {
+  "median_px": 4.0,
+  "crisp_share": 0.111,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-hokusai-cezanne_s23.png": {
+  "median_px": 4.75,
+  "crisp_share": 0.096,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-hokusai-cezanne_s37.png": {
+  "median_px": 4.0,
+  "crisp_share": 0.098,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-hokusai-gauguin_s11.png": {
+  "median_px": 3.88,
+  "crisp_share": 0.132,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-hokusai-gauguin_s23.png": {
+  "median_px": 4.5,
+  "crisp_share": 0.104,
+  "edges": 3000
+ },
+ "runs/float-confirm/X-hokusai-gauguin_s37.png": {
+  "median_px": 4.0,
+  "crisp_share": 0.115,
+  "edges": 3000
+ }
+}

@@ -1,0 +1,2 @@
+calibrated inkwash-exact in 137 s: variant {"strength":0.25}, dE 1.78
+fix-speed-cez_s11: 988 strokes, 208 s, dE to picture 17.96, to hand 0.89
