@@ -27,7 +27,11 @@ export async function sampleIndex() {
 export async function loadHand(entry) {
   const dir = typeof entry === 'string' ? 'learned/library' : entry.dir;
   const file = typeof entry === 'string' ? entry : entry.file;
-  return fetch(new URL(`../${dir}/${file}`, BASE)).then(r => r.json());
+  return fetch(new URL(`../${dir}/${file}`, BASE)).then(r => r.json()).then(hand => {
+    const ids = hand.vocabulary.map(m => m.id);
+    if (new Set(ids).size !== ids.length) throw new Error('Hand contains duplicate mark IDs; retrain before playback.');
+    return hand;
+  });
 }
 export async function handInk(medium) {
   const media = await import('../learned/engine/media.mjs');

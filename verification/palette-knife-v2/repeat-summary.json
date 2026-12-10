@@ -1,0 +1,102 @@
+[
+  {
+    "work": "nga-portrait",
+    "variant": "control",
+    "seeds": 3,
+    "mean_dE": {
+      "mean": 3.712,
+      "min": 3.691,
+      "max": 3.728
+    },
+    "near_bare_pct": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "ssim": {
+      "mean": 0.7726,
+      "min": 0.7717,
+      "max": 0.7741
+    },
+    "face_dE": {
+      "mean": 5.923,
+      "min": 5.835,
+      "max": 6.014
+    },
+    "face_ssim": {
+      "mean": 0.6598,
+      "min": 0.6534,
+      "max": 0.6658
+    }
+  },
+  {
+    "work": "nga-portrait",
+    "variant": "new",
+    "seeds": 3,
+    "mean_dE": {
+      "mean": 3.7493,
+      "min": 3.698,
+      "max": 3.79
+    },
+    "near_bare_pct": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "ssim": {
+      "mean": 0.7637,
+      "min": 0.7632,
+      "max": 0.7641
+    },
+    "face_dE": {
+      "mean": 6.0997,
+      "min": 6.006,
+      "max": 6.162
+    },
+    "face_ssim": {
+      "mean": 0.6546,
+      "min": 0.6507,
+      "max": 0.6592
+    }
+  },
+  {
+    "work": "flowers",
+    "variant": "control",
+    "seeds": 3,
+    "mean_dE": {
+      "mean": 7.7147,
+      "min": 7.665,
+      "max": 7.781
+    },
+    "near_bare_pct": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "ssim": {
+      "mean": 0.5864,
+      "min": 0.5855,
+      "max": 0.5871
+    }
+  },
+  {
+    "work": "flowers",
+    "variant": "new",
+    "seeds": 3,
+    "mean_dE": {
+      "mean": 7.8823,
+      "min": 7.857,
+      "max": 7.909
+    },
+    "near_bare_pct": {
+      "mean": 0.0004,
+      "min": 0.0,
+      "max": 0.0011
+    },
+    "ssim": {
+      "mean": 0.5728,
+      "min": 0.5717,
+      "max": 0.5741
+    }
+  }
+]

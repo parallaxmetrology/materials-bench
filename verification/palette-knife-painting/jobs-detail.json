@@ -1,0 +1,18 @@
+[
+  {
+    "medium": "knife",
+    "hand": "Hokusai",
+    "pic": "C\u00e9zanne",
+    "seed": 11,
+    "max": 3000,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "sync": "100",
+    "name": "cezanne-v2-3000",
+    "saveStrokes": false,
+    "params": {
+      "orientation": "follow stroke"
+    }
+  }
+]

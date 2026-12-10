@@ -1,0 +1,128 @@
+[
+  {
+    "name": "beach-hokusai",
+    "medium": "knife",
+    "hand": "Hokusai",
+    "pic": "Courbet, Beach",
+    "seed": 11,
+    "max": 1200,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "sync": "100",
+    "pal": 12,
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveStrokes": true
+  },
+  {
+    "name": "beach-starter",
+    "medium": "knife",
+    "hand": "Palette knife, starter",
+    "pic": "Courbet, Beach",
+    "seed": 11,
+    "max": 1200,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "sync": "100",
+    "pal": 12,
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveStrokes": true
+  },
+  {
+    "name": "beach-trained",
+    "medium": "knife",
+    "hand": "Palette knife, Courbet",
+    "pic": "Courbet, Beach",
+    "seed": 11,
+    "max": 1200,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "sync": "100",
+    "pal": 12,
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveStrokes": true
+  },
+  {
+    "name": "portrait-hokusai",
+    "medium": "knife",
+    "hand": "Hokusai",
+    "pic": "C\u00e9zanne, Anthony",
+    "seed": 11,
+    "max": 1200,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "sync": "100",
+    "pal": 12,
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveStrokes": true
+  },
+  {
+    "name": "portrait-starter",
+    "medium": "knife",
+    "hand": "Palette knife, starter",
+    "pic": "C\u00e9zanne, Anthony",
+    "seed": 11,
+    "max": 1200,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "sync": "100",
+    "pal": 12,
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveStrokes": true
+  },
+  {
+    "name": "portrait-trained",
+    "medium": "knife",
+    "hand": "Palette knife, Courbet",
+    "pic": "C\u00e9zanne, Anthony",
+    "seed": 11,
+    "max": 1200,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "sync": "100",
+    "pal": 12,
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveStrokes": true
+  }
+]

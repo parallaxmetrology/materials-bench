@@ -1,0 +1,14 @@
+{
+  "variant": "current",
+  "strokes": 1200,
+  "seconds": 2.713800000190735,
+  "vsPicture": {
+    "mean_dE": 10.79,
+    "mean_dL": 4,
+    "mean_dChroma": -2.21
+  },
+  "height": {
+    "max": 3.4939963817596436,
+    "p95": 2.8386480808258057
+  }
+}

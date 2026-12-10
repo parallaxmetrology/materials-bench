@@ -1,0 +1,6 @@
+{
+  "monk": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435869/796210/main-image",
+  "nga-portrait": "https://api.nga.gov/iiif/8d80cc21-6326-4dab-b6c2-4e667a8e4acc/full/!1400,1400/0/default.jpg",
+  "grotto": "https://media.getty.edu/iiif/image/7167aee0-1cc2-46a2-9d78-b72a7448f7af/full/!1400,1400/0/default.jpg",
+  "flowers": "https://media.getty.edu/iiif/image/c4149506-8391-4898-aa27-64484b5ddf72/full/!1400,1400/0/default.jpg"
+}

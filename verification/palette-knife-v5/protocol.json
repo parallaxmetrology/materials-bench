@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-09",
+  "purpose": "Reduce tile-like broad-stroke borders through natural wet overlap while retaining knife relief and facial detail.",
+  "changes": [
+    "size-sensitive wet paint exchange for rounded contacts, 6\u201312 px width transition",
+    "smaller finite fresh load so underpaint contributes more colour",
+    "physical height levelling inside blade contact",
+    "thinner joining layer and intermittent one-sided ridges"
+  ],
+  "unchanged": [
+    "trained vocabulary",
+    "3000 base + 1200 fine strokes",
+    "fine tip/edge renderer and finishing optimizer",
+    "palette 24",
+    "feedback every 25 strokes",
+    "seed-matched references",
+    "previous presets"
+  ],
+  "comparison": {
+    "seeds": [
+      11,
+      29
+    ],
+    "previous": "Saved v4 rounded renders",
+    "new": "Wet blend overlap on the same two portraits",
+    "regions": "Face, eyes and mouth unchanged from v3; background rectangles copied from v4 report crops. No regions supplied to painter.",
+    "scope": "Development examples, same artist and sitter; no generalization claim"
+  },
+  "texture": "Measure actual paint-height gradients from saved-stroke replays. No image or pigment blur.",
+  "renderer_sha256": "7ef7d08d4fb44616494a6d37f550b54f6ddb0843f5a92810a1ae34f4ca384be5",
+  "source_sha256": {
+    "media/knife.js": "7ef7d08d4fb44616494a6d37f550b54f6ddb0843f5a92810a1ae34f4ca384be5",
+    "bench/app.js": "0aed5029b67c59578acd2524cf24c69cf041c8b1046b45162c219194f2c2f771",
+    "README.md": "6d1bb938c370e83d9d4321b43b1d4e5c1d0d298cd6c4376688430a230a6b7365",
+    "tools/test_knife_overlap.mjs": "be74999d32fe6f03d0575f7109bbf97bb558515162cd705ba1e94f77c3b149b3",
+    "tools/measure_knife_overlap.py": "76bf55dadf74324e8369a923c78dac5436a1c6c048835d59b919aae4881cccbb",
+    "tools/knife_overlap_report.py": "d2520c6e1270b6bf215c4578bf9db45dddd7a9b899bde83206588aa7af844de1",
+    "tools/knife_overlap_relief.mjs": "192a076549b8ef6c66b4a1c1f66dc2b15bb6f0004c4a2f9071df487cc1c4483f",
+    "tools/test_knife_overlap_ui.mjs": "fe0b4f6c3c6c875aef9cf361ae31d0494c741f4dd76844ca2f4275f3dae69128",
+    "verification/palette-knife-v5/before/media/knife.js": "d6a4de73395f4e776df105eacbe7d5fc293065e3c35f8f60152d3fcc281a8940"
+  }
+}

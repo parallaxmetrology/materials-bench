@@ -1,0 +1,44 @@
+{
+  "checks": [
+    "existing face is pixel/paint identical",
+    "existing rounded face is pixel/paint identical",
+    "existing edge is pixel/paint identical",
+    "existing tip is pixel/paint identical",
+    "wet mode preserves fine edge",
+    "wet mode preserves fine tip",
+    "wet mode preserves fine rounded face",
+    "wet contact conserves paint on blank canvas",
+    "wet height is event-density invariant",
+    "layered crossing conserves existing plus loaded paint",
+    "wet blend crossing conserves existing plus loaded paint",
+    "wet overlap retains more underlying blue pigment",
+    "wet overlap avoids another full paint slab",
+    "wet blade reduces an existing height seam",
+    "paint relief remains after levelling",
+    "all paint remains finite and nonnegative",
+    "zero-pressure wet pass changes nothing",
+    "wet portrait preset retains detail hand and budget"
+  ],
+  "metrics": {
+    "layered": {
+      "height": 2.114569902420044,
+      "rgb": [
+        112.54166412353516,
+        65.06586456298828,
+        103.45834350585938
+      ],
+      "meanAddedHeight": 0.12594253149959775
+    },
+    "wet blend": {
+      "height": 1.4450548887252808,
+      "rgb": [
+        84.68148040771484,
+        67.72897338867188,
+        131.31851196289062
+      ],
+      "meanAddedHeight": 0.032973626537455454
+    }
+  },
+  "ridgeBefore": 1.600000023841858,
+  "ridgeAfter": 1.3113261461257935
+}

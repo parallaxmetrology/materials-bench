@@ -1,0 +1,8 @@
+{
+  "loue": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/436023/796197/main-image",
+  "uncle": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/435870/795986/main-image",
+  "stream": "https://api.nga.gov/iiif/b1a9422d-2050-4030-b8db-d3969c3eb2cd/full/!1200,1200/0/default.jpg",
+  "beach": "https://api.nga.gov/iiif/388d34c4-2515-480f-8184-424ed1a758a7/full/!1200,1200/0/default.jpg",
+  "valley": "https://d23gjylftzdlen.cloudfront.net/db_photo/d6003/u14860038/741937_o2.jpg",
+  "portrait": "https://media.getty.edu/iiif/image/8341793d-f1a1-4110-a1ee-3ff22a01f23e/full/!1200,1200/0/default.jpg"
+}

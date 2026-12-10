@@ -1,0 +1,50 @@
+[
+  {
+    "work": "portrait",
+    "version": "previous",
+    "seeds": 2,
+    "mean_dE": 4.185499999999999,
+    "face_dE": 5.401,
+    "eyes_dE": 6.0440000000000005,
+    "mouth_dE": 7.096,
+    "face_ssim": 0.652,
+    "ssim": 0.72695,
+    "near_bare_pct": 0.00035
+  },
+  {
+    "work": "portrait",
+    "version": "rounded",
+    "seeds": 2,
+    "mean_dE": 4.1935,
+    "face_dE": 5.438,
+    "eyes_dE": 5.806,
+    "mouth_dE": 6.9955,
+    "face_ssim": 0.6526,
+    "ssim": 0.7336499999999999,
+    "near_bare_pct": 0.0
+  },
+  {
+    "work": "nga-portrait",
+    "version": "previous",
+    "seeds": 2,
+    "mean_dE": 3.4185,
+    "face_dE": 4.5825,
+    "eyes_dE": 5.970000000000001,
+    "mouth_dE": 6.984999999999999,
+    "face_ssim": 0.7631,
+    "ssim": 0.79135,
+    "near_bare_pct": 0.0
+  },
+  {
+    "work": "nga-portrait",
+    "version": "rounded",
+    "seeds": 2,
+    "mean_dE": 3.362,
+    "face_dE": 4.6235,
+    "eyes_dE": 5.971,
+    "mouth_dE": 6.8245000000000005,
+    "face_ssim": 0.7635000000000001,
+    "ssim": 0.8047,
+    "near_bare_pct": 0.0
+  }
+]

@@ -1,6 +1,6 @@
 // Teach a hand from a book of sheets, in colour or in value, and write it as a hand file.
 //
-//   node tools/teach_hand.mjs <book dir> <out.hand.json> "<name>" "<artist>" <engine medium> [colour|value]
+//   node tools/teach_hand.mjs <book dir> <out.hand.json> "<name>" "<artist>" <engine medium> [colour|value|colour-glaze|medium|knife-medium]
 //   node tools/teach_hand.mjs books/degas-pastel hands-taught/degas-pastel.hand.json "Degas, pastel (taught in colour)" "Edgar Degas" degas colour
 //
 // The same teaching as hands/tools/make_hand.mjs (unchanged there): the hand reads the book's sheets in order,
@@ -15,6 +15,7 @@
 //   medium  through the bench's soft pastel (bench/medium-hand.mjs): the colour hand drawing each sheet in a
 //           headless bench pastel (with its calibrated softness), looking at the real pastel sheet every 100
 //           strokes, and judging every proposed mark by what its trial strokes actually lay in the pastel.
+//   knife-medium  through the rigid blade; bounded pilot protocol recorded in learnedWith.
 // Marks are proposed by the engine medium named (its stamp, its stock of proposals). Every kept mark records
 // the sheet and the place it was learned. Writes the file and updates index.json beside it.
 import fs from 'fs';
@@ -25,17 +26,25 @@ import { fileURLToPath } from 'url';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const B = path.join(here, '..');
-const [bookDir, outPath, name, artist, mediumKey = 'degas', how = 'colour'] = process.argv.slice(2);
-if (!bookDir || !outPath) { console.error('usage: node tools/teach_hand.mjs <book> <out> <name> <artist> <medium> [colour|value]'); process.exit(1); }
+const [bookDir, outPath, name, artist, mediumKey = 'degas', how = 'colour', configPath] = process.argv.slice(2);
+if (!bookDir || !outPath) { console.error('usage: node tools/teach_hand.mjs <book> <out> <name> <artist> <medium> [colour|value|colour-glaze|medium|knife-medium]'); process.exit(1); }
 const eng = await import(path.join(B, 'learned/engine/engine.mjs'));
 const media = await import(path.join(B, 'learned/engine/media.mjs'));
 const { ColourDrawing, lookColour } = await import(path.join(B, 'bench/colour-hand.mjs'));
 const { MediumDrawing, headlessMedium } = await import(path.join(B, 'bench/medium-hand.mjs'));
+await import(path.join(B, 'bench/engine-media.mjs'));
+const { knife } = await import(path.join(B, 'media/knife.js'));
+const KNIFE = { mode: 'paint', angle: 90, orientation: 'follow stroke', load: 0.8, pickup: 0.55 };
+const isKnife = how === 'knife-medium';
+const inMedium = how === 'medium' || isKnife;
 const { pastel } = await import(path.join(B, 'media/dry.js'));
 const PASTEL = { paper: 'honeycomb', grade: 0.85, blend: 0 };     // the bench pastel, as calibrated
 media.setMedium(mediumKey);
 const glaze = how === 'colour-glaze';
-const settings = { medium: mediumKey, taughtIn: how, ...(glaze ? { transparent: true } : {}), ...(how === 'medium' ? { benchMedium: 'pastel', benchParams: { paper: 'honeycomb', grade: 0.85, blend: 0 } } : {}), price: 0.06, restraint: 0.5, long: 700, seed: 11, palette: 12, chroma: 1 };
+const extraSettings = configPath ? JSON.parse(fs.readFileSync(configPath, 'utf8')) : {};
+const settings = { medium: mediumKey, taughtIn: how, ...(glaze ? { transparent: true } : {}), ...(inMedium ? { benchMedium: isKnife ? 'knife' : 'pastel', benchParams: isKnife ? KNIFE : PASTEL } : {}), ...(isKnife ? { maxStrokes: 1400, maxStudies: 6, maxKept: 3, studyEvery: 150, protocol: 'knife-pilot-1' } : {}), price: 0.06, restraint: 0.5, long: 700, seed: 11, palette: 12, chroma: 1, ...extraSettings };
+const starterFile = configPath ? path.basename(outPath).replace('.hand.json', '-starter.hand.json') : 'palette-knife-starter.hand.json';
+const starterName = configPath ? name + ' (untrained starters)' : 'Palette knife, starter gestures (untrained)';
 
 const book = JSON.parse(fs.readFileSync(path.join(bookDir, 'things.json'), 'utf8')).filter(t => !t.dir && !t.invent);
 const tmp = fs.mkdtempSync(path.join(fs.realpathSync(process.env.TMPDIR || '/tmp'), 'teach-'));
@@ -64,14 +73,16 @@ function palette(px, W, H, k, seed = 5) {
 
 const hand = new eng.Hand({ price: settings.price });
 const sources = [];
+const journal = [];
+const initialVocabulary = hand.vocab.map(m => ({...m}));
 for (const t of book) {
   const { W, H, px } = rgba(path.join(bookDir, `${t.id}.look.png`));
   let d;
-  if (how === 'medium') {
+  if (inMedium) {
     const thing = lookColour(px, W, H);
     thing.name = t.id; thing.labels = { where: 'the sheet, ' };
-    const medium = await headlessMedium(pastel, W, H, PASTEL);
-    d = new MediumDrawing(thing, hand, { seed: settings.seed, restraint: settings.restraint, palette: palette(px, W, H, settings.palette), chroma: settings.chroma, medium, sync: 100 });
+    const medium = await headlessMedium(isKnife ? knife : pastel, W, H, isKnife ? KNIFE : PASTEL);
+    d = new MediumDrawing(thing, hand, { seed: settings.seed, restraint: settings.restraint, palette: palette(px, W, H, settings.palette), chroma: settings.chroma, medium, sync: settings.sync ?? 100, ...(settings.drawing || {}), mediumEdgeWeight:settings.mediumEdgeWeight ?? 0, ...(isKnife ? { maxStrokes: settings.maxStrokes, maxStudies: settings.maxStudies, maxKept: settings.maxKept, studyEvery: settings.studyEvery } : {}) });
   } else if (how === 'colour' || glaze) {
     const thing = lookColour(px, W, H);
     thing.name = t.id; thing.labels = { where: 'the sheet, ' };
@@ -82,7 +93,14 @@ for (const t of book) {
   }
   let rep;
   const t0 = Date.now();
-  for (const ev of d.run()) if (ev.type === 'done') rep = ev.report;
+  for (const ev of d.run()) {
+    if (ev.type === 'done') rep = ev.report;
+    if (ev.type === 'study') {
+      const entry = { source: t.id, index: ev.index, kind: ev.kind, region: ev.region, need: ev.need, kept: ev.kept, mark: ev.mark, base: ev.base.answered, tried: ev.tried.map(({desc, answered, mark, won}) => ({desc, answered, mark, won})) };
+      journal.push(entry);
+      console.log(JSON.stringify({source:t.id,study:ev.index,kept:ev.kept,need:ev.need}));
+    }
+  }
   const kept = rep.learned.map(id => eng.describe(hand.vocab.find(m => m.id === id)));
   const judged = d.trials ? `  ${d.trials} trials judged in the medium` : '';
   console.log(`${t.id}  ${t.title.slice(0, 40).padEnd(40)} ${String(rep.strokes).padStart(5)} strokes  likeness ${rep.likeness.toFixed(3)}  ${((Date.now() - t0) / 1000).toFixed(1)}s${judged}  ${kept.length ? 'learned: ' + kept.join(', ') : ''}`);
@@ -102,18 +120,25 @@ const vocabulary = hand.vocab.map(m => {
 const fingerprint = crypto.createHash('sha256').update(JSON.stringify(vocabulary)).digest('hex');
 const file = {
   format: 'know-between-hand/1', name, artist, made: new Date().toISOString().slice(0, 10), medium: settings.medium,
-  learnedWith: { ...settings, sheets: sources.length, engine: `know between, via materials-bench tools/teach_hand.mjs, taught in ${how}` },
+  learnedWith: { ...settings, sheets: sources.length, engine: `know between (after Russell Foltz-Smith), via materials-bench tools/teach_hand.mjs, taught in ${how}` },
   fingerprint,
-  about: `A hand taught by ${sources.length} sheets by ${artist}, in the order they were made, ${how === 'medium' ? 'through the bench soft pastel (drawn in it, and each mark kept because what it laid in the pastel answered the sheet in lightness and colour)' : how === 'colour' ? 'in colour (each mark kept because a sheet demanded it in lightness and colour)' : glaze ? 'in colour, as glazes (each stroke filtering the sheet as transparent watercolour does; each mark kept because a sheet demanded it in lightness and colour)' : 'in value (the Hands engine as it is)'}. Its first marks came with the hand; every other mark records which sheet and where.`,
+  about: isKnife ? `A pilot knife hand taught through the blade renderer using ${sources.length} documented knife paintings. Two designed starter gestures; additional marks selected by local CIELAB improvement${settings.mediumEdgeWeight ? ' plus colour-edge agreement' : ''} over two trial seeds. Photographs do not identify historical paths, pressure or paint thickness. No Hokusai vocabulary is used.` : `A hand taught by ${sources.length} sheets by ${artist}, in the order they were made, ${how === 'medium' ? 'through the bench soft pastel (drawn in it, and each mark kept because what it laid in the pastel answered the sheet in lightness and colour)' : how === 'colour' ? 'in colour (each mark kept because a sheet demanded it in lightness and colour)' : glaze ? 'in colour, as glazes (each stroke filtering the sheet as transparent watercolour does; each mark kept because a sheet demanded it in lightness and colour)' : 'in value (the Hands engine as it is)'}. Its first marks came with the hand; every other mark records which sheet and where.`,
   vocabulary, sources,
 };
 fs.mkdirSync(path.dirname(outPath), { recursive: true });
 fs.writeFileSync(outPath, JSON.stringify(file, null, 1));
+if (isKnife) {
+  fs.writeFileSync(outPath.replace('.hand.json', '.studies.json'), JSON.stringify(journal, null, 1));
+  const baseline = {...file, name: starterName, sources: [], vocabulary: initialVocabulary.map(m => ({...m, name: eng.describe(m), origin: {habit:true,label:'designed starter gesture'}})), learnedWith: {...settings, sheets:0}, about:'Designed starter gestures; no painting-derived marks.'};
+  baseline.fingerprint = crypto.createHash('sha256').update(JSON.stringify(baseline.vocabulary)).digest('hex');
+  fs.writeFileSync(path.join(path.dirname(outPath), starterFile), JSON.stringify(baseline,null,1));
+}
 fs.rmSync(tmp, { recursive: true, force: true });
 const indexPath = path.join(path.dirname(outPath), 'index.json');
 const index = fs.existsSync(indexPath) ? JSON.parse(fs.readFileSync(indexPath, 'utf8')) : [];
 const entry = { file: path.basename(outPath), name, artist, medium: settings.medium, marks: vocabulary.length, sources: sources.length, fingerprint, made: file.made, taughtIn: how };
 const at = index.findIndex(h => h.file === entry.file);
 at >= 0 ? (index[at] = entry) : index.push(entry);
+if (isKnife && !index.some(h => h.file === starterFile)) index.push({file:starterFile,name:starterName,artist:'Designed baseline',medium:mediumKey,marks:initialVocabulary.length,sources:0});
 fs.writeFileSync(indexPath, JSON.stringify(index, null, 1));
 console.log(`\n${vocabulary.length} marks (${vocabulary.filter(m => !m.origin.habit).length} learned) from ${sources.length} sheets -> ${outPath}  fingerprint ${fingerprint.slice(0, 16)}`);

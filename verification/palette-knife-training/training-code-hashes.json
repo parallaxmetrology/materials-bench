@@ -1,0 +1,9 @@
+{
+  "media/knife.js": "30a86083c98369485c08103cb87f5d6858a79e42110907977f62bc8cd3084e51",
+  "bench/medium-hand.mjs": "d0edb136ab6be9dd1a115c43b7dcf9bb052171ccedc833f30bece283fd37612d",
+  "bench/engine-media.mjs": "eff4c91485a992e29416f614dc0bfdd058a76a38aa2e04aefc21d5399b0e3bdc",
+  "learned/engine/engine.mjs": "f33c41177d2bf2656e9d8b3cadf706aa1c9b008be6aea8bb9f0046497993ce51",
+  "tools/teach_hand.mjs": "ec364dc1a545efec682c77b1a532b5a00abbebe41caa06bbd75bd11a18b13305",
+  "corpus/palette-knife/manifest.json": "f61c8494d2cd998b632775383d999b969b1e67f45e77760b88a9946453c6de45",
+  "tools/test_knife_teaching.mjs": "0927d1f1f180ea633d41cc666f539293204b7aed3be17af4dc1e617faeb5a345"
+}

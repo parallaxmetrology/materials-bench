@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checks": [
+    "headless and browser stroke lifecycle fields/pixels identical",
+    "knife end executed synchronously",
+    "trial restore pixel-exact",
+    "next stroke deterministic after trial rollback",
+    "knife facets permitted; brush length unchanged",
+    "four training and two distinct held-out works"
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "nga-portrait",
+    "title": "Antony Valabrègue",
+    "artist": "Paul Cézanne",
+    "date": "1866",
+    "collection": "National Gallery of Art",
+    "accession": "1970.35.1",
+    "source": "https://www.nga.gov/artworks/52389-antony-valabregue",
+    "technique": "NGA explicitly describes knife-painted facial pigment and brush-painted fists.",
+    "technique_source": "https://www.nga.gov/artworks/52389-antony-valabregue",
+    "license": "Public Domain",
+    "medium_text": "Oil on canvas",
+    "split": "test",
+    "image_url": "https://api.nga.gov/iiif/8d80cc21-6326-4dab-b6c2-4e667a8e4acc/full/!1400,1400/0/default.jpg",
+    "crop": null,
+    "original_sha256": "f1e4ea39c3b206d27acde440fb97fb1e6bb1f004194ccf08b6ca6e1f37d21d0d",
+    "look_sha256": "85a6f4429a571902f739cc5fb1e670c2d54f1d01d4d8b5efe73d8c019851aae2"
+  },
+  {
+    "id": "flowers",
+    "title": "Bouquet of Flowers in a Vase",
+    "artist": "Gustave Courbet",
+    "date": "1862",
+    "collection": "The J. Paul Getty Museum",
+    "accession": "85.PA.168",
+    "source": "https://www.getty.edu/art/collection/object/103RGW",
+    "technique": "Getty CONA record describes oil on canvas, palette knife and brush.",
+    "technique_source": "https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700002170",
+    "license": "Public-domain artwork; Getty museum image",
+    "medium_text": "Oil on canvas",
+    "split": "test",
+    "image_url": "https://media.getty.edu/iiif/image/c4149506-8391-4898-aa27-64484b5ddf72/full/!1400,1400/0/default.jpg",
+    "crop": null,
+    "original_sha256": "66f6124216f092b490b8a3e1c695cdc0fcd3570154e2c60c2811803e47f3a377",
+    "look_sha256": "d22d8b4b41b15c7f7650bdd340299989f3aef2d27a78d0a434e5e38dac112253"
+  }
+]

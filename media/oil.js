@@ -1,4 +1,4 @@
-// Oil, acrylic and palette knife: an adapter round David Li's Fluid Paint (MIT), whose files are
+// Oil and acrylic: an adapter round David Li's Fluid Paint (MIT), whose files are
 // copied unchanged into vendor/fluidpaint (loaded as classic scripts: WrappedGL, Rectangle,
 // Utilities, Simulator, Brush). A brush of up to 100 bristles bends against the canvas; the
 // bristles splat paint and velocity into a fluid that smears into what is already there; the
@@ -185,4 +185,5 @@ class Oil {
 
 export const oil = make('oil');
 export const acrylic = make('acrylic');
-export const knife = make('knife');
+// Retained only for before/after comparisons. The bench uses the blade model in knife.js.
+export const legacyKnife = make('knife');

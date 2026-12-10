@@ -26,5 +26,25 @@
  {
   "file": "hurricane.jpg",
   "name": "Homer, Hurricane, Bahamas, watercolour (colour; held out from the Homer corpus)"
+ },
+ {
+  "file": "knife-beach.png",
+  "name": "Courbet, Beach in Normandy (knife held-out)"
+ },
+ {
+  "file": "knife-portrait.png",
+  "name": "Cézanne, Anthony Valabrègue (knife held-out)"
+ },
+ {
+  "file": "knife-nga-portrait.png",
+  "name": "Cézanne, Antony Valabrègue NGA (new knife test)"
+ },
+ {
+  "file": "knife-flowers.png",
+  "name": "Courbet, Bouquet of Flowers (new knife test)"
+ },
+ {
+  "file": "knife-monk.png",
+  "name": "Cézanne, Monk (knife training check)"
  }
 ]

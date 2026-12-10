@@ -1,0 +1,36 @@
+{"source":"stream","study":0,"kept":true,"need":0.7732302884540608}
+{"source":"stream","study":1,"kept":true,"need":0.13749953236153725}
+{"source":"stream","study":2,"kept":false,"need":-0.0036895688187753204}
+{"source":"stream","study":3,"kept":false,"need":0.0035163250882022166}
+{"source":"stream","study":4,"kept":false,"need":0.007672762967771916}
+{"source":"stream","study":5,"kept":false,"need":0.01082571903730317}
+{"source":"stream","study":6,"kept":true,"need":0.07406452461688065}
+{"source":"stream","study":7,"kept":false,"need":-0.10151511161044958}
+{"source":"stream","study":8,"kept":true,"need":0.16758914590289042}
+{"source":"stream","study":9,"kept":false,"need":0.03766564654323884}
+stream  The Stream (Le Ruisseau du Puits-Noir; v  2200 strokes  likeness 0.983  29.4s  88 trials judged in the medium  learned: broad spread, fine edge, following, short facet, blade pull
+{"source":"valley","study":0,"kept":false,"need":0.0284951374918219}
+{"source":"valley","study":1,"kept":true,"need":0.12114528440862198}
+{"source":"valley","study":2,"kept":false,"need":-0.0011559452905975833}
+{"source":"valley","study":3,"kept":true,"need":0.11882840487663716}
+{"source":"valley","study":4,"kept":true,"need":0.03295051911264098}
+{"source":"valley","study":5,"kept":true,"need":0.030302989738381386}
+{"source":"valley","study":6,"kept":false,"need":-0.03746486135081951}
+{"source":"valley","study":7,"kept":false,"need":-0.02603198316957888}
+{"source":"valley","study":9,"kept":false,"need":0.03978353600558639}
+valley  The Valley of Ornans                      2200 strokes  likeness 0.958  29.9s  56 trials judged in the medium  learned: fine edge, fine edge, following, short facet, fine edge
+{"source":"loue","study":3,"kept":false,"need":-0.011069434061538758}
+{"source":"loue","study":9,"kept":true,"need":0.057477759421440636}
+loue  The Source of the Loue                    2200 strokes  likeness 0.934  27.1s  26 trials judged in the medium  learned: fine edge, following
+{"source":"uncle","study":1,"kept":true,"need":0.09788771506215527}
+uncle  Antoine Dominique Sauveur Aubert, the Ar  2200 strokes  likeness 0.940  26.9s  24 trials judged in the medium  learned: blade pull
+{"source":"monk","study":4,"kept":true,"need":0.12288298737047323}
+{"source":"monk","study":6,"kept":true,"need":0.09370190161671121}
+monk  Antoine Dominique Sauveur Aubert, as a M  2200 strokes  likeness 0.916  25.8s  26 trials judged in the medium  learned: blade pull, blade pull
+{"source":"grotto","study":1,"kept":true,"need":0.04062263435488179}
+grotto  Grotto of Sarrazine near Nans-sous-Saint  2200 strokes  likeness 0.943  35.2s  22 trials judged in the medium  learned: fine edge, following
+{"source":"uncle-face","study":0,"kept":true,"need":0.036841045103700905}
+uncle-face  Antoine Dominique Sauveur Aubert, the Ar  2200 strokes  likeness 0.925  29.8s  22 trials judged in the medium  learned: fine edge, following
+monk-face  Antoine Dominique Sauveur Aubert, as a M  2200 strokes  likeness 0.940  34.9s  20 trials judged in the medium
+
+17 marks (14 learned) from 8 sheets -> hands-taught/palette-knife-detail.hand.json  fingerprint ff8f210aad5177da

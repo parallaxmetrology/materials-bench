@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palette knife · painting tests</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f0e9;color:#252721;font:17px/1.55 system-ui,sans-serif}main{max-width:1440px;margin:auto;padding:32px 24px}h1{font-size:34px;margin:4px 0}h2{margin-top:40px}p{max-width:900px}a{color:#365958}figure{margin:0}figure img{width:100%;display:block;background:white}figcaption{padding:8px 0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.note{color:#5c6056;font-size:15px}table{border-collapse:collapse}td,th{text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid #d2d3c7}@media(max-width:740px){.grid{grid-template-columns:1fr}main{padding:20px}h1{font-size:28px}}details{margin:20px 0}summary{cursor:pointer;font-weight:600}
+</style><main>
+<p class="note">MATERIALS BENCH · 9 DECEMBER 2026</p>
+<h1>The knife on a painting</h1>
+<p>The first blade passed simple stroke checks but overemphasized every ridge when strokes overlapped. The revision levels old paint under the blade, softens surface lighting, and offers a blade direction that follows each stroke.</p>
+<p><a href="../../#knife">Try the updated palette knife</a> · <a href="painting-comparison.png">Open the comparison sheet</a></p>
+<h2>Cézanne · Still Life with Apples and a Pot of Primroses</h2>
+<section class="grid">
+<figure><a href="../../learned/colour/cezanne.jpg"><img src="../../learned/colour/cezanne.jpg" alt="Reference Cézanne painting"></a><figcaption>Reference</figcaption></figure>
+<figure><a href="v1/cezanne-v1.png"><img src="v1/cezanne-v1.png" alt="First blade version: tangled raised outlines"></a><figcaption>First blade: fixed direction, excessive ridges</figcaption></figure>
+<figure><a href="v2/cezanne-v2.png"><img src="v2/cezanne-v2.png" alt="Revised blade: flatter painted patches"></a><figcaption>Revised: flatter overlap, follows strokes</figcaption></figure>
+</section>
+<h2>Gauguin · Vision after the Sermon</h2>
+<section class="grid">
+<figure><a href="../../learned/colour/gauguin.jpg"><img src="../../learned/colour/gauguin.jpg" alt="Reference Gauguin painting"></a><figcaption>Reference</figcaption></figure>
+<figure><a href="v1/gauguin-v1.png"><img src="v1/gauguin-v1.png" alt="First blade version of Gauguin"></a><figcaption>First blade</figcaption></figure>
+<figure><a href="v2/gauguin-v2.png"><img src="v2/gauguin-v2.png" alt="Revised blade version of Gauguin"></a><figcaption>Revised blade</figcaption></figure>
+</section>
+<h2>Was it trained?</h2>
+<p>The knife itself is hand-coded. No model was trained on palette-knife paintings or physical knife measurements. The existing Hokusai hand supplies the stroke paths: its saved vocabulary has 21 marks, developed from 20 ink drawings. A colour planner chooses palette colours and places those marks against the reference image, checking the rendered sheet every 100 strokes. That is distinct from learning how a physical palette knife behaves.</p>
+<p>The revised output looks less tangled and more like flat paint patches, but it remains stylized. The source vocabulary is an ink-brush vocabulary, not a knife vocabulary; fine detail, white gaps and plastic-looking facets remain. These examples support a software improvement, not a claim of physical realism.</p>
+<h2>What was compared</h2>
+<p>Both runs use the existing Hokusai hand, 1,200 strokes, seed 11, a 12-colour palette, no preliminary lay-in and no calibration. The revised runs also use “follow stroke.” Because the hand sees the sheet every 100 strokes, later stroke choices can differ between the two full runs.</p>
+<table><tr><th>Reference fidelity (mean ΔE; lower is closer)</th><th>First blade</th><th>Revised</th></tr><tr><td>Cézanne</td><td>12.58</td><td>8.92</td></tr><tr><td>Gauguin</td><td>12.80</td><td>10.32</td></tr></table>
+<p class="note">These colour differences measure resemblance to the references, not artistic quality or palette-knife realism. Two images, one seed; this is a development check.</p>
+<p>Increasing Cézanne's budget to 3,000 strokes stopped at 1,781. Colour error improved modestly to 8.23, but the forms remained soft: more strokes alone did not resolve the detail limit. <a href="detail/cezanne-v2-3000.png">Open the longer run</a>.</p>
+<details><summary>Controlled comparison: exactly the same 1,200 Cézanne strokes</summary>
+<p>Replaying the first run's saved paths and colours separates the renderer change from the planner. The revised renderer below keeps the fixed blade direction: only overlap handling and lighting changed. Mean ΔE: original bristle preset 13.95; first blade 12.58; revised blade 10.79.</p>
+<section class="grid">
+<figure><a href="replay/cezanne-legacy.png"><img src="replay/cezanne-legacy.png" alt="Old Fluid Paint bristle preset"></a><figcaption>Original bristle preset</figcaption></figure>
+<figure><a href="v1/cezanne-v1.png"><img src="v1/cezanne-v1.png" alt="First blade on identical paths"></a><figcaption>First blade</figcaption></figure>
+<figure><a href="replay/cezanne-current.png"><img src="replay/cezanne-current.png" alt="Refined renderer on identical paths"></a><figcaption>Refined renderer, fixed direction</figcaption></figure>
+</section></details>
+<p class="note">Click any image for full size. <a href="v2-checks/checks.json">21 checks</a> · <a href="v2/runs.jsonl">Painting run records</a> · <a href="jobs-v2.json">Reproduction settings</a></p>
+</main></html>

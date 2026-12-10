@@ -1,0 +1,14 @@
+[
+  {
+    "work": "portrait",
+    "face_reduction_pct": 14.5,
+    "eyes_reduction_pct": 25.9,
+    "mouth_reduction_pct": 22.0
+  },
+  {
+    "work": "nga-portrait",
+    "face_reduction_pct": 20.5,
+    "eyes_reduction_pct": 30.6,
+    "mouth_reduction_pct": 23.3
+  }
+]

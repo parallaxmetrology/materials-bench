@@ -1,0 +1,28 @@
+{"source":"stream","study":0,"kept":true,"need":0.3972138994792058}
+{"source":"stream","study":1,"kept":true,"need":0.34769482688233705}
+{"source":"stream","study":2,"kept":true,"need":0.47766852344420724}
+{"source":"stream","study":3,"kept":false,"need":0.013906990621920556}
+{"source":"stream","study":4,"kept":false,"need":0.008094994006647318}
+{"source":"stream","study":5,"kept":false,"need":0.1790289503324062}
+stream  The Stream (Le Ruisseau du Puits-Noir; v   761 strokes  likeness 0.983  6.4s  48 trials judged in the medium  learned: short facet, short facet, fine edge
+{"source":"valley","study":0,"kept":false,"need":0.05031012983758289}
+{"source":"valley","study":1,"kept":false,"need":-0.00244255700025995}
+{"source":"valley","study":2,"kept":false,"need":0.049461007559564965}
+{"source":"valley","study":3,"kept":true,"need":0.24739470220855006}
+{"source":"valley","study":4,"kept":false,"need":0.0013881125577158927}
+{"source":"valley","study":5,"kept":false,"need":0}
+valley  The Valley of Ornans                      1069 strokes  likeness 0.955  16.3s  40 trials judged in the medium  learned: fine edge, following
+{"source":"loue","study":0,"kept":true,"need":0.14110618321405716}
+{"source":"loue","study":2,"kept":true,"need":0.1575600456899345}
+{"source":"loue","study":3,"kept":false,"need":0.0008805957148008865}
+{"source":"loue","study":4,"kept":false,"need":-0.5180107747273038}
+{"source":"loue","study":5,"kept":true,"need":0.26497054601304565}
+loue  The Source of the Loue                    1184 strokes  likeness 0.941  19.7s  30 trials judged in the medium  learned: blade pull, short facet, short facet
+{"source":"uncle","study":0,"kept":false,"need":-0.21701151385643958}
+{"source":"uncle","study":1,"kept":false,"need":0.00990007702946983}
+{"source":"uncle","study":3,"kept":true,"need":0.06340764164245898}
+{"source":"uncle","study":4,"kept":false,"need":-0.1835684709137888}
+{"source":"uncle","study":5,"kept":false,"need":-0.08705037233660541}
+uncle  Antoine Dominique Sauveur Aubert, the Ar  1400 strokes  likeness 0.945  20.8s  24 trials judged in the medium  learned: blade pull, following
+
+10 marks (8 learned) from 4 sheets -> hands-taught/palette-knife-pilot.hand.json  fingerprint 71ace7b0360551ac

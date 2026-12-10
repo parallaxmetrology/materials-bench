@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-09",
+  "purpose": "Finer, varied knife marks and clearer eyes/mouth on the same Getty and NGA portraits.",
+  "intervention": {
+    "renderer": [
+      "narrow edge contact",
+      "pointed tip contact",
+      "subpixel blade widths"
+    ],
+    "planner": "3000 base strokes plus up to 1200 actual-render-validated fine strokes; generic residual/gradient priority, no face coordinates",
+    "training": "No new training run; inherits the trained pilot vocabulary with the existing finer planner",
+    "finishing_colours": "Continuous local target colours with measured-error compensation"
+  },
+  "controls": {
+    "previous": "Previously shown 17-mark expanded hand, 3000 strokes, archived renders from v2",
+    "equal_budget": "Same pilot vocabulary, previous finer planner, 4200 strokes",
+    "seeds": [
+      11,
+      29
+    ],
+    "shared": {
+      "palette": 24,
+      "sync": 25,
+      "restraint": 0,
+      "calibration": "off",
+      "lay_in": "off"
+    }
+  },
+  "assessment": {
+    "regions": "regions.json (fixed before rendering, never used by optimizer)",
+    "metrics": [
+      "CIE76 pixel colour distance",
+      "greyscale structural similarity",
+      "physical paint-height coverage"
+    ],
+    "scope": "Same development portraits; same artist and sitter, not independent generalization"
+  },
+  "reference_sha256": {
+    "portrait": "b7bdc5d54cf24f19ac9700a5303a3204fc4bd391c122ed02d1f3bd811e09b95a",
+    "nga-portrait": "85a6f4429a571902f739cc5fb1e670c2d54f1d01d4d8b5efe73d8c019851aae2"
+  },
+  "source_sha256": {
+    "media/knife.js": "2e3a10f28d44d0cce4c4e73ecc4ea2b2352941ac662aded74d9f38107b94fb08",
+    "bench/core.js": "bb14a59934adb9a050b1b2fb35bfe1eace3f827156742f5626d8772478b915ed",
+    "bench/app.js": "ce23eaa56cd5dbeb28e37359a1c90dfe6b308d61ceb976381a7c0e4d33149ced",
+    "bench/knife-detail.mjs": "276544ccb150596fac667ef1b7c205844e9a6010802bb8c0d63d01f1b87a9282",
+    "hands-taught/index.json": "829fe3cced1bc4f8d2f2999d7de3f65c5c2d5a534edf53d0e708728cb905eaa8",
+    "hands-taught/palette-knife-precision.hand.json": "6210e770636283a983babb95bf326e8319a6b0a202072900404a389008301073",
+    "README.md": "76fd2ccbff6d9e46f64a52e66c6f1ca77df4db02921aea46a2bf02c9440febc0",
+    "tools/test_knife_precision.mjs": "429762d22350bb314a0ad111ad2eb129c158e80491d551b704e85d825068644d",
+    "tools/test_knife_precision_ui.mjs": "a5556221fe3beef4878b3bea01baaa65d9ee60ce038772567951bfc29e6c8c54",
+    "tools/measure_knife_precision.py": "028dfb43dd0c1d02f6119e79c784e2357a7638d7e2073ba4a9f436a0377472dc",
+    "tools/knife_precision_report.py": "65b02ef3265fa68f23a37a77285edc8f9a24a8729088a62aa81201a2c4e68aea"
+  },
+  "regions_sha256": "1debe94234bb010b4691dee315d2128142e466c5ab6362cc58701c5c4e2e796b"
+}

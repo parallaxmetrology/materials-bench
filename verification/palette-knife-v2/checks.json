@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": [
+    "unique IDs with three initial gestures",
+    "invalid duplicate-ID hands rejected before playback",
+    "exact-match edge loss is zero",
+    "shifted feature edges cost extra",
+    "six works and eight training views",
+    "no new test works or crops enter training",
+    "control vocabulary matches pilot exactly"
+  ],
+  "colourOnly": 80.32291734936645,
+  "withEdges": 187.42013964095804
+}

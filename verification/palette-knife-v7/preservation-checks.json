@@ -1,0 +1,32 @@
+{
+  "checks": [
+    "portrait-detail: all broad-gesture choices and statistics unchanged",
+    "portrait-detail: all 4200 existing paths, pressures, widths, colours and paint settings exactly unchanged",
+    "portrait-detail: complete saved painting replays pixel-identically",
+    "nga-portrait-detail: all broad-gesture choices and statistics unchanged",
+    "nga-portrait-detail: all 4200 existing paths, pressures, widths, colours and paint settings exactly unchanged",
+    "nga-portrait-detail: complete saved painting replays pixel-identically",
+    "portrait-detail-s29: all broad-gesture choices and statistics unchanged",
+    "portrait-detail-s29: complete saved painting replays pixel-identically",
+    "nga-portrait-detail-s29: all broad-gesture choices and statistics unchanged",
+    "nga-portrait-detail-s29: complete saved painting replays pixel-identically"
+  ],
+  "replays": {
+    "portrait-detail": {
+      "signature": "0bd15fc6ff2c77d43f0e66878fecca8139915480f67fd55afa3f4f3a9aa7b72c",
+      "pixelIdentical": true
+    },
+    "nga-portrait-detail": {
+      "signature": "77c83118e4d7c3cea724529e10101759e0fb228298c353aa77f4c96f5ab67296",
+      "pixelIdentical": true
+    },
+    "portrait-detail-s29": {
+      "signature": "394801f48701cad0a1b43d8740ff7964357327bdbc0d3b8a187f8c59333c7125",
+      "pixelIdentical": true
+    },
+    "nga-portrait-detail-s29": {
+      "signature": "f84560a88c85898b2d592d614d0cf2100f3c9911b21681bda2e2d633cc004128",
+      "pixelIdentical": true
+    }
+  }
+}

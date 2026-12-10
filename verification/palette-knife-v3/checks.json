@@ -1,0 +1,24 @@
+{
+  "checks": [
+    "face patch/full-sheet paint and pixel rounding agree {\"heightError\":0,\"pigmentError\":0.14817556599155068,\"pixelError\":1}",
+    "face finite nonnegative paint",
+    "edge patch/full-sheet paint and pixel rounding agree {\"heightError\":0,\"pigmentError\":0.010758911712400732,\"pixelError\":0}",
+    "edge finite nonnegative paint",
+    "tip patch/full-sheet paint and pixel rounding agree {\"heightError\":0,\"pigmentError\":0.18466904693923425,\"pixelError\":1}",
+    "tip finite nonnegative paint",
+    "contacts produce distinct paint footprints",
+    "subpixel tip is narrower",
+    "every accepted stroke improves actual-render objective 0",
+    "every accepted stroke improves actual-render objective 1",
+    "deterministic candidate selection",
+    "saved stroke replay preserves contact, paint and pixels",
+    "cancel adds no paint",
+    "preset selects new hand and 4200 budget {\"hand\":\"Palette knife, fine edges and tips · 10 marks (taught here)\",\"max\":\"4200\"}"
+  ],
+  "maskMass": [
+    73.26816122001037,
+    53.26171115040779,
+    64.06011511385441
+  ],
+  "finePixels": 25
+}

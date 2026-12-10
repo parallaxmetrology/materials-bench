@@ -1,0 +1,58 @@
+[
+  {
+    "work": "portrait",
+    "version": "previous",
+    "seeds": 2,
+    "mean_dE": 4.1935,
+    "face_dE": 5.438,
+    "eyes_dE": 5.806,
+    "mouth_dE": 6.9955,
+    "face_ssim": 0.6526,
+    "ssim": 0.7336499999999999,
+    "near_bare_pct": 0.0,
+    "background_dE": 3.26,
+    "background_ssim": 0.77485
+  },
+  {
+    "work": "portrait",
+    "version": "blended",
+    "seeds": 2,
+    "mean_dE": 4.2255,
+    "face_dE": 5.4285,
+    "eyes_dE": 5.939500000000001,
+    "mouth_dE": 6.7725,
+    "face_ssim": 0.6612,
+    "ssim": 0.7658,
+    "near_bare_pct": 0.0,
+    "background_dE": 3.3209999999999997,
+    "background_ssim": 0.8302499999999999
+  },
+  {
+    "work": "nga-portrait",
+    "version": "previous",
+    "seeds": 2,
+    "mean_dE": 3.362,
+    "face_dE": 4.6235,
+    "eyes_dE": 5.971,
+    "mouth_dE": 6.8245000000000005,
+    "face_ssim": 0.7635000000000001,
+    "ssim": 0.8047,
+    "near_bare_pct": 0.0,
+    "background_dE": 3.285,
+    "background_ssim": 0.8106500000000001
+  },
+  {
+    "work": "nga-portrait",
+    "version": "blended",
+    "seeds": 2,
+    "mean_dE": 3.3935,
+    "face_dE": 4.595,
+    "eyes_dE": 5.816,
+    "mouth_dE": 6.3454999999999995,
+    "face_ssim": 0.7741,
+    "ssim": 0.8432,
+    "near_bare_pct": 0.0,
+    "background_dE": 3.059,
+    "background_ssim": 0.8642
+  }
+]

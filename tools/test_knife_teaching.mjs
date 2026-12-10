@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { headlessMedium } from '../bench/medium-hand.mjs';
+import { knife } from '../media/knife.js';
+import '../bench/engine-media.mjs';
+import { setMedium } from '../learned/engine/media.mjs';
+import { mark } from '../learned/engine/engine.mjs';
+const params={mode:'paint',angle:90,orientation:'follow stroke',load:.8,pickup:.55};
+const med=await headlessMedium(knife,100,90,params);
+const ref=await knife.create({appendChild(){}},{w:100,h:90});
+const strokes=[{color:'#bd4928',size:12,points:[{x:20,y:30,p:.8,t:0},{x:70,y:45,p:.6,t:60}]}, {color:'#eecc77',size:8,points:[{x:40,y:20,p:.7,t:0},{x:45,y:70,p:.9,t:60}]}];
+for(const s of strokes){med.lay(s);ref.begin(s.points[0],{...s,params});for(const p of s.points.slice(1))ref.move(p);await ref.end();}
+ref.shade(0,0,99,89);
+assert.deepEqual(med.inst.H,ref.H);assert.deepEqual(med.inst.C,ref.C);assert.deepEqual(med.render(),ref.px);
+assert.equal(med.inst.active,false);
+const saved=med.save(),before=med.render().slice();med.lay(strokes[0]);med.restore(saved);assert.deepEqual(med.render(),before);
+med.lay(strokes[1]);const next=med.render().slice();med.restore(saved);med.lay(strokes[1]);assert.deepEqual(med.render(),next);
+setMedium('paletteknife');assert.equal(mark({kind:'knife',len:12,w:20}).len,12);assert.equal(mark({kind:'brush',len:12,w:20}).len,60);
+const manifest=JSON.parse(fs.readFileSync('corpus/palette-knife/manifest.json'));
+assert.equal(manifest.artworks.filter(x=>x.split==='train').length,4);assert.equal(manifest.artworks.filter(x=>x.split==='heldout').length,2);
+assert.equal(new Set(manifest.artworks.map(x=>x.original_sha256)).size,6);
+const result={passed:true,checks:['headless and browser stroke lifecycle fields/pixels identical','knife end executed synchronously','trial restore pixel-exact','next stroke deterministic after trial rollback','knife facets permitted; brush length unchanged','four training and two distinct held-out works']};
+fs.writeFileSync('verification/palette-knife-training/teaching-checks.json',JSON.stringify(result,null,2));console.log(result);

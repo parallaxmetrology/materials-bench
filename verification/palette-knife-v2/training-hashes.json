@@ -1,0 +1,10 @@
+{
+  "bench/engine-media.mjs": "89cb0011646f6f4b5b24f8327cd30bc56136a05298b018469f5f8b4a1b9a7a8b",
+  "bench/medium-hand.mjs": "820f2ac596ac0df477bd3bdae7ce7d74519b2d30bde4a3aa13f8e9ae3e4c7d25",
+  "tools/teach_hand.mjs": "4d745d10a5a256cd54fae77e41ed183785e4ed5472505a28df41cfa1296e9cdb",
+  "bench/learned-worker.mjs": "465d4a08572fdd91319ab8aa2d0beb142447ffe4b7eedd6c99fa829154e7e971",
+  "verification/palette-knife-v2/training-settings.json": "529238f5133d549c99c54fb97db4a971327e2516cd76ef351524ba6f4c8754a8",
+  "corpus/palette-knife-v2/manifest.json": "407a7787ea2beed5d162ab2a9de4092d390842614027764b4b362589aea098f2",
+  "learned/engine/engine.mjs": "f184220833a50b95980f42ea9bf2ade598e169a78ff28e9254153b6ba760bd0d",
+  "tools/patch_knife_engine.py": "5f4417fa0530f823b0df68896b3edfb13ec04a53835ffb8ce4054ea5e57dd62c"
+}

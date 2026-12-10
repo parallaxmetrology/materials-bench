@@ -1,0 +1,69 @@
+{
+  "checks": [
+    "gesture does not mutate original path",
+    "same seed and path give identical variation",
+    "small strokes remain exactly untouched",
+    "strong reference boundary is protected",
+    "thin dark detail between similar sides is protected",
+    "all four broad gesture families occur",
+    "broad widths actually vary",
+    "pressure profiles and paint loads vary",
+    "ridge sides and phases vary",
+    "all varied geometry and pressure stay finite and bounded",
+    "previous rounded face remains paint/pixel identical",
+    "previous edge remains paint/pixel identical",
+    "previous tip remains paint/pixel identical",
+    "saved varied strokes replay exactly",
+    "varied paint stays finite and nonnegative",
+    "actual renderer tests proposed broad gestures",
+    "accepted gestures never worsen local actual-render loss",
+    "unhelpful proposals keep the original stroke",
+    "trial selection and restoration replay exactly",
+    "failed trial restores prior physical paint exactly",
+    "varied preset keeps wet overlap and 4200 budget"
+  ],
+  "report": {
+    "version": "knife-gestures-2",
+    "considered": 61,
+    "protected": 0,
+    "small": 1,
+    "proposed": 61,
+    "trials": 0,
+    "rejected": 0,
+    "varied": 61,
+    "families": {
+      "pull": 14,
+      "sweep": 21,
+      "skim": 10,
+      "press": 16
+    },
+    "meanStrength": 1,
+    "widthRatioRange": [
+      0.8000000000000002,
+      1.18
+    ],
+    "minAcceptedGain": null,
+    "protection": "small marks unchanged; reference contrast guard; actual-render colour and edge loss cannot worsen versus the original stroke in its local context"
+  },
+  "selectionReport": {
+    "version": "knife-gestures-2",
+    "considered": 20,
+    "protected": 0,
+    "small": 0,
+    "proposed": 20,
+    "trials": 20,
+    "rejected": 13,
+    "varied": 7,
+    "families": {
+      "press": 3,
+      "sweep": 4
+    },
+    "meanStrength": 1,
+    "widthRatioRange": [
+      0.94,
+      1.18
+    ],
+    "minAcceptedGain": 909890.600001514,
+    "protection": "small marks unchanged; reference contrast guard; actual-render colour and edge loss cannot worsen versus the original stroke in its local context"
+  }
+}

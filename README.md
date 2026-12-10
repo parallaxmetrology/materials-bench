@@ -25,6 +25,18 @@ Top: learned hands drawing public-domain pictures through four of the media. Bot
 
 The wet media need WebGL 2 with float render targets (desktop Chrome, Edge or Safari). The page also lays out for phones and tablets; the wet media there depend on the device's GPU.
 
+## Palette knife update — December 2026
+
+[Try the palette knife](https://parallaxmetrology.github.io/materials-bench/?knife-colour-detail=1#knife) · [Portrait comparisons and measurements](https://parallaxmetrology.github.io/materials-bench/verification/palette-knife-v7/review.html)
+
+The knife now uses its own blade model: finite paint, wet pickup, scraping and a lit paint-height surface. A vocabulary selected through the renderer from actual Courbet and Cézanne palette-knife paintings supplies the starting marks. Designed presses, pulls, skims and sweeps vary the broader strokes; fine edge and tip passes recover smaller colour boundaries.
+
+The latest comparison keeps all 4,200 previous strokes and adds 600 fine corrections, for **4,800 strokes**. Across the same two development portraits at seeds 11 and 29, mouth colour error falls **9.4% and 11.1%**, with improved mouth and eye structural similarity. The extra pass costs about 35 seconds per painting in these runs. This is not an equal-budget comparison or a new training run; the two portraits share an artist and sitter.
+
+![Previous varied knife and the final colour-detail pass](verification/palette-knife-v7/comparison.png)
+
+The [protocol](verification/palette-knife-v7/protocol.json), [measurements](verification/palette-knife-v7/evaluation/metrics.json), [saved-stroke checks](verification/palette-knife-v7/preservation-checks.json), and [training provenance](corpus/palette-knife/manifest.json) accompany the images. Earlier comparisons remain in `verification/`.
+
 ## The media
 
 | Medium | What it is | From |
@@ -33,7 +45,8 @@ The wet media need WebGL 2 with float render targets (desktop Chrome, Edge or Sa
 | Watercolour, pinned edges | the same engine, copied and changed: a wash on dry paper keeps a hard edge; pigment and water in 32-bit floats | the same, changed here |
 | Ink wash | pen and ink with a water brush that moves it | [inkwash](https://github.com/johnowhitaker/inkwash) (Jonathan Whitaker, MIT), unchanged |
 | Ink wash, exact | the same engine, copied: ink and water in 32-bit floats, and the pen's speed read the same way in every direction | the same, changed here |
-| Oil, acrylic, palette knife | bristles dragging wet paint into paint, lit as a surface | [Fluid Paint](https://github.com/dli/paint) (David Li, MIT) |
+| Oil, acrylic | bristles dragging wet paint into paint, lit as a surface | [Fluid Paint](https://github.com/dli/paint) (David Li, MIT) |
+| Palette knife | rigid blade contact, finite pigment, wet pickup, scraping and paint-height relief | written here |
 | Brush line | pressure-weighted dabs with round, flat and bristle tips; spectral or measured colour mixing | dab model after libmypaint and p5.brush; [spectral.js](https://github.com/rvanwijnen/spectral.js) (MIT); measured tubes via [claude-paint](https://github.com/aliceisjustplaying/claude-paint) (MIT code, CC0 spectra) |
 | Pencil, charcoal, soft pastel, pastel stick | dry media on toothed papers: the grain gates the mark | written here |
 | Ballpoint | uneven flow, skips, a gob where it lands | written here, after the behaviour described in Ploma |

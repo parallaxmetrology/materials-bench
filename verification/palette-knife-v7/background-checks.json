@@ -1,0 +1,14 @@
+[
+  {
+    "work": "portrait",
+    "seed": 11,
+    "background_pixels_unchanged_pct": 99.89,
+    "background_mean_rgb_difference": 0.0083
+  },
+  {
+    "work": "nga-portrait",
+    "seed": 11,
+    "background_pixels_unchanged_pct": 100.0,
+    "background_mean_rgb_difference": 0.0
+  }
+]

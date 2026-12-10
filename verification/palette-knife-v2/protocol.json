@@ -1,0 +1,51 @@
+{
+  "version": "knife-detail-2",
+  "training_artworks": [
+    "stream",
+    "valley",
+    "loue",
+    "uncle",
+    "monk",
+    "grotto"
+  ],
+  "extra_training_views": [
+    "uncle-face",
+    "monk-face"
+  ],
+  "development_comparisons": [
+    "beach",
+    "portrait"
+  ],
+  "new_reserved_tests": [
+    "nga-portrait",
+    "flowers"
+  ],
+  "seed": 11,
+  "new_test_extra_seeds": [
+    29,
+    47
+  ],
+  "candidate_drawing": {
+    "max": 3000,
+    "pal": 24,
+    "restraint": 0,
+    "sync": 25,
+    "cal": "off",
+    "lay": "off"
+  },
+  "control": "Pilot vocabulary with the same new planner, stroke budget, palette and settings",
+  "metrics": [
+    "mean CIELAB error",
+    "face crop CIELAB error",
+    "face structural similarity",
+    "bare paint-height fraction below 0.05, excluding near-white target pixels",
+    "image comparison"
+  ],
+  "limitations": [
+    "Six works, two artists; not broad generalization",
+    "Known paintings are development comparisons, not fresh blind tests",
+    "NGA and Getty portraits share a sitter but are distinct works; neither enters training",
+    "No recovered historical motion or pressure"
+  ],
+  "renderer": "Unchanged blade-2"
+}
