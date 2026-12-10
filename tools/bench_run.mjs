@@ -75,7 +75,24 @@ async function runJob(job) {
     const s = Math.min(960 / W, 640 / H) * 0.94, crop = [Math.round((960 - W * s) / 2), Math.round((640 - H * s) / 2), Math.round(W * s), Math.round(H * s)];
     const url = await page.eval(`dev.png(${JSON.stringify(crop)})`);
     fs.writeFileSync(path.join(outDir, `${job.name}.png`), Buffer.from(url.split(',')[1], 'base64'));
-    const row = { job, seconds: (Date.now() - t0) / 1000, params: r.params, did: r.did, learned: { ...r.learned, per_mark: undefined, palette: undefined } };
+    if (job.saveHeight) {
+      const mask = await page.eval(`(() => {
+        const [x,y,w,h]=${JSON.stringify(crop)}, c=document.createElement('canvas');c.width=w;c.height=h;
+        const g=c.getContext('2d'), a=g.createImageData(w,h), H=bench.inst.H;
+        if (!H) throw new Error('Paint-height mask requires a height-field medium');
+        for(let yy=0;yy<h;yy++)for(let xx=0;xx<w;xx++) {
+          const i=(yy*w+xx)*4, paint=H[(y+yy)*bench.inst.w+x+xx] >= 0.05 ? 255 : 0;
+          a.data[i]=a.data[i+1]=a.data[i+2]=paint;a.data[i+3]=255;
+        }
+        g.putImageData(a,0,0);return c.toDataURL('image/png');
+      })()`);
+      fs.writeFileSync(path.join(outDir, `${job.name}.coverage.png`),Buffer.from(mask.split(',')[1],'base64'));
+    }
+    if (job.saveStrokes) {
+      const strokes = await page.eval(`bench.strokes`);
+      fs.writeFileSync(path.join(outDir, `${job.name}.strokes.json`), JSON.stringify(strokes));
+    }
+    const row = { job, seconds: (Date.now() - t0) / 1000, params: r.params, did: r.did, learned: { ...r.learned, per_mark: job.keepMarks ? r.learned.per_mark : undefined, palette: undefined } };
     fs.appendFileSync(path.join(outDir, 'runs.jsonl'), JSON.stringify(row) + '\n');
     console.log(`${job.name}: ${r.learned.hand_strokes} strokes, ${row.seconds.toFixed(0)} s, dE to picture ${r.learned.sheet_vs_picture.mean_dE}, to hand ${r.learned.medium_vs_hand?.mean_dE}`);
 }

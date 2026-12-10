@@ -898,3 +898,153 @@ Every medium ran the five test strokes, alone and on the contact sheet. Each was
 - **Read as their medium:** watercolour, ink wash, oil, acrylic, charcoal, pencil, ballpoint, relief (clay and gold checked).
 - **Works but plain:** brush line (bristle texture fine, pressure-to-width weak on long strokes), pastel (honeycomb tooth reads regular).
 - **Falls short:** palette knife (a loaded brush, not a blade).
+
+
+## Palette knife release — 10 December 2026
+
+The former oil-brush adapter has been replaced by a blade model with finite pigment, wet pickup, scrape mode and physical relief. The pilot selected marks through that renderer from four actual palette-knife paintings; the later expanded-corpus trial did not outperform the retained ten-mark pilot vocabulary on these development comparisons. The later gesture and fine-detail passes are designed algorithms, not newly trained neural models or recovered artist gestures.
+
+Training provenance is in `corpus/palette-knife/manifest.json` and `corpus/palette-knife-v2/manifest.json`. Earlier measurements, trial comparisons and receipts are retained in `verification/palette-knife-training/` and `verification/palette-knife-v2/`. The two portraits subsequently became repeated development examples; initial “held-out” labels describe the original corpus split, not a fresh holdout claim for the final result.
+
+The following development entries preserve the December 9 record. The current public preset is `?knife-colour-detail=1#knife`, with 3,000 base strokes, the original 1,200 fine strokes, and 600 added colour-detail corrections. The original 4,200 seed-11 strokes replay with identical paths and paint parameters; all four final paintings replay pixel-for-pixel. Final improvements include additional strokes and rendering time.
+
+## Palette knife: fine contacts, 2026-12-09
+
+`?knife-precision=1#knife` selects **Palette knife, fine edges and tips**.
+It uses the trained pilot vocabulary with the finer planner for 3,000 base
+strokes, then up to 1,200 designed fine strokes (4,200 total). The finisher in
+`bench/knife-detail.mjs` tries 1–6.4 px edge and pointed-tip contacts, tapered
+pressure and short curved paths. It selects locations from reference residuals
+and gradients across the whole picture, without eye/mouth annotations. Local
+continuous colours compensate for measured underpaint mixing. Each candidate
+is trialled through the physical height/pigment renderer; a full-sheet
+acceptance check restores the paint state if the local objective fails to
+improve. Per-stroke contact parameters are saved and honoured during replay.
+
+This is a coded renderer/planning improvement, not another training run. The
+existing trained marks and museum-source provenance are retained. Broad face
+contact remains the default for manual strokes and previous presets.
+
+`verification/palette-knife-v3/review.html` compares the same Getty and NGA
+portraits with the previous 3,000-stroke version and an equal 4,200-stroke
+control. Both new and control runs use the strongest prior vocabulary, palette
+24, feedback every 25 strokes, no lay-in, no calibration, and restraint zero.
+The controls separate this change from merely increasing the stroke count.
+These portraits are development examples, not independent generalization data.
+
+Checks: `node tools/test_knife_precision.mjs`; existing blade regressions:
+`node tools/test_knife.mjs verification/palette-knife-v3/renderer-regression`.
+Reproduce renders with `tools/bench_run.mjs` and the v3 jobs JSON files, then
+`python3 tools/measure_knife_precision.py` and `python3 tools/knife_precision_report.py`.
+
+
+## Palette knife: rounded broad marks, 2026-12-09
+
+`?knife-rounded=1#knife` selects the existing fine-detail hand with the new
+**rounded face** blade contact. Broad marks use an elliptical contact, a curved
+lift-off deposit, wider shoulder ridges and gradual distance-based turning.
+This changes the contact geometry and blade motion; it does not blur the image
+or smooth away the physical paint height. The earlier face, edge and tip
+contacts remain unchanged. `?knife-precision=1#knife` still selects the v3 look.
+
+The trained vocabulary and finishing pass remain the same: 3,000 base strokes
+and up to 1,200 fine strokes, with the same 24-colour base palette and feedback
+every 25 strokes. This is a renderer change, not a new training run.
+
+`verification/palette-knife-v4/review.html` compares both Getty and NGA portraits
+with the saved v3 results at equal budgets and seeds 11 and 29. The review
+includes whole paintings, enlarged broad marks, faces, colour/structure
+measurements, and physical paint-height statistics reconstructed from saved
+strokes. These remain development portraits, not independent generalization
+tests. Some angular edges remain where knife strokes overlap.
+
+Validation: `node tools/test_knife_rounded.mjs`, plus the existing
+`tools/test_knife.mjs` suite. Renders use v4 `jobs.json` and `repeat-jobs.json`
+with `tools/bench_run.mjs`. Measurement/report tools are
+`tools/measure_knife_rounded.py`, `tools/knife_rounded_relief.mjs`, and
+`tools/knife_rounded_report.py`.
+
+
+## Palette knife: wet overlaps, 2026-12-09
+
+`?knife-overlap=1#knife` enables **wet blend** with the rounded knife. Large
+contacts progressively exchange more underpaint colour, skim raised seams,
+and leave a thin joining film instead of another complete slab. Uneven
+one-sided ridges retain knife relief. All lifted paint stays on the finite
+blade, and all deposits come from that load. The transition spans blade
+widths 6–12 px; fine tip/edge contacts and smaller marks keep their behaviour.
+
+This changes paint transfer, not the trained hand or stroke budget. The
+preset keeps 3,000 base strokes plus 1,200 fine strokes, palette 24, feedback
+every 25 strokes, no lay-in and no calibration. The previous rounded preset
+is available at `?knife-rounded=1#knife` with layered overlap.
+
+`verification/palette-knife-v5/review.html` compares both portraits with the
+matching v4 results, seeds 11 and 29, including background and face crops,
+colour/structure measurements, and paint-height statistics. These are
+development comparisons. Some distinct broad shapes remain visible.
+
+Checks: `tools/test_knife_overlap.mjs`, `tools/test_knife.mjs`, and
+`tools/test_knife_overlap_ui.mjs`. Reproduction: `tools/bench_run.mjs` with
+the v5 jobs and repeat-jobs files, `tools/measure_knife_overlap.py`,
+`tools/knife_overlap_relief.mjs` and `tools/knife_overlap_report.py`.
+
+
+## Palette knife: varied broad gestures, 2026-12-09
+
+`?knife-varied=1#knife` selects **Palette knife, varied wet gestures**, using
+the existing learned vocabulary and wet-overlap renderer. The helper in
+`bench/knife-gestures.mjs` varies larger marks among presses, pulls, skims
+and sweeps. Each family coordinates width, pressure, path length/curvature,
+blade angle, load and pickup. Ridge side and phase also vary deterministically.
+
+Variation fades in across 8–16 px nominal blade width. Smaller marks are
+unchanged, and generic local reference contrast attenuates or blocks changes
+near strong edges. No face, eye or mouth annotations are used. The fine-detail
+pass remains unchanged. Saved strokes include actual varied geometry and
+parameters for faithful replay. Each proposed variation is also trialled against
+the original stroke in the actual renderer. It is retained only when weighted
+local colour/edge error does not increase. Rejected trials restore paint height
+and pigment. This is designed variation, not new training.
+
+`verification/palette-knife-v6/review.html` compares both portraits against
+v5 at the same 4,200-stroke budget and seeds 11/29. It includes background
+and face crops, eye/mouth metrics, actual gesture counts, and paint-height
+checks. These remain development comparisons on the same artist and sitter.
+The old preset remains available at `?knife-overlap=1#knife`.
+
+Checks: `tools/test_knife_gestures.mjs`, `tools/test_knife.mjs`, and
+`tools/test_knife_varied_ui.mjs`. Reproduce with v6 jobs through
+`tools/bench_run.mjs`, followed by `tools/measure_knife_varied.py`,
+`tools/knife_varied_relief.mjs` and `tools/knife_varied_report.py`.
+
+## Palette knife: colour-aware fine work, 2026-12-09
+
+`?knife-colour-detail=1#knife` selects **Palette knife, varied gestures and
+colour detail**. It retains the v6 learned vocabulary and broad-gesture
+system. An additional 600-stroke correction pass in `bench/knife-detail.mjs` adds
+opponent-colour error and colour boundaries to its generic priorities,
+tries uncompensated reference colour as well as mixing compensation, and
+puts more weight on matching colour gradients. No face or mouth coordinates
+are used. Each accepted stroke must improve the actual-render objective.
+The original finishing algorithm remains the default for earlier hands.
+
+This is an algorithm change, not new training. The same two development
+portraits are compared at seeds 11 and 29. The new version keeps the existing
+4,200 marks and adds 600 fine corrections, for 4,800 total. This is not an
+equal-stroke-budget comparison; extra detail work contributes to the gain. The review at
+`verification/palette-knife-v7/review.html` includes mouth and eye crops,
+colour/structure measurements and background comparisons. All 4,200 existing seed-11
+strokes are compared exactly against v6; all four broad-gesture receipts
+are compared, and complete paintings are replayed from their saved strokes.
+
+Reproduce with `tools/bench_run.mjs verification/palette-knife-v7/all-jobs.json
+verification/palette-knife-v7/evaluation`, then
+`tools/measure_knife_colour_detail.py` and `tools/knife_colour_detail_report.py`.
+Checks: `tools/test_knife_colour_detail.mjs`,
+`tools/check_knife_colour_detail_preservation.mjs`, and
+`tools/test_knife_colour_detail_ui.mjs`.
+
+Across the two seeds, mouth colour error improves by 9.4% (Getty) and 11.1%
+(NGA) versus v6, with higher mouth and eye structural similarity. The extra
+600 strokes cost about 35 seconds per portrait in these runs.

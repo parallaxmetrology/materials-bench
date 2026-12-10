@@ -32,6 +32,9 @@ export async function headlessMedium(mediumDef, W, H, params) {
     const p = s.points;
     inst.begin(p[0], { color: s.color, size: s.size, params });
     for (let k = 1; k < p.length; k++) inst.move(p[k]);
+    // Knife.end is synchronous and deposits the final contact and lift bead.
+    // Other media retain their existing teaching behaviour.
+    if (mediumDef.id === 'knife') inst.end();
     inst.dirty = null;                     // nothing to show: rendering is on demand
   };
   const render = (x0 = 0, y0 = 0, x1 = W - 1, y1 = H - 1) => { inst.shade(x0, y0, x1, y1); return inst.px; };
@@ -62,6 +65,7 @@ export class MediumDrawing extends ColourDrawing {
     super(thing, hand, opts);
     this.med = opts.medium;
     this.sync = opts.sync ?? 100;
+    this.mediumEdgeWeight = opts.mediumEdgeWeight ?? 0;
     // the medium may be laid at another scale than the hand works at (the bench page draws a picture at
     // about 0.86 of the hand's size): strokes are scaled into it, and its sheet scaled back to look at
     this.fit = { s: (opts.medium.W / this.W), ox: 0, oy: 0 };
@@ -97,13 +101,26 @@ export class MediumDrawing extends ColourDrawing {
     const px = this.med.render(x0, y0, x1, y1), W = this.W, t = this.thing, wc = this.wc;
     const lin = c => { c /= 255; return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4); };
     const f = v => (v > 0.008856 ? Math.cbrt(v) : 7.787 * v + 16 / 116);
+    const channels = this.mediumEdgeWeight ? new Float32Array(W * this.H * 3) : null;
     let e = 0;
     for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) {
       const i = y * W + x, j = i * 4;
       const r = lin(px[j]), g = lin(px[j + 1]), b = lin(px[j + 2]);
       const fx = f((0.4124 * r + 0.3576 * g + 0.1805 * b) / 0.95047), fy = f(0.2126 * r + 0.7152 * g + 0.0722 * b), fz = f((0.0193 * r + 0.1192 * g + 0.9505 * b) / 1.08883);
       const v = PAPER * Math.max(0, 116 * fy - 16) / 100, a = 5 * (fx - fy), bb = 2 * (fy - fz);
+      if (channels) { channels[i*3]=v; channels[i*3+1]=a; channels[i*3+2]=bb; }
       e += (v - t.T[i]) ** 2 + wc * ((a - t.TA[i]) ** 2 + (bb - t.TB[i]) ** 2);
+    }
+    // Match local colour transitions as well as area colour, so a small eye or
+    // mouth edge can justify a candidate. Pilot scoring stays unchanged at zero.
+    if (channels) for (let y=y0; y<=y1; y++) for(let x=x0; x<=x1; x++) {
+      const i=y*W+x;
+      for (const j of [x<x1 ? i+1 : -1, y<y1 ? i+W : -1]) if(j>=0) {
+        const dv=channels[j*3]-channels[i*3]-(t.T[j]-t.T[i]);
+        const da=channels[j*3+1]-channels[i*3+1]-(t.TA[j]-t.TA[i]);
+        const db=channels[j*3+2]-channels[i*3+2]-(t.TB[j]-t.TB[i]);
+        e+=this.mediumEdgeWeight*(dv*dv+wc*(da*da+db*db));
+      }
     }
     return e;
   }

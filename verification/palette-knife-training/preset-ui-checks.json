@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "state": {
+    "medium": "knife",
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "hand": "Palette knife, Courbet and Cézanne (trained pilot) · 10 marks (taught here)",
+    "pic": "Courbet, Beach in Normandy (knife held-out)",
+    "max": "1200",
+    "sync": "100",
+    "cal": "off"
+  },
+  "links": [
+    {
+      "url": "http://127.0.0.1:62896/?knife-pilot=1#knife",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:62896/verification/palette-knife-training/comparison.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:62896/hands-taught/palette-knife-pilot.hand.json",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:62896/hands-taught/palette-knife-pilot.studies.json",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:62896/verification/palette-knife-training/training.log",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:62896/corpus/palette-knife/manifest.json",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:62896/verification/palette-knife-training/protocol.json",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:62896/verification/palette-knife-training/evaluation/runs.jsonl",
+      "status": 200
+    }
+  ],
+  "mobile": {
+    "width": 390,
+    "scroll": 390
+  }
+}

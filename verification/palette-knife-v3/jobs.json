@@ -1,0 +1,102 @@
+[
+  {
+    "medium": "knife",
+    "seed": 11,
+    "max": 4200,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "sync": 25,
+    "pal": 24,
+    "restraint": 0,
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "contact": "face",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveHeight": true,
+    "saveStrokes": true,
+    "keepMarks": true,
+    "pic": "C\u00e9zanne, Anthony",
+    "hand": "Palette knife, fine edges",
+    "name": "portrait-precision"
+  },
+  {
+    "medium": "knife",
+    "seed": 11,
+    "max": 4200,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "sync": 25,
+    "pal": 24,
+    "restraint": 0,
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "contact": "face",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveHeight": true,
+    "saveStrokes": true,
+    "keepMarks": true,
+    "pic": "C\u00e9zanne, Anthony",
+    "hand": "Palette knife, pilot with finer",
+    "name": "portrait-control"
+  },
+  {
+    "medium": "knife",
+    "seed": 11,
+    "max": 4200,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "sync": 25,
+    "pal": 24,
+    "restraint": 0,
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "contact": "face",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveHeight": true,
+    "saveStrokes": true,
+    "keepMarks": true,
+    "pic": "C\u00e9zanne, Antony",
+    "hand": "Palette knife, fine edges",
+    "name": "nga-portrait-precision"
+  },
+  {
+    "medium": "knife",
+    "seed": 11,
+    "max": 4200,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "sync": 25,
+    "pal": 24,
+    "restraint": 0,
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "contact": "face",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveHeight": true,
+    "saveStrokes": true,
+    "keepMarks": true,
+    "pic": "C\u00e9zanne, Antony",
+    "hand": "Palette knife, pilot with finer",
+    "name": "nga-portrait-control"
+  }
+]

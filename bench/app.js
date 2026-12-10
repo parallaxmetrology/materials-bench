@@ -7,6 +7,8 @@ import { tubes, strip, measuredHex } from './mixing.js';
 import { handIndex, sampleIndex, loadHand, handInk, pictureFrom, toBench, fitTo, runHand, versusHand, sheetForHand } from './learned.js';
 import { colourer, layIn, palette } from './colour.js';
 import { calibrate, compensate } from './calibrate.js';
+import { finishKnife } from './knife-detail.mjs';
+import { createKnifeGestures } from './knife-gestures.mjs';
 
 const $ = id => document.getElementById(id);
 const W = DOC.w, H = DOC.h;
@@ -376,7 +378,7 @@ async function initLearned() {
 }
 
 // ------------------------------------------------------------------ calibration (per medium, kept in this browser)
-const calKey = id => `materials-bench:cal:${id}`;
+const calKey = id => `materials-bench:cal:${id}${MEDIA.find(m => m.id === id)?.calibrationVersion ? ':' + MEDIA.find(m => m.id === id).calibrationVersion : ''}`;
 const getCal = id => { try { return JSON.parse(localStorage.getItem(calKey(id))); } catch { return null; } };
 function showCal() {
   const m = state.medium; if (!m) return;
@@ -429,7 +431,11 @@ async function drawLearned() {
     const o = { hand: file.name, color, size: +$('lSize').value, pressure: +$('lPress').value, speed: 1.2 };
     if (inkMode.startsWith('picture')) o.colorOf = colourer(pic, { colours: inkMode === 'picture8' ? 8 : 0 });
     o.fix = fix;
+    const gestures = m.id === 'knife' && file.broadGestures ? createKnifeGestures(pic, fit, {seed:state.seed ?? 11,params}) : null;
     const laid = [];
+    const totalBudget = +$('lMax').value;
+    const fineBudget = m.id === 'knife' && inkMode === 'colourhand' && file.finishing ? Math.min(file.finishing.maxStrokes, Math.floor(totalBudget * (file.finishing.colourDetail ? 3 / 8 : 2 / 7))) : 0;
+    let finishing = null;
     const before = inst.snapshot();
     // the hand starts looking at once (in its worker); the lay-in goes down meanwhile
     const queue = [], perMark = new Map();
@@ -439,7 +445,7 @@ async function drawLearned() {
     const pal = colourHand ? palette(pic, +$('lPal').value) : null;
     let preview = null, syncReply = null, syncs = 0;
     const sync = colourHand ? +$('lSync').value : 0;
-    L.stop = runHand({ file, pic, restraint: +$('lRestraint').value, maxStrokes: +$('lMax').value,
+    L.stop = runHand({ file, pic, restraint: +$('lRestraint').value, maxStrokes: totalBudget - fineBudget,
         palette: pal, chroma: +$('lChroma').value, transparent: colourHand && /watercolour|inkwash/.test(m.id), sync, seed: state.seed },
       batch => queue.push(...batch), (rep, e, pv) => { report = rep; err = e; done = true; preview = pv; },
       reply => { syncReply = reply; });
@@ -475,8 +481,9 @@ async function drawLearned() {
       if (!mk) continue;
       handStrokes++;
       perMark.set(raw[0], (perMark.get(raw[0]) || 0) + 1);
-      for (const s of toBench(raw, mk, fit, o)) {
-        await play(inst, s, params, { realtime: !!m.needsTime });
+      for (const stroke of toBench(raw, mk, fit, o)) {
+        const s = gestures ? await gestures.paint(inst,stroke) : stroke;
+        if (!gestures) await play(inst, s, params, { realtime: !!m.needsTime });
         laid.push(s);
       }
       // give the page a turn every ~30 ms of work (a timeout, not a frame: frames stall when the pane isn't shown)
@@ -486,12 +493,25 @@ async function drawLearned() {
       }
     }
     if (inst !== state.inst) return;
+    if (fineBudget && !L.cancel && !err) {
+      // Keep the original fine pass intact, then refine colour and boundaries.
+      const correctionBudget = file.finishing.colourDetail ? Math.floor(fineBudget / 3) : 0;
+      const result = await finishKnife(inst, pic, fit, {maxStrokes:fineBudget-correctionBudget, seed:state.seed ?? 11, cancelled:()=>L.cancel || inst !== state.inst, say});
+      laid.push(...result.strokes); finishing = result.report;
+      if(correctionBudget && !L.cancel && inst === state.inst){
+        const correction = await finishKnife(inst, pic, fit, {maxStrokes:correctionBudget, colourDetail:true, seed:state.seed ?? 11, cancelled:()=>L.cancel || inst !== state.inst, say});
+        laid.push(...correction.strokes);
+        finishing = {version:'knife-colour-detail-staged-1',accepted:result.report.accepted+correction.report.accepted,minAcceptedGain:Math.min(result.report.minAcceptedGain,correction.report.minAcceptedGain),foundation:result.report,correction:correction.report};
+      }
+    }
+    if (inst !== state.inst) return;
     say(L.cancel ? 'stopped; settling…' : 'settling…');
     const settle = await settleOrDry(inst, 3000);
     const r = receipt({ medium: m.id, params, strokes: laid.length ? laid : [{ points: [{ x: 0, y: 0, p: 0, t: 0 }], color, size: 1 }], before, after: inst.snapshot(), settle });
     r.learned = {
       hand: file.name, artist: file.artist, fingerprint: file.fingerprint, hand_medium: file.medium,
       picture: picName, restraint: +$('lRestraint').value, pressure_x: o.pressure, width_x: o.size, stopped: L.cancel || !!err,
+      planner: file.learnedWith?.drawing || null, finishing, broad_gestures:gestures?.report() ?? null,
       calibration: cal ? { mode: calMode, at: cal.at, fL: cal.fL, fC: cal.fC, variant: cal.variant, dE_corrected: cal.dE_corrected } : null,
       drawing_settings: drawing,
       colour: inkMode, lay_in: layN ? { strokes: layN, cell: +$('lCell').value, strength: +$('lLayP').value } : null,
@@ -506,11 +526,11 @@ async function drawLearned() {
     // and the plain question: how far is the finished sheet from the picture itself?
     r.learned.sheet_vs_picture = versusHand(inst.snapshot(), pic, fit);
     state.receipts.push(r);
-    state.strokes.push(...laid.map(s => ({ medium: m.id, params, ...s })));
+    state.strokes.push(...laid.map(s => ({ medium: m.id, ...s, params: { ...params, ...s.params } })));
     $('receipt').textContent = JSON.stringify(r, null, 1);
     $('nReceipts').textContent = `${state.receipts.length} receipts`;
     state.preview = preview;   // the colour hand's own picture of what it laid ({W, H, px}): bench.preview, for comparison
-    say(`${err ? 'failed: ' + err + '. ' : ''}${handStrokes} strokes by ${file.name} through ${m.name}; ${r.learned.per_mark.length} of its ${file.vocabulary.length} marks used.`);
+    say(`${err ? 'failed: ' + err + '. ' : ''}${handStrokes} hand strokes${finishing ? ' + ' + finishing.accepted + ' fine knife strokes' : ''} by ${file.name} through ${m.name}; ${r.learned.per_mark.length} of its ${file.vocabulary.length} marks used.`);
   } catch (e) {
     console.error(e); say('failed: ' + e.message);
   } finally {
@@ -521,9 +541,32 @@ async function drawLearned() {
 
 // ------------------------------------------------------------------ start
 window.bench = state;   // for poking at from the console
-initLearned();
+const learnedReady = initLearned();
 calTable();
 listMedia();
 testButtons();
 const first = MEDIA.find(m => m.id === location.hash.slice(1)) || MEDIA[0];
-choose(first);
+await Promise.all([learnedReady, choose(first)]);
+// Explicit review-page preset. Ordinary launches keep their existing defaults.
+const knifeColourDetail = new URLSearchParams(location.search).get('knife-colour-detail') === '1';
+const knifeVaried = knifeColourDetail || new URLSearchParams(location.search).get('knife-varied') === '1';
+const knifeOverlap = knifeVaried || new URLSearchParams(location.search).get('knife-overlap') === '1';
+const knifeRounded = knifeOverlap || new URLSearchParams(location.search).get('knife-rounded') === '1';
+const knifePrecision = knifeRounded || new URLSearchParams(location.search).get('knife-precision') === '1';
+const knifeDetail = new URLSearchParams(location.search).get('knife-detail') === '1';
+if (first.id === 'knife' && (knifePrecision || knifeDetail || new URLSearchParams(location.search).get('knife-pilot') === '1')) {
+  const pilotControl = knifeDetail && new URLSearchParams(location.search).get('knife-control') === '1';
+  const h = L.hands?.findIndex(h => h.file === (knifeColourDetail ? 'palette-knife-colour-detail.hand.json' : knifeVaried ? 'palette-knife-varied.hand.json' : knifePrecision ? 'palette-knife-precision.hand.json' : pilotControl ? 'palette-knife-control.hand.json' : knifeDetail ? 'palette-knife-detail.hand.json' : 'palette-knife-pilot.hand.json'));
+  const p = L.pics?.findIndex(p => p.file === (knifeDetail || knifePrecision ? 'knife-portrait.png' : 'knife-beach.png'));
+  if (h >= 0 && p >= 0) {
+    $('lHand').value = h; $('lHand').onchange();
+    $('lPic').value = p; $('lPic').onchange();
+    Object.assign(state.params, {mode:'paint', angle:90, orientation:'follow stroke', contact:knifeRounded ? 'rounded face' : 'face', overlap:knifeOverlap ? 'wet blend' : 'layered', load:0.8, pickup:0.55});
+    buildControls({...first, controls:first.controls.map(c => ({...c,value:state.params[c.key]}))});
+    const values = knifePrecision ? {lMax:knifeColourDetail?4800:4200,lPal:24,lSync:'25',lCal:'off',lRestraint:0} : knifeDetail ? {lMax:3000,lPal:24,lSync:'25',lCal:'off',lRestraint:0} : {lMax:1200,lPal:12,lSync:'100',lCal:'off'};
+    for (const [id,value] of Object.entries(values)) {
+      $(id).value = value; $(id).oninput?.();
+    }
+    state.seed = 11;
+  }
+}

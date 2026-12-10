@@ -1,0 +1,27 @@
+{
+  "checks": [
+    "face remains pixel and paint identical to v3",
+    "edge remains pixel and paint identical to v3",
+    "tip remains pixel and paint identical to v3",
+    "rounded blade conserves paint volume",
+    "rounded paint stays finite and nonnegative",
+    "rounded contact is independent of event density",
+    "raised paint relief survives rounded contact",
+    "rounded blade turns gradually at a path corner",
+    "zero pressure leaves no paint",
+    "rounded blade removes rectangular contact corners",
+    "rounded portrait preset selects correct contact and detail hand"
+  ],
+  "paintVolumeRelativeError": 4.67043997599274e-10,
+  "reliefRange": 1.6579562574625015,
+  "shapes": {
+    "face": {
+      "corners": 27,
+      "center": 473
+    },
+    "rounded face": {
+      "corners": 5,
+      "center": 463
+    }
+  }
+}

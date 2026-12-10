@@ -106,7 +106,7 @@
     <div class="chips" id="strokeChips"></div>
     <img id="strokeImg" src="docs/figures/strokes-watercolour-pinned.jpg" alt="the five test strokes in the selected medium">
     <div class="legend"><span>top: pressure ramp, light to heavy</span><span>fast S-curve, even pressure</span><span>bottom left: six hatching strokes</span><span>blue under yellow, for mixing</span><span>bottom right: land, rest, lift</span></div>
-    <figcaption><b>FIG 1</b>The same five strokes in each medium, at its default size, colour and settings (headless, on a 960 × 640 sheet; <code>tools/stroke_sheets.mjs</code>, records in <code>runs/stroke-sheets/</code>). Pick a medium to see what it does with them: watercolour's strokes feather and pool at their ends, the oil engine drags blue into the yellow, the pencil's light end catches only the paper's tooth, the ballpoint skips where pressure is light.</figcaption>
+    <figcaption><b>FIG 1</b>The same five strokes in each medium, at its default size, colour and settings (headless, on a 960 × 640 sheet; <code>tools/stroke_sheets.mjs</code>, records in <code>runs/stroke-sheets/</code>). The knife image uses the December blade model (recorded in <code>verification/palette-knife-v6/renderer-regression/</code>). Pick a medium to see what it does with them: watercolour's strokes feather and pool at their ends, the oil engine drags blue into the yellow, the pencil's light end catches only the paper's tooth, the ballpoint skips where pressure is light.</figcaption>
   </figure>
   <p>The same strokes can be run live, here in your browser, with each one's receipt:</p>
   <figure>
@@ -125,7 +125,8 @@
     <tr><th>Medium</th><th>Engine</th><th>Licence</th></tr>
     <tr><td>Watercolour</td><td><a href="https://github.com/msurguy/watercolor-playground">Watercolor Playground</a>, Maksim Surguy (its fluid solver from Pavel Dobryakov's WebGL-Fluid-Simulation)</td><td>MIT</td></tr>
     <tr><td>Ink wash</td><td><a href="https://github.com/johnowhitaker/inkwash">inkwash</a>, Jonathan Whitaker</td><td>MIT</td></tr>
-    <tr><td>Oil, acrylic, palette knife</td><td><a href="https://github.com/dli/paint">Fluid Paint</a>, David Li</td><td>MIT</td></tr>
+    <tr><td>Oil, acrylic</td><td><a href="https://github.com/dli/paint">Fluid Paint</a>, David Li</td><td>MIT</td></tr>
+    <tr><td>Palette knife</td><td>written here: rigid blade, wet pickup, scraping and paint-height relief</td><td>MIT</td></tr>
     <tr><td>Brush line</td><td>written here: dabs after libmypaint and p5.brush; colour mixing by <a href="https://github.com/rvanwijnen/spectral.js">spectral.js</a> or by 16 measured paint tubes (spectra via <a href="https://github.com/aliceisjustplaying/claude-paint">claude-paint</a>)</td><td>MIT; CC0 spectra</td></tr>
     <tr><td>Pencil, charcoal, soft pastel, pastel stick</td><td>written here: the paper's grain gates the mark, so light pressure catches only the tooth</td><td>MIT</td></tr>
     <tr><td>Ballpoint, relief</td><td>written here</td><td>MIT</td></tr>
@@ -136,7 +137,7 @@
 <section id="hands">
   <div class="num">04</div>
   <h2>a hand draws through a medium</h2>
-  <p>A hand file holds the marks one artist's sheets taught it (Hokusai's swelling brush contours, Van Gogh's reed-pen dashes) and the engine that places them: it looks at a picture, measures what is still wrong, and lays the mark that helps most, until the next mark stops helping. The bench carries the 24 hands of the Hands library and six more taught here, from Degas pastels and Homer watercolours. Each learned stroke keeps its path, pressure, width and taper; the medium supplies the paper, the tooth and the wet behaviour.</p>
+  <p>A hand file holds the marks one artist's sheets taught it (Hokusai's swelling brush contours, Van Gogh's reed-pen dashes) and the engine that places them: it looks at a picture, measures what is still wrong, and lays the mark that helps most, until the next mark stops helping. The bench carries the 24 hands of the Hands library and hands taught here from Degas pastels, Homer watercolours and palette-knife paintings by Courbet and Cézanne. Each learned stroke keeps its path, pressure, width and taper; the medium supplies the paper, the tooth and the wet behaviour.</p>
   <p>For colour, the hand runs as a <em>colour hand</em>: it reads the picture in CIELAB, gives every stroke an ink from the picture's palette, and keeps its own picture of what it expects the sheet to look like. Two things keep that expectation honest. Each medium is <em>calibrated</em> first: it lays rows of swatches in test inks, and the bench fits how far one layer actually goes toward its ink, so the hand's inks can be corrected for that medium. And every hundred strokes the hand looks at the real sheet and starts again from what is there.</p>
   <figure>
     <div class="gallery">
@@ -145,10 +146,11 @@
       <div><img src="docs/figures/watercolour.jpg" alt="watercolour drawing" loading="lazy"><div class="t">Watercolour</div><div class="m">Hokusai's hand · ΔE 18.0 · ΔL −5.3</div></div>
       <div><img src="docs/figures/acrylic-3000.jpg" alt="acrylic drawing" loading="lazy"><div class="t">Acrylic</div><div class="m">Van Gogh's hand, 3,000 strokes · ΔE 14.8 · ΔL +5.7</div></div>
       <div><img src="docs/figures/oil-3000.jpg" alt="oil drawing" loading="lazy"><div class="t">Oil</div><div class="m">Van Gogh's hand, 3,000 strokes · ΔE 16.5 · ΔL +7.8</div></div>
-      <div><img src="docs/figures/knife.jpg" alt="palette knife drawing" loading="lazy"><div class="t">Palette knife</div><div class="m">Van Gogh's hand, 1,200 strokes · ΔE 17.3 · ΔL +7.1</div></div>
+      <div><img src="docs/figures/knife.jpg" alt="palette knife drawing" loading="lazy"><div class="t">Earlier palette-knife adapter</div><div class="m">Historical result · Van Gogh's hand, 1,200 strokes · ΔE 17.3 · ΔL +7.1</div></div>
     </div>
     <figcaption><b>FIG 3</b>One painting drawn by learned hands through the wet media (headless runs, seed 11; the records are in <code>runs/</code>). ΔE is the mean CIELAB difference between the finished sheet and the painting over the picture's area; ΔL is the mean difference in lightness (positive: the sheet is lighter than the painting). These are drawings in a medium, not copies: a hand lays a limited number of its own marks.</figcaption>
   </figure>
+  <p>The palette-knife image above records the earlier oil-brush adapter. See the <a href="#palette-knife">December update</a> for the current blade model.</p>
   <p>Not every picture suits every medium: a pen hand fattens in oil, and a dark interior turns to mud in watercolour. Where the hand and the medium suit the picture:</p>
   <figure>
     <div class="pairs">
@@ -162,6 +164,20 @@
     </div>
     <figcaption><b>FIG 4</b>The picture (left) and the drawing (right), each in the medium and with the hand that suit it (headless runs, seed 11; records in <code>runs/showcase/</code>, <code>runs/showcase2/</code>, <code>runs/pinned-final/</code> and <code>runs/wet-check/</code>). The drawings in charcoal, pencil, brush line and ballpoint use the hand's own ink; the others are colour hands choosing from the picture's palette.</figcaption>
   </figure>
+</section>
+
+<section id="palette-knife">
+  <div class="num">DECEMBER 2026 UPDATE</div>
+  <h2>a blade, varied marks, finer features</h2>
+  <p>The palette knife now has its own model. A blade spreads a finite load of paint, picks up wet colour, scrapes, and leaves a surface with height and ridges. Rounded contacts overlap; presses, pulls, skims and sweeps vary the larger marks.</p>
+  <p>The starting vocabulary was selected through the renderer from actual palette-knife paintings by Courbet and Cézanne. The later gesture variations and fine-detail searches are designed algorithms. They do not reconstruct an artist’s stroke order, pressure or hand movement.</p>
+  <p><a href="./?knife-colour-detail=1#knife">Try the updated knife →</a> · <a href="verification/palette-knife-v7/review.html">Inspect both portraits and facial crops →</a></p>
+  <figure>
+    <a href="verification/palette-knife-v7/comparison.png"><img src="verification/palette-knife-v7/comparison.png" width="840" height="1370" style="width:100%;height:auto;display:block" loading="lazy" alt="Two Cézanne portraits: previous varied knife on the left, added colour-detail corrections on the right"></a>
+    <figcaption><b>PALETTE KNIFE</b>The final pass keeps the existing 4,200 strokes and adds 600 small corrections. Across seeds 11 and 29, mouth colour error falls by 9.4% on the Getty portrait and 11.1% on the NGA portrait; mouth and eye structural similarity improve. The broad-gesture system is unchanged.</figcaption>
+  </figure>
+  <p>The added work costs about 35 seconds per portrait in these runs. This comparison uses 4,800 strokes against 4,200, so the extra fine work contributes to the improvement. Both pictures are development examples of the same artist and sitter. They do not establish performance on new portraits.</p>
+  <p><a href="verification/palette-knife-v7/features.png">Eye and mouth crops</a> · <a href="verification/palette-knife-v7/evaluation/metrics.json">Measurements</a> · <a href="verification/palette-knife-v7/preservation-checks.json">Replay and preservation checks</a> · <a href="corpus/palette-knife/manifest.json">Training artwork provenance</a></p>
 </section>
 
 <section id="halffloat">
@@ -215,7 +231,7 @@ const dist = Math.hypot(dx * canvas.width / canvas.height, dy);  // the fix</cod
     <tr><td>Watercolour, both</td><td class="n">0.90 – 0.92</td><td>little difference</td></tr>
     <tr><td>Ink wash</td><td class="n">3.36</td><td>the pen pools when slow and lays a full line when fast; <i>Ink wash, exact</i> now calibrates at the hands' speed</td></tr>
     <tr><td>Oil, acrylic</td><td class="n">0.54 – 0.55</td><td>a faster stroke leaves less paint from the bristles</td></tr>
-    <tr><td>Palette knife</td><td class="n">0.78</td><td></td></tr>
+    <tr><td>Earlier knife adapter</td><td class="n">0.78</td><td></td></tr>
   </table></div>
   <p>Oil and acrylic looked like the next case, since their drawings run 7 to 13 L* lighter than the paintings. Calibrating them at the hands' speed changed the drawings by 0.34 ΔE or less. Their receipts said why: the sheet matched what the hand expected to within ΔE 1.7, so the lightness was in what the hand laid, not in how the paint responded. The hand was still darkening when its budget of 1,200 strokes ran out; at 3,000 strokes oil went from ΔE 18.7 to 16.5 and acrylic from 16.7 to 14.8, and there it levels off.</p>
 </section>
@@ -224,7 +240,7 @@ const dist = Math.hypot(dx * canvas.width / canvas.height, dy);  // the fix</cod
   <div class="num">08</div>
   <h2>where it stops</h2>
   <ul>
-    <li><b>The palette knife</b> is the oil engine with a broad, heavily loaded brush. It reads as a loaded smear, not a blade; a knife needs its own model.</li>
+    <li><b>The palette knife</b> now has its own blade model, but the learned vocabulary is small and the portrait comparisons are development examples. Fine corrections improve likeness at the cost of more strokes and time; the simulated surface is not a measurement of physical paint.</li>
     <li><b>Pen hands in oil</b> fatten: the oil engine's smallest brush is wider than a pen line.</li>
     <li><b>Ink wash character.</b> Measured against ink drawings by Goya, Hugo, Hokusai, Kyōsai and Tiepolo (statistics of tone, line direction and colour at eight scales, compared with each artist's own sheets), ink wash drawings sit 1.7 to 3.8 from the artists' own sheets, where the sheets themselves sit 0.70 to 0.87 from each other at the median: too much broad, soft tone and too little fine line. The fixes in sections 05 and 06 put the colour right and left this where it was. The pinned watercolour, on the same scale, reads 0.86 to 2.1.</li>
     <li><b>One machine.</b> The half-float measurements are from one Apple M1 Max in two Chromium builds. Figure 5 will say what yours does.</li>
@@ -246,7 +262,7 @@ const dist = Math.hypot(dx * canvas.width / canvas.height, dy);  // the fix</cod
 (() => {
   const M = [['watercolour','Watercolour'],['watercolour-pinned','Watercolour, pinned edges'],['inkwash','Ink wash'],['inkwash-exact','Ink wash, exact'],['oil','Oil'],['acrylic','Acrylic'],['knife','Palette knife'],['brushline','Brush line'],['pencil','Pencil'],['charcoal','Charcoal'],['pastel','Soft pastel'],['pastelstick','Soft pastel, stick'],['ballpoint','Ballpoint'],['relief','Relief']];
   const box = document.getElementById('strokeChips'), img = document.getElementById('strokeImg');
-  M.forEach(([id, name]) => { const b = document.createElement('button'); b.textContent = name; b.onclick = () => { img.src = 'docs/figures/strokes-' + id + '.jpg'; img.alt = 'the five test strokes in ' + name; box.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); }; if (id === 'watercolour-pinned') b.classList.add('on'); box.appendChild(b); });
+  M.forEach(([id, name]) => { const b = document.createElement('button'); b.textContent = name; b.onclick = () => { img.src = id === 'knife' ? 'verification/palette-knife-v6/renderer-regression/after.png' : 'docs/figures/strokes-' + id + '.jpg'; img.alt = 'the five test strokes in ' + name; box.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); }; if (id === 'watercolour-pinned') b.classList.add('on'); box.appendChild(b); });
 })();
 </script>
 <script src="vendor/spectral/spectral.js"></script>

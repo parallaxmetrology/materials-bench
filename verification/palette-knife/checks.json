@@ -1,0 +1,38 @@
+{
+  "checks": [
+    "paint lays a connected, broad straight blade track",
+    "paint volume is conserved between blade and canvas",
+    "holding still does not keep adding paint",
+    "sparse and dense pointer events produce identical height fields",
+    "sparse and dense pointer events produce identical pigment fields",
+    "rotating the blade makes an edge cut, not a round brush",
+    "an unloaded blade adds no paint to blank canvas",
+    "zero pressure leaves no mark",
+    "higher pressure increases the contact and paint transfer",
+    "a finite light load runs out along the stroke",
+    "scraping removes most paint from the blade interior",
+    "scraped paint is retained on the blade or sheet",
+    "scraping does not inject the selected paint colour",
+    "underpaint is carried past the crossing into the new stroke",
+    "no negative or nonfinite paint survives",
+    "strokes can cross canvas boundaries safely",
+    "clear removes both paint and carried load",
+    "the bench selects the new blade model",
+    "old brush calibration is not applied"
+  ],
+  "measurements": {
+    "broadWidth": 42,
+    "volumeError": 8.134970309869502e-9,
+    "edgeWidth": 8,
+    "lowLoad": {
+      "head": 0.20717133581638336,
+      "tail": 0.007640167139470577
+    },
+    "scrapeRemaining": 0.010000004917645263,
+    "carriedColour": [
+      227.17108154296875,
+      187.23118591308594,
+      10.331052780151367
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "medium": "knife",
+    "seed": 11,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveHeight": true,
+    "name": "beach-new",
+    "pic": "Courbet, Beach",
+    "hand": "Palette knife, finer detail",
+    "max": 3000,
+    "pal": 24,
+    "restraint": 0,
+    "sync": "25",
+    "keepMarks": true
+  },
+  {
+    "medium": "knife",
+    "seed": 11,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveHeight": true,
+    "name": "portrait-new",
+    "pic": "C\u00e9zanne, Anthony",
+    "hand": "Palette knife, finer detail",
+    "max": 3000,
+    "pal": 24,
+    "restraint": 0,
+    "sync": "25",
+    "keepMarks": true
+  }
+]

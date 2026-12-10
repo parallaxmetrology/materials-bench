@@ -17,3 +17,5 @@ Each item keeps its own licence. The full licence text sits beside the copied fi
 Ideas only, no code taken: p5.brush (MIT), PigmentLab (MIT), libmypaint (ISC), Ploma (no licence), Vooolume (commercial).
 
 Not used: JasBlack/code-painter ("All rights reserved"). It pointed to the sources above, and nothing from it is in this folder.
+
+The palette-knife blade model in `media/knife.js` is written here. Oil and acrylic continue to use Fluid Paint. Knife training/reference artwork provenance and image terms are recorded in `corpus/palette-knife/manifest.json` and `corpus/palette-knife-v2/manifest.json`.

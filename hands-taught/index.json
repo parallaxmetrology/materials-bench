@@ -63,5 +63,84 @@
   "fingerprint": "1175de19f3d2bda25365cf2fb9af76beb6587dbce5e180b8059921a880c187b7",
   "made": "2026-11-27",
   "taughtIn": "colour-glaze"
+ },
+ {
+  "file": "palette-knife-pilot.hand.json",
+  "name": "Palette knife, Courbet and C\u00e9zanne (trained pilot)",
+  "artist": "Gustave Courbet and Paul C\u00e9zanne",
+  "medium": "paletteknife",
+  "marks": 10,
+  "sources": 4,
+  "fingerprint": "71ace7b0360551ac8f21ce8b3505b6b3762c0cd782a0cd47010b6800eaa5d4b3",
+  "made": "2026-12-09",
+  "taughtIn": "knife-medium"
+ },
+ {
+  "file": "palette-knife-starter.hand.json",
+  "name": "Palette knife, starter gestures (untrained)",
+  "artist": "Designed baseline",
+  "medium": "paletteknife",
+  "marks": 2,
+  "sources": 0
+ },
+ {
+  "file": "palette-knife-control.hand.json",
+  "name": "Palette knife, pilot with finer planning (control)",
+  "artist": "Gustave Courbet and Paul C\u00e9zanne",
+  "medium": "paletteknife_detail",
+  "marks": 10,
+  "sources": 4
+ },
+ {
+  "file": "palette-knife-detail.hand.json",
+  "name": "Palette knife, finer detail (six-painting study)",
+  "artist": "Gustave Courbet and Paul C\u00e9zanne",
+  "medium": "paletteknife_detail",
+  "marks": 17,
+  "sources": 8,
+  "fingerprint": "ff8f210aad5177dae22604a96db435184efeeb63b1579c459ce118945beef233",
+  "made": "2026-12-09",
+  "taughtIn": "knife-medium"
+ },
+ {
+  "file": "palette-knife-detail-starter.hand.json",
+  "name": "Palette knife, finer detail (six-painting study) (untrained starters)",
+  "artist": "Designed baseline",
+  "medium": "paletteknife_detail",
+  "marks": 3,
+  "sources": 0
+ },
+ {
+  "file": "palette-knife-precision.hand.json",
+  "name": "Palette knife, fine edges and tips",
+  "artist": "Gustave Courbet and Paul C\u00e9zanne",
+  "medium": "paletteknife_detail",
+  "marks": 10,
+  "sources": 4,
+  "fingerprint": "a15d419126ca0f0226cf27b24d31c4af3f5f4a0cb4845532eaad88192928c137",
+  "made": "2026-12-09",
+  "taughtIn": "knife-medium + designed finishing"
+ },
+ {
+  "file": "palette-knife-varied.hand.json",
+  "name": "Palette knife, varied wet gestures",
+  "artist": "Gustave Courbet and Paul C\u00e9zanne",
+  "medium": "paletteknife_detail",
+  "marks": 10,
+  "sources": 4,
+  "fingerprint": "55f4dc7bdc5565784985806886c85689617b208c7b8c799d1d8a6868c8f00c9c",
+  "made": "2026-12-09",
+  "taughtIn": "knife-medium + designed variation and finishing"
+ },
+ {
+  "file": "palette-knife-colour-detail.hand.json",
+  "name": "Palette knife, varied gestures and colour detail",
+  "artist": "Gustave Courbet and Paul C\u00e9zanne",
+  "medium": "paletteknife_detail",
+  "marks": 10,
+  "sources": 4,
+  "fingerprint": "bc121a6ecea131fcc105ca1f65e8236c129f9441c7ee21f8d419feb364d44035",
+  "made": "2026-12-09",
+  "taughtIn": "knife-medium + designed variation and finishing"
  }
 ]

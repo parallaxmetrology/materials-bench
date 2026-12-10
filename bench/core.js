@@ -117,7 +117,7 @@ export function buildTest(test, w, h, size, color) {
 // Replay a stroke into an instance in real time (GL media need real frame times) or fast.
 export async function play(inst, stroke, params, { realtime = true } = {}) {
   const pts = stroke.points;
-  const s = { color: stroke.color, size: stroke.size, params, kind: stroke.kind };   // kind: a learned mark's (brush, wash ...), if any
+  const s = { color: stroke.color, size: stroke.size, params: { ...params, ...stroke.params }, kind: stroke.kind };   // Saved strokes may carry their own blade contact.
   inst.begin(pts[0], s);
   const t0 = performance.now();
   for (let i = 1; i < pts.length; i++) {

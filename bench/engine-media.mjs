@@ -62,3 +62,64 @@ export const LOCAL_MEDIA = ['homer'];
 // For comparing with a hand taught under 'homer' (same proposals, same paper, same pigment).
 MEDIA.homeredge ??= { ...MEDIA.homer, key: 'homeredge', label: 'Watercolour, edges priced as line', mu: 2.4, prefer: {} };
 LOCAL_MEDIA.push('homeredge');
+
+// Palette-knife pilot: a designed search space, NOT marks measured from photographs.
+// The teacher retains candidates only after trials through media/knife.js.
+// `knife` uses the engine's flat opaque approximation for placement; the blade
+// renderer supplies the final edges, pickup, height and end beads.
+const blade = p => ({ kind: 'knife', mode: 'along', curl: 0, taper: 0.08,
+  soft: 0.08, jit: 0.01, dry: 0, lines: 1, ...p });
+MEDIA.paletteknife ??= {
+  key: 'paletteknife', label: 'Palette knife, opaque facets and pulls',
+  blurb: 'Short facets, broad spreads and narrow blade pulls; learned through the knife renderer.',
+  dark: 0.12, rgb: [55, 50, 43], paperRGB: [248, 245, 236],
+  lift: 0.7, quiet: 0.06, keepRange: 0.4, kind: 'knife', flatAt: 0,
+  mu: 1.6, prefer: {}, whiteName: 'white paint', whiteRGB: [252, 250, 244],
+  tooth: () => 1,
+  habit: [blade({len: 45, w: 16, bend: 0.18, press: 0.8}),
+          blade({len: 28, w: 4, bend: 0.5, press: 0.75})],
+  proposals({w, straight, j, clamp}) {
+    return {
+      edge: [
+        blade({len: j(straight > 0.4 ? 65 : 28), w: j(clamp(w * 0.5, 1.5, 5)), bend: 0.65, press: 0.8}),
+        blade({len: j(18), w: j(clamp(w, 4, 12)), bend: 0.2, press: 0.95}),
+        blade({len: j(40), w: j(clamp(w * 1.2, 6, 16)), bend: 0.5, press: 0.55}),
+        blade({len: j(12), w: j(clamp(w * 1.6, 7, 20)), bend: 0.1, press: 0.85}),
+      ],
+      mass: [
+        blade({len: j(55), w: j(clamp(w * 2 + 8, 18, 38)), bend: 0.12, press: 0.85}),
+        blade({len: j(14), w: j(clamp(w + 10, 12, 30)), bend: 0.08, press: 0.95}),
+        blade({len: j(30), w: j(clamp(w + 4, 8, 20)), bend: 0.35, press: 0.65}),
+        blade({len: j(80), w: j(clamp(w, 5, 14)), bend: 0.2, press: 0.9}),
+      ],
+    };
+  },
+};
+LOCAL_MEDIA.push('paletteknife');
+
+// Finer search space for the second knife hand. Keep the pilot unchanged for
+// controlled comparisons. Tiny pulls must compete alongside broad coverage marks.
+MEDIA.paletteknife_detail ??= {
+  ...MEDIA.paletteknife, key:'paletteknife_detail', label:'Palette knife, fine edges and coverage', mu:2.4,
+  habit:[blade({len:40,w:18,bend:0.15,press:0.85}), blade({len:18,w:4,bend:0.5,press:0.8}),
+         blade({len:6,w:1.8,bend:0.65,press:0.85,taper:0.25})],
+  proposals({w,j,clamp}) {
+    return {
+      edge:[
+        blade({len:j(5),w:j(1.3),bend:0.75,press:0.9,taper:0.25}),
+        blade({len:j(12),w:j(clamp(w*.3,1.5,3.2)),bend:0.7,press:0.85,taper:0.2}),
+        blade({len:j(22),w:j(clamp(w*.45,2,5)),bend:0.55,press:0.75,taper:0.2}),
+        blade({len:j(8),w:j(clamp(w*.6,3,7)),bend:0.25,press:0.9,taper:0.15}),
+        blade({len:j(38),w:j(clamp(w*.5,2,6)),bend:0.4,press:0.85,taper:0.15}),
+      ],
+      mass:[
+        blade({len:j(48),w:j(clamp(w+8,12,26)),bend:0.15,press:0.85}),
+        blade({len:j(24),w:j(clamp(w+3,6,14)),bend:0.3,press:0.8,taper:0.2}),
+        blade({len:j(10),w:j(clamp(w*.5,2.5,6)),bend:0.35,press:0.85,taper:0.2}),
+        blade({len:j(6),w:j(clamp(w*.3,1.5,3)),bend:0.6,press:0.95,taper:0.3}),
+        blade({len:j(65),w:j(clamp(w,5,12)),bend:0.2,press:0.85}),
+      ],
+    };
+  },
+};
+LOCAL_MEDIA.push('paletteknife_detail');

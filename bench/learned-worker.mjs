@@ -29,7 +29,7 @@ async function draw({ file, px, W, H, opts }) {
   const colour = !!opts.palette;
   const thing = colour ? lookColour(px, W, H) : look(px, W, H, { stride: 4, name: "picture", colour: 0, sheet: !!opts.sheet, labels: { where: "the picture, " } });
   const d = colour
-    ? new ColourDrawing(thing, hand, { seed: opts.seed ?? 11, restraint: opts.restraint, maxStrokes: opts.maxStrokes, palette: opts.palette, chroma: opts.chroma, transparent: opts.transparent })
+    ? new ColourDrawing(thing, hand, { ...(file.learnedWith?.drawing || {}), seed: opts.seed ?? 11, restraint: opts.restraint, maxStrokes: opts.maxStrokes, palette: opts.palette, chroma: opts.chroma, transparent: opts.transparent })
     : new Drawing(thing, hand, { seed: opts.seed ?? 11, restraint: opts.restraint, maxStrokes: opts.maxStrokes });
   let batch = [], since = 0;
   const flush = () => { if (batch.length) self.postMessage({ type: "strokes", strokes: batch }); batch = []; };

@@ -1,0 +1,102 @@
+[
+  {
+    "name": "portrait-varied",
+    "seed": 11,
+    "version": "knife-gestures-2",
+    "considered": 1523,
+    "protected": 600,
+    "small": 1477,
+    "proposed": 923,
+    "trials": 923,
+    "rejected": 605,
+    "varied": 318,
+    "families": {
+      "press": 143,
+      "skim": 58,
+      "sweep": 74,
+      "pull": 43
+    },
+    "meanStrength": 0.6301406401300904,
+    "widthRatioRange": [
+      0.8,
+      1.18
+    ],
+    "minAcceptedGain": 82.28000492416322,
+    "protection": "small marks unchanged; reference contrast guard; actual-render colour and edge loss cannot worsen versus the original stroke in its local context"
+  },
+  {
+    "name": "nga-portrait-varied",
+    "seed": 11,
+    "version": "knife-gestures-2",
+    "considered": 2161,
+    "protected": 231,
+    "small": 839,
+    "proposed": 1930,
+    "trials": 1930,
+    "rejected": 1113,
+    "varied": 817,
+    "families": {
+      "press": 296,
+      "sweep": 193,
+      "skim": 152,
+      "pull": 176
+    },
+    "meanStrength": 0.7967225798011279,
+    "widthRatioRange": [
+      0.8,
+      1.18
+    ],
+    "minAcceptedGain": 82.17999681923538,
+    "protection": "small marks unchanged; reference contrast guard; actual-render colour and edge loss cannot worsen versus the original stroke in its local context"
+  },
+  {
+    "name": "portrait-varied-s29",
+    "seed": 29,
+    "version": "knife-gestures-2",
+    "considered": 1520,
+    "protected": 606,
+    "small": 1480,
+    "proposed": 914,
+    "trials": 914,
+    "rejected": 618,
+    "varied": 296,
+    "families": {
+      "press": 114,
+      "sweep": 84,
+      "pull": 48,
+      "skim": 50
+    },
+    "meanStrength": 0.5741200392669323,
+    "widthRatioRange": [
+      0.8090708380710138,
+      1.18
+    ],
+    "minAcceptedGain": 17.799976378679276,
+    "protection": "small marks unchanged; reference contrast guard; actual-render colour and edge loss cannot worsen versus the original stroke in its local context"
+  },
+  {
+    "name": "nga-portrait-varied-s29",
+    "seed": 29,
+    "version": "knife-gestures-2",
+    "considered": 2177,
+    "protected": 220,
+    "small": 823,
+    "proposed": 1957,
+    "trials": 1957,
+    "rejected": 1096,
+    "varied": 861,
+    "families": {
+      "press": 295,
+      "skim": 152,
+      "sweep": 199,
+      "pull": 215
+    },
+    "meanStrength": 0.7911402188307491,
+    "widthRatioRange": [
+      0.8,
+      1.18
+    ],
+    "minAcceptedGain": 2.579948514699936,
+    "protection": "small marks unchanged; reference contrast guard; actual-render colour and edge loss cannot worsen versus the original stroke in its local context"
+  }
+]

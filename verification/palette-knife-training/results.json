@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "work": "beach",
+      "hokusai": 7.61,
+      "starter": 8.43,
+      "trained": 7.57,
+      "vs_hokusai_pct": 0.5,
+      "vs_starter_pct": 10.2
+    },
+    {
+      "work": "portrait",
+      "hokusai": 5.93,
+      "starter": 6.48,
+      "trained": 5.99,
+      "vs_hokusai_pct": -1.0,
+      "vs_starter_pct": 7.6
+    }
+  ],
+  "learned_marks": 8,
+  "starter_marks": 2,
+  "studies": 22,
+  "fingerprint": "71ace7b0360551ac8f21ce8b3505b6b3762c0cd782a0cd47010b6800eaa5d4b3"
+}

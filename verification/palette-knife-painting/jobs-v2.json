@@ -1,0 +1,34 @@
+[
+  {
+    "medium": "knife",
+    "hand": "Hokusai",
+    "pic": "C\u00e9zanne",
+    "seed": 11,
+    "max": 1200,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "sync": "100",
+    "name": "cezanne-v2",
+    "saveStrokes": true,
+    "params": {
+      "orientation": "follow stroke"
+    }
+  },
+  {
+    "medium": "knife",
+    "hand": "Hokusai",
+    "pic": "Gauguin",
+    "seed": 11,
+    "max": 1200,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "sync": "100",
+    "name": "gauguin-v2",
+    "saveStrokes": true,
+    "params": {
+      "orientation": "follow stroke"
+    }
+  }
+]

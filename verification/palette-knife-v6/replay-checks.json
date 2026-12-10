@@ -1,0 +1,8 @@
+{
+  "checks": [
+    "portrait previous full painting replay is pixel-identical",
+    "portrait varied full painting replay is pixel-identical",
+    "nga-portrait previous full painting replay is pixel-identical",
+    "nga-portrait varied full painting replay is pixel-identical"
+  ]
+}

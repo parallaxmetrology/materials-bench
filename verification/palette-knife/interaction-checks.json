@@ -1,0 +1,34 @@
+[
+  {
+    "input": "mouse",
+    "changed": 20359,
+    "length": 480,
+    "points": 21
+  },
+  {
+    "input": "touch",
+    "changed": 20359,
+    "length": 480,
+    "points": 21
+  },
+  {
+    "medium": "oil",
+    "engine": "Oil",
+    "controls": [
+      "bristles",
+      "load",
+      "fluidity",
+      "model"
+    ]
+  },
+  {
+    "medium": "acrylic",
+    "engine": "Oil",
+    "controls": [
+      "bristles",
+      "load",
+      "fluidity",
+      "model"
+    ]
+  }
+]

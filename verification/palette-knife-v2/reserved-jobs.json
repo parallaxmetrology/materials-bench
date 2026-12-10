@@ -1,0 +1,140 @@
+[
+  {
+    "medium": "knife",
+    "seed": 11,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveHeight": true,
+    "name": "nga-portrait-old",
+    "pic": "C\u00e9zanne, Antony",
+    "hand": "Palette knife, Courbet",
+    "max": 1200,
+    "pal": 12,
+    "restraint": 0.5,
+    "sync": "100",
+    "keepMarks": true
+  },
+  {
+    "medium": "knife",
+    "seed": 11,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveHeight": true,
+    "name": "nga-portrait-control",
+    "pic": "C\u00e9zanne, Antony",
+    "hand": "Palette knife, pilot with",
+    "max": 3000,
+    "pal": 24,
+    "restraint": 0,
+    "sync": "25",
+    "keepMarks": true
+  },
+  {
+    "medium": "knife",
+    "seed": 11,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveHeight": true,
+    "name": "nga-portrait-new",
+    "pic": "C\u00e9zanne, Antony",
+    "hand": "Palette knife, finer detail",
+    "max": 3000,
+    "pal": 24,
+    "restraint": 0,
+    "sync": "25",
+    "keepMarks": true
+  },
+  {
+    "medium": "knife",
+    "seed": 11,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveHeight": true,
+    "name": "flowers-old",
+    "pic": "Courbet, Bouquet",
+    "hand": "Palette knife, Courbet",
+    "max": 1200,
+    "pal": 12,
+    "restraint": 0.5,
+    "sync": "100",
+    "keepMarks": true
+  },
+  {
+    "medium": "knife",
+    "seed": 11,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveHeight": true,
+    "name": "flowers-control",
+    "pic": "Courbet, Bouquet",
+    "hand": "Palette knife, pilot with",
+    "max": 3000,
+    "pal": 24,
+    "restraint": 0,
+    "sync": "25",
+    "keepMarks": true
+  },
+  {
+    "medium": "knife",
+    "seed": 11,
+    "ink": "colourhand",
+    "lay": "off",
+    "cal": "off",
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    },
+    "saveHeight": true,
+    "name": "flowers-new",
+    "pic": "Courbet, Bouquet",
+    "hand": "Palette knife, finer detail",
+    "max": 3000,
+    "pal": 24,
+    "restraint": 0,
+    "sync": "25",
+    "keepMarks": true
+  }
+]

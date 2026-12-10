@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-09",
+  "purpose": "More varied broad knife gestures while preserving eyes and mouth.",
+  "changes": [
+    "four coherent designed gesture families: press, pull, skim, sweep",
+    "width, length, pressure, bow, blade angle, paint load and pickup variation",
+    "deterministic ridge phase and side",
+    "variation fades in above 8px width; axial, diagonal and center-to-surround reference contrast attenuates it",
+    "actual-render comparison of original and varied stroke; retain variation only if local weighted colour/edge loss does not increase"
+  ],
+  "unchanged": [
+    "learned vocabulary",
+    "3000 base + 1200 fine strokes",
+    "fine-detail optimizer",
+    "wet-overlap physics",
+    "palette 24",
+    "feedback every 25 strokes",
+    "all small base strokes",
+    "previous presets"
+  ],
+  "comparison": {
+    "seeds": [
+      11,
+      29
+    ],
+    "previous": "Saved v5 wet-overlap paintings at matched seeds and 4200-stroke budgets",
+    "regions": "Face, eyes, mouth and background rectangles unchanged; assessment regions never provided to painter",
+    "scope": "Development comparisons; same artist and sitter; no new generalization claim"
+  },
+  "training": "No new training. Designed path and handling variations on the existing learned vocabulary.",
+  "implementation_sha256": {
+    "media/knife.js": "6eb038eb09f695361efbf305d9409db003eace666f1c604fbcdd308d895f9398",
+    "bench/app.js": "969fe079b01e632d9716169df4ffd178bb44d74ca1024aac4c0cb3733a489afb",
+    "bench/knife-gestures.mjs": "6b7b970a52cb0fb93beed42ab7a2755bbcb09b45540c6e700580bc582dd82356",
+    "hands-taught/palette-knife-varied.hand.json": "cb37c29eb7d8aa18b0bc3bfb0929bebdf66d120cd9c32be0b90ed30c8286ea28"
+  },
+  "export": "Effective shared and per-stroke parameters are merged into saved strokes; tested through the actual app and full-painting replay.",
+  "source_sha256": {
+    "media/knife.js": "6eb038eb09f695361efbf305d9409db003eace666f1c604fbcdd308d895f9398",
+    "bench/app.js": "969fe079b01e632d9716169df4ffd178bb44d74ca1024aac4c0cb3733a489afb",
+    "bench/knife-gestures.mjs": "6b7b970a52cb0fb93beed42ab7a2755bbcb09b45540c6e700580bc582dd82356",
+    "hands-taught/index.json": "9c03871116b793837b0d975e256d717dadc5d9c8382d759ca531168b3f218a4c",
+    "hands-taught/palette-knife-varied.hand.json": "cb37c29eb7d8aa18b0bc3bfb0929bebdf66d120cd9c32be0b90ed30c8286ea28",
+    "README.md": "f6030314b8b89b24fc46bd74f3e1bc13c54951d96bfc62cd2d72beb65e2415e4",
+    "tools/test_knife_gestures.mjs": "c8d0f7d77c31a7897074cabbae5fb5857f802605a1699b612d7b441bdf4fb7b4",
+    "tools/measure_knife_varied.py": "4019d6e6172caa4d9f9a95795813400adbe881ff5682c26ca8090800e6529d45",
+    "tools/knife_varied_report.py": "1fa5b2a1b9302014e51a401ed70a0550c8a8665445610f6fd05d4e927cd50151",
+    "tools/knife_varied_relief.mjs": "6c548ac8badf51f1b4622d87d5e1acecb88237febd52bd2dde38d561d209a5cc",
+    "tools/test_knife_varied_ui.mjs": "5e9816156ea292914a792b3f192b6b3559eee0ee85b24985344ec8a2d0737e60",
+    "verification/palette-knife-v6/before/media/knife.js": "7ef7d08d4fb44616494a6d37f550b54f6ddb0843f5a92810a1ae34f4ca384be5"
+  }
+}

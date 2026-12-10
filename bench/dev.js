@@ -90,7 +90,7 @@ export async function pick(id) {
 
 // The open medium's calibration (kept in localStorage): dev.cal() reads it, dev.cal(obj) puts one in,
 // await dev.calibrate() runs it as the Calibrate button does
-const calKey = id => `materials-bench:cal:${id}`;
+const calKey = id => `materials-bench:cal:${id}${bench.medium.calibrationVersion ? ':' + bench.medium.calibrationVersion : ''}`;
 export function cal(obj) {
   const id = bench.medium.id;
   if (obj) { localStorage.setItem(calKey(id), JSON.stringify(obj)); return 'set'; }

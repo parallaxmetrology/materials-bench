@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-09",
+  "purpose": "Less angular broad palette-knife marks, with retained paint relief and fine facial detail.",
+  "changes": [
+    "elliptical broad contact",
+    "curved lift-off deposit",
+    "broader side ridge profile",
+    "distance-based gradual blade turning"
+  ],
+  "unchanged": [
+    "trained pilot vocabulary",
+    "3000 base strokes + 1200 fine strokes",
+    "fine tip and edge shapes",
+    "finishing optimizer",
+    "palette 24",
+    "sync 25",
+    "restraint 0",
+    "no lay-in or calibration"
+  ],
+  "comparison": {
+    "portraits": [
+      "Getty Anthony Valabregue",
+      "NGA Antony Valabregue"
+    ],
+    "seeds": [
+      11,
+      29
+    ],
+    "previous": "Archived v3 precision renders, same seeds and 4200-stroke budget",
+    "regions": "Unchanged v3 face, eyes and mouth rectangles, never supplied to planner",
+    "scope": "Development comparisons on the same artist and sitter, not generalization evidence"
+  },
+  "texture_validation": "Actual paint height and slope reconstructed from saved strokes; corner occupancy and relief tested on broad contacts. No image smoothing.",
+  "renderer_sha256": "d6a4de73395f4e776df105eacbe7d5fc293065e3c35f8f60152d3fcc281a8940",
+  "source_sha256": {
+    "media/knife.js": "d6a4de73395f4e776df105eacbe7d5fc293065e3c35f8f60152d3fcc281a8940",
+    "bench/app.js": "50bf584cf777cc4addb14328b698ab667cf0f908ff5d6e2eb73f0e7c68f8e161",
+    "README.md": "e29d9a87b7f4cba0858f0d4a25402a03bf3fc84cd47601b26a7f7981ba003054",
+    "tools/test_knife_rounded.mjs": "2b70acb70e8a2c3eac35fb91523d10a33b1f0291e4110e88ed9a78d33947f9f6",
+    "tools/measure_knife_rounded.py": "c4d821564f5b6e0774b2ec0d152403a2d6d2ed15f069936c93bf51e01444aef9",
+    "tools/knife_rounded_report.py": "cef710cbd8d5b37f7cd8f6736195053e5e842176c0eea70062b47dd786e7e26f",
+    "tools/knife_rounded_relief.mjs": "78579b517411e12fe63fda9fab684e99e50fcd174c2ce4c5ee2a83409959c8e9",
+    "tools/test_knife_rounded_ui.mjs": "2ad57bf654d90a97d74ac16d351a1d379123a4fa9e83f7bf6b3f131bf8a737e0",
+    "verification/palette-knife-v4/before/media/knife.js": "2e3a10f28d44d0cce4c4e73ecc4ea2b2352941ac662aded74d9f38107b94fb08"
+  }
+}

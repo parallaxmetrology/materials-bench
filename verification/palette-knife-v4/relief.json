@@ -1,0 +1,38 @@
+[
+  {
+    "work": "portrait",
+    "variant": "previous",
+    "paintedPixels": 298188,
+    "meanHeight": 2.6388473459468536,
+    "p95Height": 3.0521373748779297,
+    "rmsHeightGradient": 0.15715911896012313,
+    "strokes": 4200
+  },
+  {
+    "work": "portrait",
+    "variant": "rounded",
+    "paintedPixels": 298188,
+    "meanHeight": 2.68320391500277,
+    "p95Height": 3.144880771636963,
+    "rmsHeightGradient": 0.14655647958032758,
+    "strokes": 4200
+  },
+  {
+    "work": "nga-portrait",
+    "variant": "previous",
+    "paintedPixels": 294624,
+    "meanHeight": 2.680422950168622,
+    "p95Height": 3.0843377113342285,
+    "rmsHeightGradient": 0.12991531073705237,
+    "strokes": 4200
+  },
+  {
+    "work": "nga-portrait",
+    "variant": "rounded",
+    "paintedPixels": 294624,
+    "meanHeight": 2.7253248624908633,
+    "p95Height": 3.166210651397705,
+    "rmsHeightGradient": 0.11398562148641861,
+    "strokes": 4200
+  }
+]

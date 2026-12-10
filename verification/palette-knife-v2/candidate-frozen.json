@@ -1,0 +1,16 @@
+{
+  "protocol": "knife-detail-2",
+  "note": "Candidate frozen before new reserved-work renders. Subsequent changes must not alter the model or planner without invalidating these tests.",
+  "fingerprint": "ff8f210aad5177dae22604a96db435184efeeb63b1579c459ce118945beef233",
+  "marks": 17,
+  "learned": 14,
+  "sha256": {
+    "hands-taught/palette-knife-detail.hand.json": "69cd819c1203818ba18c4d06b041136c5f21a9e830a99229c7ad01f34d861672",
+    "hands-taught/palette-knife-control.hand.json": "1acb2a4d14abf57fac5a30e961392b6384c9d760a04c386b48bfbf0c465921ad",
+    "hands-taught/palette-knife-pilot.hand.json": "697b714d6e44e978743c15a24c84c9aa9ffcab9a9e3867c2440d9e21b0352ffe",
+    "bench/engine-media.mjs": "89cb0011646f6f4b5b24f8327cd30bc56136a05298b018469f5f8b4a1b9a7a8b",
+    "bench/learned-worker.mjs": "465d4a08572fdd91319ab8aa2d0beb142447ffe4b7eedd6c99fa829154e7e971",
+    "learned/engine/engine.mjs": "f184220833a50b95980f42ea9bf2ade598e169a78ff28e9254153b6ba760bd0d",
+    "media/knife.js": "30a86083c98369485c08103cb87f5d6858a79e42110907977f62bc8cd3084e51"
+  }
+}

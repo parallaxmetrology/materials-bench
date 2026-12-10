@@ -1,0 +1,46 @@
+{
+  "name": "knife-pilot-1",
+  "training": [
+    "stream",
+    "valley",
+    "loue",
+    "uncle"
+  ],
+  "heldout": [
+    "beach",
+    "portrait"
+  ],
+  "seed": 11,
+  "long": 700,
+  "palette": 12,
+  "price": 0.06,
+  "max_strokes_per_training_work": 1400,
+  "max_studies_per_work": 6,
+  "max_kept_per_work": 3,
+  "trial_seeds": "4001 + study*17; 7919 + study*31",
+  "evaluation": {
+    "hands": [
+      "Hokusai",
+      "Palette knife, starter gestures",
+      "Palette knife, Courbet"
+    ],
+    "max": 1200,
+    "seed": 11,
+    "cal": "off",
+    "lay": "off",
+    "sync": 100,
+    "params": {
+      "mode": "paint",
+      "angle": 90,
+      "orientation": "follow stroke",
+      "load": 0.8,
+      "pickup": 0.55
+    }
+  },
+  "limitations": [
+    "Small pilot; same artists in both splits",
+    "Photographs provide appearance, not observed hand motion",
+    "CIELAB error does not measure impasto authenticity",
+    "Knife placement uses a flat approximation; mark admission uses the real renderer"
+  ]
+}

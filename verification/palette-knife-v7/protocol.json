@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-09",
+  "purpose": "Recover mouth colour and definition while retaining varied broad knife marks.",
+  "training": "No new training; same learned vocabulary and broad gestures.",
+  "changes": [
+    "Generic opponent-colour residual and colour-boundary priorities in fine finishing",
+    "Uncompensated reference colour included among candidate colours",
+    "Increased colour-gradient weight in actual-render candidate selection",
+    "Separate final 600-stroke correction pass after unchanged 1200-stroke finishing"
+  ],
+  "unchanged": [
+    "3000 base + original 1200 fine strokes",
+    "broad gesture paths and settings",
+    "palette 24",
+    "feedback every 25 strokes",
+    "paint renderer",
+    "old preset finishing"
+  ],
+  "comparison": {
+    "seeds": [
+      11,
+      29
+    ],
+    "previous": "v6 varied wet gestures at matched seeds: 4200 previous versus 4800 corrected",
+    "earlier": "v5 wet-overlap mouth crops also shown for restoration context",
+    "regions": "Same reference and assessment rectangles; no facial coordinates supplied to painter",
+    "scope": "Same development portraits, same artist and sitter; not a generalization test",
+    "budget_caveat": "Additional fine strokes contribute to gains; not an equal-budget algorithm-efficiency test."
+  },
+  "validation": [
+    "Exact seed-11 geometry and paint parameters of all original 4200 strokes compared against v6",
+    "All four broad-gesture receipts compared against v6",
+    "Old finishing compared pixel-for-pixel against archived source",
+    "Actual app saved-stroke replay, deterministic finishing, positive accepted gains, cancellation",
+    "Four complete saved paintings replayed and compared pixel-for-pixel"
+  ],
+  "implementation_sha256": {
+    "bench/app.js": "58d1f72a59014c7bbdaf0a20846f09adc66ac58b8b54258ebbbf51d05dd13f5d",
+    "bench/knife-detail.mjs": "ad93e16fe17cacf957ea23792838c558e5b1eacdea1106a8f7eeac3f6552f122",
+    "bench/knife-gestures.mjs": "6b7b970a52cb0fb93beed42ab7a2755bbcb09b45540c6e700580bc582dd82356",
+    "media/knife.js": "6eb038eb09f695361efbf305d9409db003eace666f1c604fbcdd308d895f9398",
+    "hands-taught/palette-knife-colour-detail.hand.json": "f6450028cfdd4560563346495a111d2e46c01a472cfcdf2efb1ff7fe6b916b93"
+  },
+  "results": {
+    "mouth_colour_error_reduction_pct": {
+      "Getty": 9.4,
+      "NGA": 11.1
+    },
+    "mouth_and_eye_structure": "Improved on both portraits in two-seed averages",
+    "extra_strokes": 600,
+    "additional_seconds_approx": 35,
+    "background_seed11_unchanged_pct": {
+      "Getty": 99.89,
+      "NGA": 100
+    }
+  },
+  "source_sha256": {
+    "bench/app.js": "58d1f72a59014c7bbdaf0a20846f09adc66ac58b8b54258ebbbf51d05dd13f5d",
+    "bench/knife-detail.mjs": "ad93e16fe17cacf957ea23792838c558e5b1eacdea1106a8f7eeac3f6552f122",
+    "hands-taught/index.json": "77a8f5ca689c89cc2bfab0246d94043fc3622530794ffff7ecdbaf7ba4cd2d71",
+    "hands-taught/palette-knife-colour-detail.hand.json": "f6450028cfdd4560563346495a111d2e46c01a472cfcdf2efb1ff7fe6b916b93",
+    "README.md": "7ec24fe1926f57a15fa62ec50e81694bd96fce1d8afc3511cded2f2f287bf35c",
+    "tools/test_knife_colour_detail.mjs": "42c9dd5908dc54eb0ddf732d04261cfcdc624bd8112e65b666bdf2c444eba66d",
+    "tools/test_knife_colour_detail_ui.mjs": "8af4cd0a9acf6f8dc911a7d18cfdc7dc7049a831421fc916894bf48d638c00f3",
+    "tools/measure_knife_colour_detail.py": "5df74b874c0f0873e98c33375c3777c5174986e7a04b515b26c38d91c9882f0c",
+    "tools/knife_colour_detail_report.py": "d28139524229bc39d08ac16d2cfa6f7ad9dcd59811a57d35771d5b82e3351dc5",
+    "tools/check_knife_colour_detail_preservation.mjs": "ec4408708a48f75432751fd6475cc2b1cfbfd2c9e89abbd266f086750637b75c",
+    "verification/palette-knife-v7/before/bench/knife-detail.mjs": "276544ccb150596fac667ef1b7c205844e9a6010802bb8c0d63d01f1b87a9282"
+  }
+}

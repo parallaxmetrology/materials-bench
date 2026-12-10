@@ -1,0 +1,45 @@
+[
+  {
+    "id": "beach",
+    "title": "Beach in Normandy",
+    "artist": "Gustave Courbet",
+    "date": "c. 1872/1875",
+    "collection": "National Gallery of Art",
+    "accession": "1963.10.10",
+    "source": "https://www.nga.gov/artworks/46485-beach-normandy",
+    "medium_text": "Oil on canvas",
+    "license": "Public Domain",
+    "technique": "NGA French Painting teaching packet identifies the knife-rendered craggy cliffs. Packet uses an older date, c. 1869.",
+    "technique_source": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/education/learning-resources/teaching-packets/pdfs/french-painting-tp.pdf",
+    "split": "heldout",
+    "image_url": "https://api.nga.gov/iiif/388d34c4-2515-480f-8184-424ed1a758a7/full/!1200,1200/0/default.jpg",
+    "downloaded": "2026-12-09",
+    "original_sha256": "e61c70e997735a0ebf60d8443ce6c1b5a29c8c996d5d016f022e8905e5ce84c7",
+    "crop": null,
+    "look_sha256": "97da160e562feda7c5afc0a360a332c57034073684c56cbc3ff1e464e7b4b67b"
+  },
+  {
+    "id": "portrait",
+    "title": "Portrait of Anthony Valabrègue",
+    "artist": "Paul Cézanne",
+    "date": "1869–1871",
+    "collection": "The J. Paul Getty Museum",
+    "accession": "85.PA.45",
+    "source": "https://www.getty.edu/art/collection/object/103RGP",
+    "medium_text": "Oil on canvas",
+    "license": "Getty Open Content",
+    "technique": "Getty text describes palette knife application and mixing directly on canvas.",
+    "technique_source": "https://artsandculture.google.com/asset/portrait-of-anthony-valabr%C3%A8gue-paul-c%C3%A9zanne/YQGJT09pbLPLTQ",
+    "split": "heldout",
+    "image_url": "https://media.getty.edu/iiif/image/8341793d-f1a1-4110-a1ee-3ff22a01f23e/full/!1200,1200/0/default.jpg",
+    "downloaded": "2026-12-09",
+    "original_sha256": "3e788443f73406bf8bc4d899419c9574af0b8b569b6d270b3208d882ff718f54",
+    "crop": [
+      23,
+      22,
+      1003,
+      1178
+    ],
+    "look_sha256": "b7bdc5d54cf24f19ac9700a5303a3204fc4bd391c122ed02d1f3bd811e09b95a"
+  }
+]

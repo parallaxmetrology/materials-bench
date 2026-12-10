@@ -1,0 +1,36 @@
+[
+  {
+    "work": "portrait",
+    "error_reduction_pct": 26.4,
+    "old_gaps_pct": 0.0355,
+    "new_gaps_pct": 0.0,
+    "vs_control_error_pct": -0.1,
+    "face_error_reduction_pct": 30.4,
+    "old_face_ssim": 0.3992,
+    "new_face_ssim": 0.5601
+  },
+  {
+    "work": "beach",
+    "error_reduction_pct": 22.7,
+    "old_gaps_pct": 0.6571,
+    "new_gaps_pct": 0.0007,
+    "vs_control_error_pct": -1.0
+  },
+  {
+    "work": "nga-portrait",
+    "error_reduction_pct": 14.6,
+    "old_gaps_pct": 0.0419,
+    "new_gaps_pct": 0.0,
+    "vs_control_error_pct": -1.2,
+    "face_error_reduction_pct": 36.6,
+    "old_face_ssim": 0.4662,
+    "new_face_ssim": 0.6539
+  },
+  {
+    "work": "flowers",
+    "error_reduction_pct": 25.1,
+    "old_gaps_pct": 0.0609,
+    "new_gaps_pct": 0.0,
+    "vs_control_error_pct": -2.1
+  }
+]

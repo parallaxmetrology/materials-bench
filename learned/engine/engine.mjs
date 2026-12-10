@@ -236,7 +236,7 @@ export function mark(p) {
   return {
     id: p.id ?? 0,
     mode: p.mode ?? "along",
-    len: Math.min(240, Math.max(p.len, w * 3)), // a mark is a stroke, never a dab
+    len: Math.min(240, Math.max(p.len, w * (p.kind === 'knife' ? 0.5 : 3))), // knife facets can be shorter than their width
     w,
     bend: p.bend ?? 0.7,
     curl: p.curl ?? 0,
@@ -268,6 +268,7 @@ export function habit() {
 }
 
 export function describe(m) {
+  if (m.kind === 'knife') return `${m.w < 5 ? 'fine edge' : m.len < m.w * 1.5 ? 'short facet' : m.w > 18 ? 'broad spread' : 'blade pull'}${m.bend > 0.4 ? ', following' : ''}`;
   // several lines laid as one mark: a hatch, a run of dashes, or a contour said more than once
   if (m.lines > 1) {
     if (m.lines <= 3 && m.mode === "along") return `contour restated ${m.lines === 2 ? "twice" : "three times"}`;
@@ -1164,7 +1165,7 @@ export class Hand {
     this.price = price;
     this.habit = h;
     this.learns = Number.isFinite(price);
-    this.nextId = 3;
+    this.nextId = Math.max(0, ...this.vocab.map(m => m.id)) + 1;
   }
 }
 
